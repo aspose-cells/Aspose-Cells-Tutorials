@@ -1,0 +1,7 @@
+Title: How to remove autofilter from table and handle advanced workbook tasks in C#
+Slug: how-to-remove-autofilter-from-table-and-handle-advanced-work
+Category: advanced-features
+ProcessedDate: 2026-11-29T01:49:16.038495
+SourceRepo: AI Search API
+Keywords: remove autofilter from table, copy range to workbook, export charts to powerpoint, save workbook as pptx
+PRNumber: 217
