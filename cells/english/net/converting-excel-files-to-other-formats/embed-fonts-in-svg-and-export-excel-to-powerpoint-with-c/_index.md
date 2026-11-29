@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-11-28
-description: Embed fonts in SVG using Aspose.Cells for .NET and learn how to export
-  Excel to PowerPoint, save workbook as SVG, and populate Excel from JSON in C#.
+description: Learn how to use Aspose.Cells for .NET to embed fonts in SVG, export Excel to PowerPoint, save a workbook as SVG, and populate Excel from JSON with C#.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -13,36 +12,44 @@ keywords:
 - populate excel from json
 language: en
 lastmod: 2026-11-28
-og_description: Embed fonts in SVG with Aspose.Cells for .NET, then export Excel to
-  PowerPoint, save workbook as SVG, and populate Excel from JSON using C#.
+og_description: Learn how to use Aspose.Cells for .NET to embed fonts in SVG, export Excel to PowerPoint, save a workbook as SVG, and populate Excel from JSON using C#.
 og_image_alt: Screenshot showing an SVG file with embedded fonts generated from a
   C# workbook
-og_title: Embed fonts in SVG and export Excel to PowerPoint – C# guide
+og_title: Use Aspose.Cells for .NET to embed fonts in SVG and export Excel to PowerPoint – C# guide
 schemas:
 - author: Aspose
   dateModified: '2026-11-28'
-  description: Embed fonts in SVG using Aspose.Cells for .NET and learn how to export
-    Excel to PowerPoint, save workbook as SVG, and populate Excel from JSON in C#.
-  headline: Embed fonts in SVG and export Excel to PowerPoint with C#
+  description: Learn how to use Aspose.Cells for .NET to embed fonts in SVG, export Excel to PowerPoint, save workbook as SVG, and populate Excel from JSON with C#.
+  headline: Use Aspose.Cells for .NET to embed fonts in SVG and export Excel to PowerPoint with C#
   type: TechArticle
-- description: Embed fonts in SVG using Aspose.Cells for .NET and learn how to export
-    Excel to PowerPoint, save workbook as SVG, and populate Excel from JSON in C#.
-  name: Embed fonts in SVG and export Excel to PowerPoint with C#
+- description: Learn how to use Aspose.Cells for .NET to embed fonts in SVG, export Excel to PowerPoint, save workbook as SVG, and populate Excel from JSON with C#.
+  name: Use Aspose.Cells for .NET to embed fonts in SVG and export Excel to PowerPoint with C#
   steps:
   - name: Step‑by‑step implementation
-    text: '```csharp using Aspose.Cells; using Aspose.Cells.Rendering;'
+    text: '```csharp
+using Aspose.Cells;
+using Aspose.Cells.Rendering;
+```'
   - name: Code example
-    text: '```csharp using Aspose.Cells;'
+    text: '```csharp
+using Aspose.Cells;
+```'
   - name: Step‑by‑step implementation
-    text: '```csharp using Aspose.Cells; using Aspose.Cells.Export;'
+    text: '```csharp
+using Aspose.Cells;
+using Aspose.Cells.Export;
+```'
   - name: Full walkthrough
-    text: '```csharp using Aspose.Cells; using Aspose.Cells.SmartMarkers;'
+    text: '```csharp
+using Aspose.Cells;
+using Aspose.Cells.SmartMarkers;
+```'
   type: HowTo
 tags:
 - Aspose.Cells
 - C#
 - Excel automation
-title: Embed fonts in SVG and export Excel to PowerPoint with C#
+title: Use Aspose.Cells for .NET to embed fonts in SVG and export Excel to PowerPoint (C#)
 url: /net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
@@ -50,7 +57,7 @@ url: /net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Embed fonts in SVG and export Excel to PowerPoint with C#
+# Use Aspose.Cells for .NET to embed fonts in SVG and export Excel to PowerPoint (C#)
 
 If you need to **embed fonts in SVG** while working with Excel files in C#, this guide shows you a complete, end‑to‑end solution. You’ll also learn how to **export Excel to PowerPoint**, **save workbook as SVG**, and **populate Excel from JSON** using Aspose.Cells for .NET.
 
@@ -225,7 +232,7 @@ Smart Marker scans the template for placeholders surrounded by `${}`. When `Repe
 
 ## 5. Putting it all together – a complete sample project
 
-Below is a minimal console application that demonstrates all four scenarios in one executable. You can run it after adjusting the file paths.
+Below is a minimal console application that demonstrates all four scenarios in one executable. Adjust the file paths to match your environment before running.
 
 ```csharp
 using System;
@@ -268,17 +275,26 @@ class Program
         // -------------------------------------------------
         string json = @"
         [
-          { ""OrderId"":1, ""Customer"":""Acme"", ""Lines"":[{""Item"":""A"",""
+          { ""OrderId"":1, ""Customer"":""Acme"", ""Lines"":[{""Item"":""A"",""Qty"":2,""Price"":9.99}] },
+          { ""OrderId"":2, ""Customer"":""Beta"",  ""Lines"":[{""Item"":""B"",""Qty"":5,""Price"":4.99}] }
+        ]";
 
+        var sm = new SmartMarkerProcessor(new Workbook(@"C:\Templates\TemplateSheet.xlsx"));
+        sm.Options.RepeatWorksheet = true;
+        sm.Process(json);
+        sm.Workbook.Save(@"C:\Output\MasterDetailResult.xlsx");
+        Console.WriteLine("Workbook populated from JSON.");
+    }
+}
+```
 
-## What Should You Learn Next?
+## What should you learn next?
 
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-- [How to embed fonts in SVG when converting Excel files to SVG and PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Embed Fonts in HTML – Export Excel Workbook to HTML with Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
+- [How to embed fonts in SVG when converting Excel files to SVG and PowerPoint]({{< relref "/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/" >}})
+- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET]({{< relref "/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/" >}})
+- [Embed Fonts in HTML – Export Excel Workbook to HTML with Aspose.Cells]({{< relref "/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
