@@ -38,11 +38,11 @@
 - [تحويل Excel إلى PowerPoint وتحديد منطقة الطباعة](./convert-excel-to-powerpoint-and-set-print-area/)تعرف على كيفية تحويل ملفات Excel إلى PowerPoint وتحديد منطقة الطباعة باستخدام Aspose.Cells لـ .NET.
 
 - [تتبع تقدم تحويل المستندات لـ TIFF برمجيًا في .NET](./tracking-document-conversion-progress-for-tiff/):تتبع وإدارة تحويلات ملفات TIFF، وهي أداة قيمة لإنشاء أرشيفات تعتمد على الصور.
-### [تحديد منطقة الطباعة في Excel وتصديرها إلى PowerPoint – دليل خطوة بخطوة](./set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+### [تحديد منطقة الطباعة في Excel وتصديرها إلى PowerPoint – دليل خطوة بخطوة](./set-print-area-in-excel-and-export-to-powerpoint-step-ste/)
 تعلم كيفية تحديد منطقة الطباعة في ملف Excel وتصديره إلى عرض PowerPoint باستخدام Aspose.Cells for .NET خطوة بخطوة.
 
-- [كيفية تضمين الخطوط في SVG عند تحويل ملفات Excel إلى SVG وPowerPoint](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-تعلم كيفية تضمين الخطوط في ملفات SVG أثناء تحويل Excel إلى SVG أو PowerPoint باستخدام Aspose.Cells.
+- [كيفية تضمين الخطوط في SVG عند تحويل ملفات Excel إلى SVG وPowerPoint](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)تعلم كيفية تضمين الخطوط في ملفات SVG أثناء تحويل Excel إلى SVG أو PowerPoint باستخدام Aspose.Cells.
+- [تضمين الخطوط في SVG وتصدير Excel إلى PowerPoint باستخدام C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)تعلم كيفية تضمين الخطوط في SVG وتصدير ملفات Excel إلى PowerPoint باستخدام C#.
 
 يقوم Aspose.Cells for .NET بتبسيط تحويلات المستندات، مما يسمح للمطورين بأتمتة العمليات وتوفير الوقت في التحويلات عبر التنسيقات المختلفة.
 

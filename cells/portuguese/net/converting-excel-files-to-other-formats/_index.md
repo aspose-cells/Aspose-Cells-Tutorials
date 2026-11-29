@@ -150,7 +150,9 @@ Aprenda a exportar planilhas do Excel para apresentações PowerPoint programati
 ### [Copiando tabela dinâmica e exportando Excel para PPTX com Aspose.Cells](./copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 Aprenda a copiar uma tabela dinâmica de uma planilha Excel e exportá‑la como apresentação PPTX usando Aspose.Cells para .NET.
 ### [Como incorporar fontes em SVG ao converter arquivos Excel para SVG e PowerPoint](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-Aprenda a incorporar fontes ao gerar arquivos SVG a partir de planilhas Excel e ao converter para PowerPoint usando Aspose.Cells.
+Aprenda a incorporar fontes ao gerar SVGs a partir de planilhas Excel e ao converter para PowerPoint usando Aspose.Cells.
+### [Incorporar fontes em SVG e exportar Excel para PowerPoint com C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Aprenda a incorporar fontes ao gerar SVGs e exportar planilhas Excel para PowerPoint usando C# e Aspose.Cells.
 
 ### [Como salvar Excel como PowerPoint com Aspose.Cells em C#](./how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/)
 Aprenda a salvar arquivos Excel como apresentações PowerPoint usando Aspose.Cells em C#.

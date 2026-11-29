@@ -133,6 +133,8 @@ Aspose.Cells for .NET kullanarak Excel dosyalarını sekmeli metin (tab‑delimi
 Aspose.Cells for .NET kullanarak Excel dosyalarını PowerPoint sunumlarına (PPTX) dönüştürmek için adım adım C# kod örnekleri.
 ### [Excel Dosyasını .NET'te Programatik Olarak SVG'ye Dönüştürürken Yazı Tiplerini Gömme ve PowerPoint'e Dönüştürme](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Aspose.Cells kullanarak Excel dosyalarını SVG'ye dönüştürürken yazı tiplerini gömmenin ve PowerPoint'e aktarımın adımlarını öğrenin.
+### [SVG'ye Yazı Tipi Gömme ve Excel'i PowerPoint'e C# ile Dışa Aktarma](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+SVG'ye yazı tiplerini gömeyi ve Excel dosyalarını C# ile PowerPoint'e dışa aktarmayı adım adım öğrenin.
 ### [C#'ta Aspose.Cells Kullanarak Excel'i TXT Olarak Kaydetme](./how-to-save-excel-as-txt-using-aspose-cells-in-c/)
 Aspose.Cells for .NET ile C# kullanarak Excel dosyalarını TXT formatına kaydetmeyi adım adım öğrenin.
 

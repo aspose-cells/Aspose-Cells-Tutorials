@@ -91,6 +91,9 @@
 ### [如何在 C# 中从 Markdown 创建 Excel – 步骤指南](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 本指南逐步演示如何使用 C# 将 Markdown 内容转换为 Excel 工作簿，实现数据迁移和报告自动化。
 
+### [如何将 Markdown 转换为 Excel 并使用展开功能](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+本教程演示如何使用 Aspose.Cells 将 Markdown 文件转换为 Excel，并利用展开功能处理折叠内容。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

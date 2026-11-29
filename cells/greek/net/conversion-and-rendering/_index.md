@@ -76,19 +76,27 @@
 
 ### [Μετατροπή markdown σε Excel – Πλήρης Οδηγός C#](./convert-markdown-to-excel-complete-c-guide/)
 Μάθετε πώς να μετατρέψετε αρχεία markdown σε φύλλα Excel χρησιμοποιώντας C# και Aspose.Cells.
+
 ### [Πώς να μετατρέψετε XLSX σε PNG – Πλήρης οδηγός C#](./how-to-convert-xlsx-to-png-complete-c-guide/)
 Μάθετε πώς να μετατρέψετε αρχεία XLSX σε PNG με C# και Aspose.Cells, ακολουθώντας τον πλήρη οδηγό βήμα‑βήμα.
+
 ### [Πώς να εισάγετε ειδικούς χαρακτήρες στο Excel – Οδηγός βήμα‑βήμα](./how-to-insert-special-characters-in-excel-step-by-step-guide/)
 Μάθετε πώς να εισάγετε ειδικούς χαρακτήρες σε φύλλα Excel χρησιμοποιώντας το Aspose.Cells για .NET, βήμα‑βήμα.
+
 ### [Αποθήκευση εικόνας PNG από Pivot Table του Excel σε C# – Πλήρης Οδηγός](./save-image-png-from-excel-pivot-table-in-c-complete-guide/)
 Μάθετε πώς να εξάγετε και να αποθηκεύετε εικόνες PNG από Pivot Table του Excel χρησιμοποιώντας C# και Aspose.Cells.
+
 ### [Ενσωμάτωση γραμματοσειρών σε HTML – Πλήρης Οδηγός για τη Μετατροπή DOCX σε HTML με Πλήρη Υποστήριξη Γραμματοσειρών](./embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/)
 Μάθετε πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή αρχείων DOCX σε HTML, εξασφαλίζοντας σωστή εμφάνιση του κειμένου.
+
 ### [Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML από DOCX – Πλήρης Οδηγός](./how-to-embed-fonts-in-html-from-a-docx-complete-guide/)
 Μάθετε πώς να ενσωματώσετε γραμματοσειρές σε αρχεία HTML από DOCX χρησιμοποιώντας το Aspose.Words για .NET, βήμα-βήμα.
 
 ### [Πώς να μετατρέψετε JSON σε Excel σε C# με ένα μόνο κελί διαχωρισμένο με κόμμα](./how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/)
 Μάθετε πώς να μετατρέψετε JSON σε Excel σε C# με ένα μόνο κελί διαχωρισμένο με κόμμα.
+
+### [Πώς να μετατρέψετε markdown σε Excel και να χρησιμοποιήσετε τη λειτουργία expand](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+Μάθετε πώς να μετατρέψετε αρχεία markdown σε φύλλα Excel και να αξιοποιήσετε τη λειτουργία expand για δυναμική επέκταση δεδομένων.
 
 ### [Πώς να δημιουργήσετε Excel από Markdown σε C# – οδηγός βήμα‑βήμα](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Μάθετε πώς να δημιουργήσετε ένα αρχείο Excel από Markdown χρησιμοποιώντας C# με οδηγίες βήμα‑βήμα.

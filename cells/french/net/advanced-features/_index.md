@@ -110,7 +110,8 @@ Apprenez à simplifier vos classeurs Excel en supprimant les segments grâce à 
 ### [Comment mettre à jour les éléments du segment Excel avec Aspose.Cells pour .NET](./update-excel-slicers-aspose-cells-net)
 Découvrez comment mettre à jour par programmation les éléments du segment Excel à l'aide d'Aspose.Cells pour .NET, avec un guide étape par étape sur la configuration, la mise en œuvre et l'enregistrement des modifications.
 
-
+### [Comment supprimer le filtre automatique d'un tableau et gérer les tâches avancées du classeur en C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Apprenez à retirer le filtre automatique d'un tableau Excel et à exécuter des opérations avancées sur le classeur avec Aspose.Cells en C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -72,6 +72,9 @@ Tanuld meg, hogyan hozhatsz létre Excel fájlt Markdown-ból C#‑ban az Aspose
 
 ### [Markdown konvertálása Excelbe – Teljes C# útmutató](./convert-markdown-to-excel-complete-c-guide/)
 Tanuld meg, hogyan alakíthatod át a Markdown fájlokat Excel táblázatokká C# segítségével az Aspose.Cells használatával.
+### [Markdown konvertálása Excelbe és a kiterjesztés funkció használata](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+Ismerd meg, hogyan alakíthatod át a Markdown tartalmat Excel táblázattá, és használhatod a kiterjesztés funkciót a hatékony adatkezeléshez.
+
 ### [Excel exportálása PNG-be az Aspose.Cells segítségével – Teljes lépésről‑lépésre útmutató](./export-excel-to-png-with-aspose-cells-complete-step-by-step/)
 Tanuld meg, hogyan exportálhatsz Excel-fájlokat PNG képekké az Aspose.Cells használatával .NET környezetben, részletes lépésekkel.
 ### [Hogyan konvertáljunk XLSX-et PNG-re – Teljes C# útmutató](./how-to-convert-xlsx-to-png-complete-c-guide/)
@@ -86,7 +89,6 @@ Tanuld meg, hogyan ágyazhatod be a betűtípusokat HTML-be a DOCX konvertálás
 Tanuld meg, hogyan ágyazhatod be a DOCX dokumentumban használt betűtípusokat HTML-be az Aspose.Words segítségével .NET-ben.
 
 ### [JSON konvertálása Excelbe C#-ban egyetlen vesszővel elválasztott cellával](./how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/)
-Tanuld meg, hogyan konvertálhatsz JSON adatot Excel munkafüzetbe C#-ban egyetlen vesszővel elválasztott cella használatával.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

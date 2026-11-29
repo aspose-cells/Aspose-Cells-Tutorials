@@ -62,6 +62,8 @@ Aprenda a exportar uma Tabela Dinâmica do Excel como imagem PNG usando Aspose.C
 Aprenda a criar uma nova pasta de trabalho e importar conteúdo Markdown para Excel usando Aspose.Cells em C#.
 ### [Converter markdown para Excel – Guia completo em C#](./convert-markdown-to-excel-complete-c-guide/)
 Aprenda a transformar arquivos markdown em planilhas Excel usando C# e Aspose.Cells, com passo a passo detalhado.
+### [Como converter markdown para Excel e usar a função expand](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+Aprenda a transformar arquivos markdown em planilhas Excel e aplicar a função expand usando Aspose.Cells no .NET.
 ### [Exportando Excel para PNG com Aspose.Cells – Guia Completo Passo a Passo](./export-excel-to-png-with-aspose-cells-complete-step-by-step/)
 Aprenda a exportar planilhas do Excel para imagens PNG usando Aspose.Cells no .NET com este guia passo a passo.
 ### [Como converter XLSX para PNG – Guia completo em C#](./how-to-convert-xlsx-to-png-complete-c-guide/)

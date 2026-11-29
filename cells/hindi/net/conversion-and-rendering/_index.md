@@ -78,7 +78,7 @@ Aspose.Cells का उपयोग करके C# में मार्कड
 Aspose.Cells का उपयोग करके Excel फ़ाइलों को PNG इमेज में बदलना सीखें, विस्तृत चरणों के साथ।
 
 ### [XLSX को PNG में परिवर्तित करना – पूर्ण C# गाइड](./how-to-convert-xlsx-to-png-complete-c-guide/)
-Aspose.Cells के साथ C# में XLSX फ़ाइल को PNG इमेज में आसानी से बदलना सीखें। चरण-दर-चरण मार्गदर्शिका।
+Aspose.Cells के साथ C# में XLSX फ़ाइल को PNG इमेज में आसानी से बदलना सीखें। चरण-दर-चरण गाइड।
 
 ### [Excel में विशेष अक्षर कैसे डालें – चरण‑दर‑चरण गाइड](./how-to-insert-special-characters-in-excel-step-by-step-guide/)
 Aspose.Cells का उपयोग करके Excel में विशेष अक्षर सम्मिलित करने की पूरी प्रक्रिया सीखें। आसान चरण‑दर‑चरण गाइड।
@@ -91,6 +91,9 @@ Aspose.Words के साथ DOCX फ़ाइल से HTML उत्पन�
 
 ### [C# में एकल कॉमा‑सेपरेटेड सेल के साथ JSON को Excel में कैसे बदलें](./how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/)
 Aspose.Cells का उपयोग करके C# में JSON डेटा को एकल कॉमा‑सेपरेटेड सेल से Excel फ़ाइल में बदलना सीखें।
+
+### [मार्कडाउन को Excel में बदलना और एक्सपैंड फ़ंक्शन का उपयोग करना](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+मार्कडाउन को Excel में परिवर्तित करने और एक्सपैंड फ़ंक्शन का उपयोग करने की पूरी प्रक्रिया सीखें।
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

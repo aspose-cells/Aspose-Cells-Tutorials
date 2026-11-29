@@ -86,6 +86,8 @@ Aspose.Words ile DOCX dosyalarındaki yazı tiplerini HTML çıktısına gömere
 C# kullanarak tek virgül ayrılmış hücredeki JSON verisini Excel dosyasına dönüştürmeyi öğrenin.
 ### [C#'ta Markdown'dan Excel Oluşturma – adım adım kılavuz](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 C# ve Aspose.Cells kullanarak Markdown dosyasını Excel çalışma kitabına dönüştürmeyi adım adım öğrenin.
+### [Markdown'ı Excel'e Dönüştürme ve Genişletme İşlevini Kullanma](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+Aspose.Cells ile markdown dosyalarını Excel'e dönüştürüp genişletme işlevini nasıl kullanacağınızı adım adım öğrenin.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

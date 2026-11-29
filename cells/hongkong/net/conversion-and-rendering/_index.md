@@ -74,8 +74,8 @@
 學習如何在 C# 使用 Aspose.Cells 建立新工作簿，並將 Markdown 內容匯入 Excel 表格。
 ### [將 Markdown 轉換為 Excel – 完整 C# 指南](./convert-markdown-to-excel-complete-c-guide/)
 學習如何使用 C# 將 Markdown 檔案轉換為 Excel 工作表的完整指南。
-### [如何將 XLSX 轉換為 PNG – 完整 C# 指南](./how-to-convert-xlsx-to-png-complete-c-guide/)
-學習使用 Aspose.Cells for .NET 將 XLSX 檔案轉換為 PNG 圖像，提供完整的 C# 操作步驟。
+### [如何將 Markdown 轉換為 Excel 並使用展開功能](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+說明如何使用 Aspose.Cells for .NET 將 Markdown 轉換為 Excel，並利用展開功能處理資料。
 ### [如何在 Excel 中插入特殊字元 – 步驟說明指南](./how-to-insert-special-characters-in-excel-step-by-step-guide/)
 學習使用 Aspose.Cells for .NET 在 Excel 中插入特殊字元的完整步驟，提升資料呈現與輸入效率。
 ### [在 C# 中從 Excel 樞紐分析表儲存 PNG 圖像 – 完整指南](./save-image-png-from-excel-pivot-table-in-c-complete-guide/)

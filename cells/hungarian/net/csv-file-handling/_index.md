@@ -75,6 +75,8 @@ Ismerd meg, hogyan exportálj Excel munkafüzetet CSV formátumba, a számjegyek
 Tanuld meg, hogyan mentheted el a munkafüzetet CSV formátumban pontos szám- és dátumformázással az Aspose.Cells segítségével.
 ### [Munkafüzet mentése CSV-be egyedi formázással C#-ban](./how-to-save-workbook-as-csv-with-custom-formatting-in-c/)
 Tanuld meg, hogyan mentheted el a munkafüzetet CSV formátumban egyedi szám- és dátumformázással C#-ban az Aspose.Cells segítségével.
+### [Munkafüzet mentése CSV-be és cellák formázása](./how-to-save-workbook-as-csv-and-format-cells/)
+Tanuld meg, hogyan mentheted el a munkafüzetet CSV formátumban, miközben cellákat formázol az Aspose.Cells for .NET-ben.
 ### [Munkafüzet mentése CSV formátumban C#-ban – Teljes programozási útmutató](./save-workbook-as-csv-in-c-complete-programming-guide/)
 Tanuld meg, hogyan mentheted a munkafüzetet CSV formátumba C#-ban az Aspose.Cells for .NET használatával.
 

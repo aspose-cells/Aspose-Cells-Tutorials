@@ -81,7 +81,7 @@
 تعرّف على كيفية إدارة الروابط الخارجية في Excel باستخدام Aspose.Cells لـ .NET. يتناول هذا الدليل تحميل مصادر البيانات وتعديلها وتحديثها بكفاءة.
 
 ### [إدارة الاتصالات الخارجية في ملفات XLSB باستخدام Aspose.Cells .NET: دليل شامل](./manage-external-connections-aspose-cells-net-xlsb)
-تعرّف على كيفية إدارة الاتصالات الخارجية في ملفات XLSB باستخدام Aspose.Cells لـ .NET. يغطي هذا الدليل قراءة اتصالات قواعد البيانات وتعديلها وحفظها بكفاءة.
+تعرّف على كيفية إدارة الاتصالات الخارجية في ملفات XLSB باستخدام Aspose.Cells .NET. يغطي هذا الدليل قراءة اتصالات قواعد البيانات وتعديلها وحفظها بكفاءة.
 
 ### [إتقان ميزات .NET Excel باستخدام Aspose.Cells: دليل كامل](./master-net-excel-features-aspose-cells-guide)
 حسّن تطبيق .NET الخاص بك بميزات Excel المتقدمة باستخدام Aspose.Cells. تعلّم إعداد الدليل، وإدارة أوراق العمل، وحماية البيانات.
@@ -110,7 +110,8 @@
 ### [كيفية تحديث عناصر Excel Slicer باستخدام Aspose.Cells لـ .NET](./update-excel-slicers-aspose-cells-net)
 تعرف على كيفية تحديث عناصر شريحة Excel برمجيًا باستخدام Aspose.Cells لـ .NET، مع دليل خطوة بخطوة حول الإعداد والتنفيذ وحفظ التغييرات.
 
-
+### [كيفية إزالة AutoFilter من الجدول ومعالجة مهام المصنف المتقدمة في C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+تعرف على طريقة إزالة AutoFilter من جدول Excel ومعالجة مهام المصنف المتقدمة باستخدام C# و Aspose.Cells.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

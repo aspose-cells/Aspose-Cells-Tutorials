@@ -80,6 +80,9 @@ Aspose.Cells for .NET を使用し、C# でブックを CSV 形式にエクス�
 
 ### [C# でカスタム書式設定を使用してブックを CSV として保存する方法](./how-to-save-workbook-as-csv-with-custom-formatting-in-c/)
 
+### [ブックを CSV として保存しセルを書式設定する方法](./how-to-save-workbook-as-csv-and-format-cells/)
+Aspose.Cells for .NET を使用して、ブックを CSV にエクスポートしながらセルの書式設定を行う手順を解説します。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

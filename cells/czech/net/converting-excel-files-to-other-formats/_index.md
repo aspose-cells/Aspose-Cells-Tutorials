@@ -78,6 +78,8 @@ Naučte se, jak pomocí Aspose.Cells pro .NET převést soubory Excel do prezent
 Naučte se, jak programově vytvořit prezentaci PowerPoint z Excelu pomocí Aspose.Cells pro .NET.
 ### [Jak vložit písma do SVG při převodu souborů Excel do SVG a PowerPointu](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Naučte se, jak vložit písma do SVG při převodu souborů Excel do SVG a PowerPointu pomocí Aspose.Cells pro .NET.
+### [Jak vložit písma do SVG a exportovat Excel do PowerPointu pomocí C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Naučte se, jak vložit písma do SVG a exportovat Excel do PowerPointu pomocí C# s Aspose.Cells.
 ### [Programové zadávání HTML CrossType ve výstupním HTML v .NET](./specifying-html-crosstype-in-output-html/)
 Naučte se, jak v Aspose.Cells pro .NET zadat HTML CrossType. Postupujte podle našeho podrobného návodu a převeďte soubory Excelu do HTML s přesností.
 ### [Programové čtení čísel v tabulce v .NET](./reading-numbers-spreadsheet/)

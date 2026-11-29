@@ -55,7 +55,7 @@
 学习如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 PDF/A-1a 格式用于存档。包含分步指南和代码示例。
 ### [在 .NET 中以编程方式将 JSON 转换为 CSV](./converting-json-to-csv/)
 学习如何在.NET中使用Aspose.Cells以编程方式将JSON转换为CSV。按照我们的分步指南，确保无缝数据转换。
-### [在.NET中以编程方式将Excel文件转换为PPTX](./converting-excel-file-to-pptx/)
+### [在 .NET 中以编程方式将 Excel 文件转换为PPTX](./converting-excel-file-to-pptx/)
 通过本分步指南了解如何使用 Aspose.Cells for .NET 以编程方式将 Excel 文件转换为 PowerPoint 演示文稿 (PPTX)。
 ### [在 C# 中包装单元格并将 Excel 转换为 PowerPoint](./how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
 ### [在 .NET 中以 C# 完整指南将 Excel 导出为 PowerPoint](./export-excel-to-powerpoint-complete-c-guide/)
@@ -131,6 +131,9 @@
 本教程演示如何使用 Aspose.Cells for .NET 将工作簿保存为 CSV，并以自定义格式导出为 TXT 文件。
 ### [在将 Excel 文件转换为 SVG 和 PowerPoint 时嵌入字体](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 本教程介绍如何在将 Excel 转换为 SVG 或 PowerPoint 时嵌入所需字体，确保输出文件保持正确的文字显示。
+
+### [在 C# 中将字体嵌入 SVG 并将 Excel 导出为 PowerPoint](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+本教程演示如何在 C# 使用 Aspose.Cells 将字体嵌入 SVG，并将 Excel 文件导出为 PowerPoint 演示文稿。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

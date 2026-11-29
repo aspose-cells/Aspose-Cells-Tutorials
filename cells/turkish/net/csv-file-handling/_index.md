@@ -78,6 +78,8 @@ Aspose.Cells kullanarak çalışma kitabını istenilen biçimlendirme ayarları
 Aspose.Cells for .NET kullanarak C# ile bir çalışma kitabını CSV formatına nasıl kaydedeceğinizi adım adım öğrenin.
 ### [C#'ta Çalışma Kitabını Özel Biçimlendirme ile CSV Olarak Kaydetme](./how-to-save-workbook-as-csv-with-custom-formatting-in-c/)
 Aspose.Cells for .NET ile C#’ta çalışma kitabını özel biçimlendirme ayarlarıyla CSV olarak kaydetmeyi öğrenin.
+### [C# ile Çalışma Kitabını CSV Olarak Kaydetme ve Hücreleri Biçimlendirme](./how-to-save-workbook-as-csv-and-format-cells/)
+Aspose.Cells for .NET kullanarak bir çalışma kitabını CSV formatına kaydedip hücre biçimlendirmeyi adım adım öğrenin.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -84,6 +84,9 @@ Erfahren Sie, wie Sie JSON-Daten mit Aspose.Cells in Excel umwandeln, wobei jede
 ### [Wie man Excel aus Markdown in C# erstellt – Schritt‑für‑Schritt‑Anleitung](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells aus Markdown-Dateien Excel-Tabellen in C# erstellen – detaillierte Schritt‑für‑Schritt‑Anleitung.
 
+### [Wie man Markdown nach Excel konvertiert und die Expand‑Funktion nutzt](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+Erfahren Sie, wie Sie mit Aspose.Cells Markdown-Dateien nach Excel konvertieren und dabei die Expand‑Funktion nutzen.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

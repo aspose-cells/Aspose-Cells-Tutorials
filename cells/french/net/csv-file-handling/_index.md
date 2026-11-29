@@ -71,6 +71,8 @@ Apprenez à enregistrer un classeur Excel en CSV tout en maîtrisant le nombre d
 Apprenez à enregistrer un classeur au format CSV en conservant le formatage exact avec Aspose.Cells.
 ### [Comment enregistrer un classeur au format CSV avec un formatage personnalisé en C#](./how-to-save-workbook-as-csv-with-custom-formatting-in-c/)
 Apprenez à enregistrer un classeur au format CSV avec un formatage personnalisé en C# en utilisant Aspose.Cells.
+### [Comment enregistrer un classeur au format CSV et formater les cellules](./how-to-save-workbook-as-csv-and-format-cells/)
+Apprenez à enregistrer un classeur au format CSV tout en appliquant un formatage de cellules personnalisé avec Aspose.Cells.
 ### [Enregistrer le classeur au format CSV en C# – Guide complet de programmation](./save-workbook-as-csv-in-c-complete-programming-guide/)
 Apprenez à enregistrer un classeur au format CSV avec Aspose.Cells pour .NET en C#. Guide complet et détaillé.
 ### [Comment enregistrer un classeur au format CSV en C# – guide étape par étape](./how-to-save-workbook-as-csv-in-c-step-by-step-guide/)

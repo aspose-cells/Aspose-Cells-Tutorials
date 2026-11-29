@@ -85,7 +85,7 @@ Aspose.Cells для .NET упрощает преобразование доку�
 ### [Создание PowerPoint из Excel – пошаговое руководство C#](./create-powerpoint-from-excel-step-by-step-c-guide/)
 Узнайте, как программно создавать презентации PowerPoint из файлов Excel с помощью Aspose.Cells для .NET на C#.
 ### [Как экспортировать Excel в PowerPoint – Полное руководство на C#](./how-to-export-excel-to-powerpoint-complete-c-guide/)
-Узнайте, как программно экспортировать данные из Excel в презентацию PowerPoint с помощью Aspose.Cells для .NET, следуя пошаговым примерам на C#.
+Узнайте, как программно экспортировать файлы Excel в презентацию PowerPoint с помощью Aspose.Cells для .NET, следуя пошаговым примерам на C#.
 ### [Сохранить Excel как текст – пошаговое руководство с Aspose.Cells](./how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
 Узнайте, как программно сохранить книгу Excel в текстовый файл, используя Aspose.Cells, следуя пошаговому руководству.
 ### [Как экспортировать Excel в PowerPoint – Полное руководство](./how-to-export-excel-to-powerpoint-complete-guide/)
@@ -145,6 +145,7 @@ Aspose.Cells для .NET упрощает преобразование доку�
 Узнайте, как встроить шрифты в SVG при преобразовании файлов Excel в SVG и PowerPoint с помощью Aspose.Cells для .NET.
 ### [Экспорт Excel в PowerPoint с редактируемыми диаграммами в C#](./export-excel-to-powerpoint-with-editable-charts-in-c/)
 Узнайте, как экспортировать листы Excel в презентацию PowerPoint с редактируемыми диаграммами, используя C# и Aspose.Cells.
+### [Встраивание шрифтов в SVG и экспорт Excel в PowerPoint с C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

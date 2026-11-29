@@ -77,6 +77,8 @@ Naučte se, jak uložit Excel sešit do formátu CSV pomocí Aspose.Cells v C#. 
 Naučte se, jak uložit sešit jako CSV v C# pomocí Aspose.Cells krok za krokem.
 ### [Export Excel sešitu do CSV – Kompletní průvodce C#](./how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 Naučte se, jak exportovat Excel sešit do CSV pomocí Aspose.Cells pro .NET v C# krok za krokem.
+### [Jak uložit sešit jako CSV a formátovat buňky](./how-to-save-workbook-as-csv-and-format-cells/)
+Naučte se, jak uložit sešit jako CSV a aplikovat formátování buněk pomocí Aspose.Cells pro .NET.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

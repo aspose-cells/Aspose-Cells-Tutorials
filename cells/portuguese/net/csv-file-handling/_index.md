@@ -70,7 +70,9 @@ Aprenda a salvar planilhas como CSV usando Aspose.Cells, controlando o número d
 ### [Como salvar uma pasta de trabalho como CSV com formatação precisa usando Aspose.Cells](./how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 Aprenda a salvar sua pasta de trabalho como CSV mantendo a formatação exata com Aspose.Cells para .NET.
 ### [Como salvar pasta de trabalho como CSV com formatação personalizada em C#](./how-to-save-workbook-as-csv-with-custom-formatting-in-c/)
-Aprenda a salvar uma pasta de trabalho como CSV aplicando formatação personalizada com Aspose.Cells para .NET.
+Aprenda a salvar sua pasta de trabalho como CSV aplicando formatação personalizada com Aspose.Cells para .NET.
+### [Como salvar pasta de trabalho como CSV e formatar células](./how-to-save-workbook-as-csv-and-format-cells/)
+Aprenda a salvar uma pasta de trabalho como CSV aplicando formatação de células com Aspose.Cells para .NET.
 ### [Salvar Pasta de Trabalho como CSV em C# – Guia de Programação Completo](./save-workbook-as-csv-in-c-complete-programming-guide/)
 Aprenda a salvar uma pasta de trabalho como CSV usando C# com um guia completo passo a passo.
 ### [Como exportar Excel para CSV em C# com Aspose.Cells](./how-to-export-excel-to-csv-in-c-with-aspose-cells/)

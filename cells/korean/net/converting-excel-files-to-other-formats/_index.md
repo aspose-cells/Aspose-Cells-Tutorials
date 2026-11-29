@@ -94,8 +94,16 @@ Aspose.Cells를 사용하여 Excel 데이터를 PowerPoint 프레젠테이션으
 ### [Excel에서 PowerPoint 만들기 – 단계별 가이드](./create-powerpoint-from-excel-step-by-step-guide/)
 Aspose.Cells for .NET을 사용하여 Excel 데이터를 PowerPoint 프레젠테이션으로 변환하는 방법을 단계별로 안내합니다.
 ### [C#와 Aspose.Cells를 사용하여 Excel을 PowerPoint로 저장하는 방법](./how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+### [C#에서 Aspose.Cells를 사용하여 Excel을 PowerPoint로 저장하는 방법](./how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/)
+
+Aspose.Cells for .NET을 활용해 C# 코드로 Excel 파일을 PowerPoint 프레젠테이션으로 저장하는 단계별 가이드입니다.
+
 ### [Excel 파일을 SVG 및 PowerPoint로 변환할 때 SVG에 글꼴 삽입하는 방법](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Excel을 SVG 또는 PowerPoint로 변환할 때 글꼴을 포함시키는 방법을 단계별로 안내합니다.
+
+### [C#로 SVG에 글꼴을 삽입하고 Excel을 PowerPoint로 내보내는 방법](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+C#를 사용하여 SVG에 글꼴을 삽입하고 Excel 파일을 PowerPoint 프레젠테이션으로 내보내는 단계별 가이드를 제공합니다.
+
 ### [.NET에서 프로그래밍 방식으로 출력 HTML에 HTML CrossType 지정](./specifying-html-crosstype-in-output-html/)
 Aspose.Cells for .NET에서 HTML CrossType을 지정하는 방법을 알아보세요. 단계별 튜토리얼을 따라 Excel 파일을 정확하게 HTML로 변환하세요.
 ### [.NET에서 숫자 스프레드시트를 프로그래밍 방식으로 읽기](./reading-numbers-spreadsheet/)
@@ -128,14 +136,6 @@ Aspose.Cells for .NET을 활용해 C# 코드로 Excel 워크북을 TXT 파일로
 ### [Excel에서 PowerPoint 만들기 – 전체 C# 자동화 가이드](./create-ppt-from-excel-full-c-automation-guide/)
 Aspose.Cells for .NET을 사용하여 Excel 데이터를 PPTX 프레젠테이션으로 변환하는 전체 C# 자동화 가이드를 확인합니다.
 
-### [Excel을 txt로 저장 – 유효숫자를 포함한 숫자 내보내기 완전 C# 가이드](./save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-Aspose.Cells를 사용해 Excel 데이터를 txt 파일로 저장하고, 유효숫자를 유지한 채 숫자를 내보내는 방법을 단계별로 안내합니다.
-
-### [Aspose.Cells로 Excel을 텍스트로 저장하는 단계별 가이드](./how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-Aspose.Cells를 사용하여 Excel 파일을 텍스트 형식으로 저장하는 방법을 단계별로 안내합니다.
-
-### [Excel에서 PowerPoint 만들기 – 전체 C# 자동화 가이드](./create-powerpoint-from-excel-full-c-automation-guide/)
-Aspose.Cells를 사용하여 Excel 데이터를 PPTX 프레젠테이션으로 변환하는 전체 C# 자동화 가이드를 확인합니다.
 ### [Excel을 PowerPoint로 내보내는 방법 – 단계별 가이드](./how-to-export-excel-to-powerpoint-step-by-step-guide/)
 Aspose.Cells를 사용하여 Excel 데이터를 PowerPoint 프레젠테이션으로 변환하는 단계별 방법을 안내합니다.
 ### [C#으로 Excel을 PowerPoint로 내보내는 방법 – 완전 가이드](./how-to-export-excel-to-powerpoint-with-c-complete-guide/)

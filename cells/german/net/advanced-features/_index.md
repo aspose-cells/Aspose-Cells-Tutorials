@@ -107,8 +107,11 @@ Erfahren Sie, wie Sie Excel-Slicer mit Aspose.Cells für .NET optimieren. Diese 
 ### [Entfernen Sie Slicer effizient aus Excel-Dateien mit Aspose.Cells für .NET](./remove-slicers-excel-aspose-cells-dotnet)
 Erfahren Sie, wie Sie Ihre Excel-Arbeitsmappen optimieren, indem Sie Slicer mit Aspose.Cells für .NET entfernen. Diese Anleitung behandelt die Einrichtung, Codebeispiele und Best Practices.
 
+### [Wie man den Autofilter aus einer Tabelle entfernt und erweiterte Arbeitsmappenaufgaben in C# behandelt](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Erfahren Sie, wie Sie den Autofilter aus Excel-Tabellen entfernen und komplexe Arbeitsmappenaufgaben mit Aspose.Cells für .NET in C# automatisieren.
+
 ### [So aktualisieren Sie Excel Slicer-Elemente mit Aspose.Cells für .NET](./update-excel-slicers-aspose-cells-net)
-Erfahren Sie, wie Sie Excel-Slicer-Elemente mit Aspose.Cells für .NET programmgesteuert aktualisieren, mit einer Schritt-für-Schritt-Anleitung zur Einrichtung, Implementierung und Speicherung von Änderungen.
+Erfahren Sie, wie Sie Excel-Slicer mit Aspose.Cells für .NET programmgesteuert aktualisieren, mit einer Schritt-für-Schritt-Anleitung zur Einrichtung, Implementierung und Speicherung von Änderungen.
 
 
 

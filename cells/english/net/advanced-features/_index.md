@@ -26,6 +26,8 @@ Whether you need to enhance data filtering with slicers, maintain document relat
 ### [How to Add Slicers to Excel Tables Using Aspose.Cells for .NET&#58; A Comprehensive Guide](./add-slicers-excel-aspose-cells-net)
 Learn how to dynamically add slicers to Excel tables with Aspose.Cells for .NET, transforming static reports into interactive dashboards.
 
+### [How to remove autofilter from table and handle advanced workbook tasks in C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+
 ### [How to Add Web Extensions and Task Panes in Excel Using Aspose.Cells for .NET](./add-web-extensions-task-panes-excel-aspose-cells-dotnet)
 Learn how to enhance your Excel workbooks by adding web extensions and task panes using Aspose.Cells for .NET. This guide covers installation, configuration, and integration.
 

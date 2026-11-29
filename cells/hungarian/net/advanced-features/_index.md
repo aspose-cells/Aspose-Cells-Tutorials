@@ -110,7 +110,8 @@ Ismerje meg, hogyan egyszerűsítheti Excel-munkafüzeteit a szeletelők eltávo
 ### [Hogyan frissítsük az Excel szeletelőelemeit az Aspose.Cells for .NET használatával?](./update-excel-slicers-aspose-cells-net)
 Ismerje meg, hogyan frissítheti programozottan az Excel szeletelőelemeit az Aspose.Cells for .NET használatával, lépésről lépésre bemutatva a beállítást, a megvalósítást és a módosítások mentését.
 
-
+### [Hogyan távolítsuk el az automatikus szűrőt a táblázatból, és kezeljünk fejlett munkafüzet feladatokat C#-ban](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Ismerje meg, hogyan távolíthatja el az autofiltert táblázatból, és végezhet komplex munkafüzet-műveleteket C#-ban az Aspose.Cells for .NET segítségével.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

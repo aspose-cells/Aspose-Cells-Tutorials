@@ -110,7 +110,7 @@ Aspose.Cells Net 代码教程
 ### [如何使用 Aspose.Cells for .NET 更新 Excel 切片器项目](./update-excel-slicers-aspose-cells-net)
 了解如何使用 Aspose.Cells for .NET 以编程方式更新 Excel 切片器项目，并附带有关设置、实施和保存更改的分步指南。
 
-
+### [如何在 C# 中从表格中删除自动筛选并处理高级工作簿任务](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

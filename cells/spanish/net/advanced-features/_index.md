@@ -83,7 +83,7 @@ Aprenda a administrar enlaces externos en Excel con Aspose.Cells para .NET. Esta
 ### [Administración de conexiones externas en archivos XLSB con Aspose.Cells .NET: una guía completa](./manage-external-connections-aspose-cells-net-xlsb)
 Aprenda a administrar conexiones externas en archivos XLSB con Aspose.Cells para .NET. Esta guía explica cómo leer, modificar y guardar conexiones de bases de datos de forma eficiente.
 
-### [Domine las funciones de Excel .NET con Aspose.Cells: una guía completa](./master-net-excel-features-aspose-cells-guide)
+### [Dominar las funciones de Excel .NET con Aspose.Cells: una guía completa](./master-net-excel-features-aspose-cells-guide)
 Mejore su aplicación .NET con funciones avanzadas de Excel usando Aspose.Cells. Aprenda a configurar directorios, administrar hojas de cálculo y proteger datos.
 
 ### [Conexiones de libros de trabajo principales con Aspose.Cells para .NET: Manejo avanzado de datos en Excel](./master-workbook-connections-aspose-cells-net)
@@ -110,7 +110,8 @@ Aprenda a optimizar sus libros de Excel eliminando segmentaciones de datos con A
 ### [Cómo actualizar elementos de la segmentación de datos de Excel mediante Aspose.Cells para .NET](./update-excel-slicers-aspose-cells-net)
 Aprenda a actualizar mediante programación los elementos de la segmentación de datos de Excel utilizando Aspose.Cells para .NET, con una guía paso a paso sobre configuración, implementación y guardado de cambios.
 
-
+### [Cómo eliminar el autofiltro de una tabla y manejar tareas avanzadas de libro de trabajo en C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Aprenda a eliminar el autofiltro de tablas y a gestionar tareas avanzadas de libros de Excel mediante C# y Aspose.Cells.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

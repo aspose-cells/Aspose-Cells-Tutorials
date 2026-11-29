@@ -74,6 +74,8 @@ Aspose.Cells Net 代碼教程
 ### [Excel 自動化：使用 Aspose.Cells for .NET 將 VBA 模組新增至 Excel 工作簿](./excel-vba-module-aspose-cells-automation)
 了解如何透過使用 Aspose.Cells for .NET 新增 VBA 模組來自動執行 Excel 任務。透過這份綜合指南提高生產力並簡化工作流程。
 
+### [如何在 C# 中從表格移除自動篩選並處理進階工作簿任務](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+
 ### [使用 Aspose.Cells for .NET 在 Excel 中載入和修改 VBA 模組 |綜合指南](./load-modify-vba-modules-excel-aspose-cells-net)
 了解如何使用 Aspose.Cells for .NET 在 Excel 中載入和修改 VBA 模組。本綜合指南涵蓋了從設定到高級自動化技術的所有內容。
 

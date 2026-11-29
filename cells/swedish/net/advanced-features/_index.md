@@ -107,6 +107,9 @@ Lär dig hur du optimerar Excel-slicers med Aspose.Cells för .NET. Den här gui
 ### [Ta effektivt bort utsnitt från Excel-filer med Aspose.Cells för .NET](./remove-slicers-excel-aspose-cells-dotnet)
 Lär dig hur du effektiviserar dina Excel-arbetsböcker genom att ta bort utslicers med Aspose.Cells för .NET. Den här guiden behandlar installation, kodexempel och bästa praxis.
 
+### [Hur du tar bort autofilter från tabell och hanterar avancerade arbetsbokuppgifter i C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Lär dig hur du tar bort autofilter från en tabell och utför avancerade arbetsbokuppgifter med Aspose.Cells för .NET i C#.
+
 ### [Så här uppdaterar du Excel Slicer-objekt med Aspose.Cells för .NET](./update-excel-slicers-aspose-cells-net)
 Lär dig hur du programmatiskt uppdaterar Excel-slicerobjekt med Aspose.Cells för .NET, med en steg-för-steg-guide om installation, implementering och sparande av ändringar.
 

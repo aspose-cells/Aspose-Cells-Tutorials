@@ -110,7 +110,8 @@ Pelajari cara menyederhanakan buku kerja Excel Anda dengan menghapus pemotong me
 ### [Cara Memperbarui Item Pemotong Excel Menggunakan Aspose.Cells untuk .NET](./update-excel-slicers-aspose-cells-net)
 Pelajari cara memperbarui item pemotong Excel secara terprogram menggunakan Aspose.Cells untuk .NET, dengan panduan langkah demi langkah tentang penyiapan, penerapan, dan penyimpanan perubahan.
 
-
+### [Cara Menghapus Autofilter dari Tabel dan Menangani Tugas Buku Kerja Lanjutan di C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Pelajari cara menghapus autofilter dari tabel Excel dan menangani tugas buku kerja lanjutan menggunakan Aspose.Cells untuk .NET dengan C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

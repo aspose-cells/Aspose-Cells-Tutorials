@@ -110,7 +110,8 @@
 ### [Πώς να ενημερώσετε στοιχεία του Excel Slicer χρησιμοποιώντας το Aspose.Cells για .NET](./update-excel-slicers-aspose-cells-net)
 Μάθετε πώς να ενημερώνετε μέσω προγραμματισμού στοιχεία αναλυτή Excel χρησιμοποιώντας το Aspose.Cells για .NET, με έναν αναλυτικό οδηγό για τη ρύθμιση, την υλοποίηση και την αποθήκευση αλλαγών.
 
-
+### [Πώς να αφαιρέσετε το autofilter από πίνακα και να διαχειριστείτε προχωρημένες εργασίες βιβλίου εργασίας σε C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Μάθετε πώς να αφαιρέσετε το autofilter από πίνακες Excel και να εκτελέσετε προχωρημένες εργασίες βιβλίου εργασίας με C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

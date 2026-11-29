@@ -77,6 +77,7 @@
 說明如何使用 Aspose.Cells for .NET 在 C# 中將工作簿另存為 CSV，提供逐步指導。
 ### [在 C# 中將工作簿另存為 CSV – 完整程式設計指南](./save-workbook-as-csv-in-c-complete-programming-guide/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中將工作簿儲存為 CSV 檔案，涵蓋完整步驟與最佳實踐。
+### [如何將工作簿另存為 CSV 並格式化儲存格](./how-to-save-workbook-as-csv-and-format-cells/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

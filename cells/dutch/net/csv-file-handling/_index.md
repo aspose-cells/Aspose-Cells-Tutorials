@@ -73,6 +73,8 @@ Leer hoe u een werkmap opslaat als CSV, met controle over het aantal decimalen e
 Leer hoe u een werkmap opslaat als CSV met exacte opmaak in Aspose.Cells.
 ### [Hoe een werkmap opslaan als CSV met aangepaste opmaak in C#](./how-to-save-workbook-as-csv-with-custom-formatting-in-c/)
 Leer hoe u een werkmap opslaat als CSV met aangepaste opmaak in C# met Aspose.Cells.
+### [Werkmap opslaan als CSV en cellen opmaken](./how-to-save-workbook-as-csv-and-format-cells/)
+Leer hoe u een werkmap opslaat als CSV en cellen opmaakt met aangepaste opmaak in Aspose.Cells voor .NET.
 ### [Werkmap opslaan als CSV in C# – Complete programmeergids](./save-workbook-as-csv-in-c-complete-programming-guide/)
 Leer hoe u een werkmap opslaat als CSV-bestand met C# en Aspose.Cells voor .NET, stap‑voor‑stap.
 

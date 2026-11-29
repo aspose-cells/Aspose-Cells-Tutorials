@@ -146,7 +146,8 @@
 Μάθετε πώς να ενσωματώσετε γραμματοσειρές σε αρχεία SVG κατά τη μετατροπή Excel σε SVG ή PowerPoint με Aspose.Cells για .NET.
 ### [Πώς να αποθηκεύσετε το Excel ως TXT χρησιμοποιώντας Aspose.Cells σε C#](./how-to-save-excel-as-txt-using-aspose-cells-in-c/)
 Μάθετε πώς να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως αρχείο TXT χρησιμοποιώντας Aspose.Cells σε C#.
-
+### [Ενσωμάτωση γραμματοσειρών σε SVG και εξαγωγή Excel σε PowerPoint με C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Μάθετε πώς να ενσωματώσετε γραμματοσειρές σε SVG και να εξάγετε φύλλα Excel σε PowerPoint με C# χρησιμοποιώντας Aspose.Cells.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

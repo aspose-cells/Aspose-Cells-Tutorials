@@ -76,7 +76,9 @@ Dowiedz się, jak w C# zapisać skoroszyt jako CSV, zachowując własne formatow
 ### [Zapisz skoroszyt jako CSV w C# – Kompletny przewodnik programistyczny](./save-workbook-as-csv-in-c-complete-programming-guide/)
 Dowiedz się, jak zapisać skoroszyt jako plik CSV w C# przy użyciu Aspose.Cells dla .NET – kompletny przewodnik programistyczny.
 ### [Jak zapisać skoroszyt jako CSV w C# – przewodnik krok po kroku](./how-to-save-workbook-as-csv-in-c-step-by-step-guide/)
-Dowiedz się, jak w C# zapisać skoroszyt jako plik CSV, krok po kroku, z przykładami kodu.
+Dowiedz się, jak w C# zapisać skoroszyt jako CSV, krok po kroku, z przykładami kodu.
+### [Jak zapisać skoroszyt jako CSV i formatować komórki](./how-to-save-workbook-as-csv-and-format-cells/)
+Dowiedz się, jak zapisać skoroszyt jako plik CSV, jednocześnie zachowując formatowanie komórek przy użyciu Aspose.Cells dla .NET.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

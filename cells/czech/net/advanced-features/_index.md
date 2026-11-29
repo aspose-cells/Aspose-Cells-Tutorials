@@ -110,7 +110,8 @@ Naučte se, jak zefektivnit sešity aplikace Excel odstraněním průřezů pomo
 ### [Jak aktualizovat položky v Excelu Slicer pomocí Aspose.Cells pro .NET](./update-excel-slicers-aspose-cells-net)
 Naučte se, jak programově aktualizovat položky průřezu v Excelu pomocí Aspose.Cells pro .NET, s podrobným návodem k nastavení, implementaci a ukládání změn.
 
-
+### [Jak odstranit automatický filtr z tabulky a řešit pokročilé úkoly sešitu v C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Naučte se, jak pomocí Aspose.Cells pro .NET odebrat automatický filtr a provádět pokročilé operace se sešitem v C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -78,6 +78,10 @@ Hướng dẫn chi tiết cách chuyển đổi tệp Excel sang bản trình ch
 Hướng dẫn chi tiết cách lưu sổ làm việc Excel thành bản trình chiếu PowerPoint bằng C# và Aspose.Cells.
 ### [Cách lưu Excel thành PowerPoint – Hướng dẫn đầy đủ C#](./how-to-save-excel-as-powerpoint-complete-c-guide/)
 Hướng dẫn chi tiết cách lưu sổ làm việc Excel thành bản trình chiếu PowerPoint bằng C# và Aspose.Cells.
+### [Cách lưu Excel thành PowerPoint – Hướng dẫn đầy đủ](./how-to-save-excel-as-powerpoint-complete-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tệp Excel sang bản trình chiếu PowerPoint bằng Aspose.Cells cho .NET.
+### [Cách lưu Excel thành PowerPoint – Hướng dẫn đầy đủ C#](./how-to-save-excel-as-powerpoint-complete-c-guide/)
+Hướng dẫn chi tiết cách lưu sổ làm việc Excel thành bản trình chiếu PowerPoint bằng C# và Aspose.Cells.
 ### [Chỉ định HTML CrossType trong chương trình HTML đầu ra trong .NET](./specifying-html-crosstype-in-output-html/)
 Tìm hiểu cách chỉ định HTML CrossType trong Aspose.Cells cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để chuyển đổi tệp Excel sang HTML một cách chính xác.
 
@@ -155,6 +159,9 @@ Hướng dẫn chi tiết cách chuyển đổi tệp Excel sang định dạng 
 Hướng dẫn chi tiết cách tạo tệp PowerPoint từ dữ liệu Excel bằng Aspose.Cells cho .NET.
 ### [Cách lưu Excel thành PowerPoint với Aspose.Cells trong C#](./how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/)
 Hướng dẫn chi tiết cách lưu tệp Excel thành PowerPoint bằng C# và Aspose.Cells.
+
+### [Nhúng phông chữ trong SVG và xuất Excel sang PowerPoint bằng C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Hướng dẫn nhúng phông chữ vào SVG và xuất tệp Excel thành PowerPoint bằng C# sử dụng Aspose.Cells.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
