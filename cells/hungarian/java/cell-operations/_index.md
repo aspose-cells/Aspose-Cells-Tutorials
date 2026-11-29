@@ -68,6 +68,8 @@ Egy kód tutorial az Aspose.Words Java számára
 
 ### [Excel automatizálás az Aspose.Cells Java&#58; Munkafüzet és cellaműveletek útmutatója](./excel-automation-aspose-cells-java-workbook-manipulation/)
 
+### [Hogyan hozzunk létre Excel munkafüzetet és írjunk dátumot cellába az Aspose.Cells Java használatával](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+
 ### [Excel cella idézőjel előtag kezelése az Aspose.Cells Java&#58; Átfogó útmutató](./manage-excel-cell-quote-prefix-aspose-cells-java/)
 
 ### [Cellaműveletek elsajátítása Excelben az Aspose.Cells for Java használatával](./master-cell-manipulation-excel-aspose-cells-java/)

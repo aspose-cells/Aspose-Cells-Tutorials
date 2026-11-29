@@ -257,6 +257,9 @@ Learn how to automate Excel workbook creation and export them as SVG files with 
 ### [Create XLSB Workbook Programmatically – Full Java Guide](./create-xlsb-workbook-programmatically-full-java-guide/)
 Learn how to programmatically create XLSB workbooks in Java using Aspose.Cells with step-by-step code examples.
 
+### [How to create XLSB workbook in Java – step‑by‑step guide](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+Learn how to create an XLSB workbook in Java using Aspose.Cells with a detailed step‑by‑step guide.
+
 ### [Detect File Format of Encrypted Files with Aspose.Cells Java](./detect-encrypted-file-format-aspose-cells-java/)
 A code tutorial for Aspose.Words Java
 

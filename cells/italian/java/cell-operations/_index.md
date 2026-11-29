@@ -27,7 +27,7 @@ I nostri tutorial sulle operazioni delle celle ti offrono indicazioni pratiche e
 ## Cosa Imparerai
 
 - Come utilizzare Aspose.Cells per Java per eseguire conversioni **testo in numeri Excel** e altre operazioni sulle celle  
-- Implementazione passo‑a‑passo con esempi di codice Java completi e eseguibili  
+- Implementazione passo‑a‑step con esempi di codice Java completi e eseguibili  
 - Migliori pratiche per prestazioni, utilizzo della memoria e gestione degli errori  
 - Soluzioni a sfide comuni come recuperare dati Excel in Java, inserire più righe in Java e impostare la larghezza della colonna in Java  
 
@@ -82,6 +82,9 @@ Scopri come trasformare il contenuto di una cella Excel in una stringa con Aspos
 ### [Popolare Excel con Dati usando Aspose.Cells e Smart Markers](./populate-excel-aspose-cells-smart-markers/)
 
 ### [Impostare la Larghezza della Colonna in Excel usando Aspose.Cells Java](./set-column-width-excel-aspose-cells-java/)
+
+### [Come creare un workbook Excel e scrivere una data in una cella usando Aspose.Cells in Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+Guida completa per creare un workbook Excel e inserire una data in una cella con Aspose.Cells per Java.
 
 ## Risorse Aggiuntive
 

@@ -68,6 +68,8 @@ Tanuld meg, hogyan exportálhatsz Excelt HTML-be Java nyelven az Aspose.Cells fo
 
 ### [Excel exportálása PPTX-be – Szerkeszthető alakzatok](./how-to-export-excel-to-pptx-with-editable-shapes/)
 Tanuld meg, hogyan exportálj Excel-fájlokat PPTX formátumba szerkeszthető alakzatokkal Java-ban.
+### [XLSX konvertálása PPTX-be az Aspose.Cells segítségével – teljes Java útmutató](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+
 ### [JSON konvertálása XLSX-be az Aspose.Cells Java segítségével – Teljes útmutató](./convert-json-to-xlsx-with-aspose-cells-java-full-guide/)
 Ismerd meg, hogyan konvertálhatsz JSON adatokat XLSX formátumba az Aspose.Cells for Java használatával, lépésről lépésre útmutatóval.
 
@@ -125,7 +127,7 @@ Tanuld meg, hogyan hozhatsz létre Excel-fájlokat JSON-ból az Aspose.Cells for
 ### [Munkafüzet mentése XLSX formátumban Smart Markerrel – Rendelések exportálása Excelbe](./save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/)
 Ismerd meg, hogyan exportálhatsz rendeléseket Excelbe Smart Markerrel, és mentheted a munkafüzetet XLSX formátumban.
 ### [Munkafüzet mentése CSV-be – Teljes Java útmutató az Excel CSV-be exportálásához](./save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-Tanuld meg, hogyan menthetsz munkafüzetet CSV formátumba az Aspose.Cells for Java segítségével, részletes lépésről‑lépésre útmutatóval.
+Tanuld meg, hogyan menthetsz munkafüzetet CSV formátumba az Aspose.Cells for Java segítségével, részletes lépésről‑lépésről útmutatóval.
 ### [Excel formázása – DataTable importálása egyedi formázással Java-ban](./how-to-style-excel-import-datatable-with-custom-formatting-i/)
 ### [Formulák exportálása Java-ban – Excel cellák szöveggé konvertálása](./include-formulas-export-in-java-convert-excel-cells-to-text/)
 Tanuld meg, hogyan exportálhatsz képleteket szövegként Java-ban az Aspose.Cells segítségével, és alakítsd át az Excel cellákat szöveggé.
@@ -138,7 +140,7 @@ Tanuld meg, hogyan exportálj PPTX fájlokat Excelből az Aspose.Cells for Java 
 ### [JSON beszúrása Excelbe az Aspose Cells segítségével – Teljes Java útmutató](./insert-json-into-excel-with-aspose-cells-full-java-guide/)
 Tanuld meg, hogyan szúrj be JSON adatokat Excel munkafüzetbe az Aspose.Cells Java API-val lépésről lépésre.
 ### [Excel exportálása TXT-be Java-val – Teljes lépésről lépésre útmutató](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
-Tanuld meg, hogyan exportálj Excel-fájlokat TXT formátumba Java és az Aspose.Cells segítségével, részletes lépésről‑lépésre útmutatóval.
+Tanuld meg, hogyan exportálj Excel-fájlokat TXT formátumba Java és az Aspose.Cells segítségével, részletes lépésről‑lépésről útmutatóval.
 ### [Egyéni cellaelválasztó beállítása – Excel táblázat exportálása TXT-be](./set-custom-cell-separator-export-excel-table-to-txt/)
 Tanuld meg, hogyan állíthatsz be egyéni cellaelválasztót az Excel táblázat TXT formátumba történő exportálásához az Aspose.Cells for Java használatával.
 ### [Excel létrehozása JSON-ból az Aspose Cells segítségével – Teljes Java útmutató](./create-excel-from-json-with-aspose-cells-full-java-guide/)
@@ -166,6 +168,8 @@ Tanuld meg, hogyan hozhatsz létre Excel munkafüzetet JSON adatokból Java-ban 
 Tanuld meg, hogyan mentheted el a munkafüzetet CSV-be pontos numerikus formázással Java-ban az Aspose.Cells for Java segítségével.
 
 ### [Excel exportálása szövegként tabulátorral elválasztott kimenettel](./how-to-export-excel-as-text-with-tab-delimited-output/)
+
+### [Hogyan exportáljunk txt-t Excelből Java és Aspose.Cells használatával](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

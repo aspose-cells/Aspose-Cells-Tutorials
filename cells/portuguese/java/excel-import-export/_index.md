@@ -64,6 +64,8 @@ Aprenda a converter planilhas Excel em apresentações PowerPoint usando Aspose.
 Aprenda a exportar planilhas Excel para arquivos PPTX preservando formas editáveis usando Aspose.Cells para Java.
 ### [Exportar Excel para XML Java](./export-excel-to-xml-java/)
 Aprenda a exportar Excel para XML em Java com o Aspose.Cells para Java. Guia passo a passo com código‑fonte para conversão de dados perfeita.
+### [Como exportar txt do Excel usando Java e Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+Aprenda a exportar dados de planilhas Excel para arquivos txt usando Java e Aspose.Cells com este guia passo a passo.
 ### [Importação de dados do Excel](./data-import-from-excel/)
 ### [Cores Alternadas nas Colunas do Excel – Importar DataTable com Formatação](./alternating-column-colors-in-excel-import-datatable-with-for/)
 Aprenda a aplicar cores alternadas nas colunas ao importar um DataTable para Excel usando Aspose.Cells para Java, mantendo a formatação.
@@ -85,6 +87,8 @@ Aprenda a exportar Excel para HTML em Java usando o Aspose.Cells para Java. Siga
 Aprenda a gerar PDFs a partir de pastas de trabalho Excel usando Aspose.Cells para Java com este guia passo a passo completo.
 ### [Converter XLSX para PPTX – Guia Completo para Exportar Formas Editáveis](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
 Aprenda a converter arquivos XLSX em apresentações PPTX e exportar formas editáveis usando Aspose.Cells para Java. Guia passo a passo com código.
+### [Converter xlsx para pptx com Aspose.Cells – guia completo Java](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+Aprenda a converter arquivos XLSX em PPTX usando Aspose.Cells para Java com um guia passo a passo completo e exemplos de código.
 ### [Converter JSON para XLSX com Aspose.Cells Java – Guia Completo](./convert-json-to-xlsx-with-aspose-cells-java-full-guide/)
 Aprenda a converter arquivos JSON para XLSX usando Aspose.Cells para Java. Guia passo a passo com exemplos de código.
 ### [Incorporar fontes HTML – Excel para HTML com incorporação completa de fontes](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
@@ -101,38 +105,6 @@ Aprenda a incorporar fontes ao converter arquivos Excel para HTML e salvar a pas
 Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
 ### [Como exportar Excel para SVG usando Aspose.Cells em Java](./how-to-export-excel-to-svg-using-aspose-cells-in-java/)
 Aprenda a exportar planilhas Excel para arquivos SVG usando Aspose.Cells em Java, com exemplos de código passo a passo.
-### [Como incorporar fontes em SVG a partir do Excel – Guia Completo Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
-Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
-### [Como incorporar fontes em SVG a partir do Excel – Guia Completo Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
-Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
-### [Como incorporar fontes em HTML a partir de uma pasta de trabalho – Java](./how-to-embed-fonts-in-html-from-excel-workbook-java/)
-Aprenda a incorporar fontes em HTML a partir de uma pasta de trabalho Excel usando Aspose.Cells para Java. Guia passo a passo com código‑fonte.
-### [Como incorporar fontes em HTML – Converter Excel para HTML e Salvar a Pasta de Trabalho](./embed-fonts-in-html-convert-excel-to-html-save-workbook/)
-Aprenda a incorporar fontes ao converter arquivos Excel para HTML e salvar a pasta de trabalho usando Aspose.Cells para Java.
-### [Como incorporar fontes em SVG a partir do Excel – Guia Completo Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
-Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
-### [Como incorporar fontes em SVG a partir do Excel – Guia Completo Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
-Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
-### [Como incorporar fontes em HTML a partir de uma pasta de trabalho – Java](./how-to-embed-fonts-in-html-from-excel-workbook-java/)
-Aprenda a incorporar fontes em HTML a partir de uma pasta de trabalho Excel usando Aspose.Cells para Java. Guia passo a passo com código‑fonte.
-### [Como incorporar fontes em HTML – Converter Excel para HTML e Salvar a Pasta de Trabalho](./embed-fonts-in-html-convert-excel-to-html-save-workbook/)
-Aprenda a incorporar fontes ao converter arquivos Excel para HTML e salvar a pasta de trabalho usando Aspose.Cells para Java.
-### [Como incorporar fontes em SVG a partir do Excel – Guia Completo Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
-Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
-### [Como incorporar fontes em SVG a partir do Excel – Guia Completo Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
-Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
-### [Como incorporar fontes em HTML a partir de uma pasta de trabalho – Java](./how-to-embed-fonts-in-html-from-excel-workbook-java/)
-Aprenda a incorporar fontes em HTML a partir de uma pasta de trabalho Excel usando Aspose.Cells para Java. Guia passo a passo com código‑fonte.
-### [Como incorporar fontes em HTML – Converter Excel para HTML e Salvar a Pasta de Trabalho](./embed-fonts-in-html-convert-excel-to-html-save-workbook/)
-Aprenda a incorporar fontes ao converter arquivos Excel para HTML e salvar a pasta de trabalho usando Aspose.Cells para Java.
-### [Como incorporar fontes em SVG a partir do Excel – Guia Completo Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
-Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
-### [Como incorporar fontes em SVG a partir do Excel – Guia Completo Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
-Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
-### [Como incorporar fontes em HTML a partir de uma pasta de trabalho – Java](./how-to-embed-fonts-in-html-from-excel-workbook-java/)
-Aprenda a incorporar fontes em HTML a partir de uma pasta de trabalho Excel usando Aspose.Cells para Java. Guia passo a passo com código‑fonte.
-### [Como incorporar fontes em HTML – Converter Excel para HTML e Salvar a Pasta de Trabalho](./embed-fonts-in-html-convert-excel-to-html-save-workbook/)
-Aprenda a incorporar fontes ao converter arquivos Excel para HTML e salvar a pasta de trabalho usando Aspose.Cells para Java.
 ### [Como incorporar fontes em SVG a partir do Excel – Guia Completo Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
 Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
 ### [Como incorporar fontes em SVG a partir do Excel – Guia Completo Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)

@@ -63,6 +63,8 @@ Apprenez à exporter un classeur Excel au format TXT en limitant le nombre de ch
 Apprenez à exporter des données Excel au format TXT en Java avec Aspose.Cells. Guide complet avec code source pour une conversion fluide.
 ### [Comment exporter Excel en TXT avec Aspose.Cells et contrôler la précision décimale](./how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/)
 Apprenez à exporter des fichiers Excel au format TXT avec Aspose.Cells tout en maîtrisant la précision des décimales.
+### [Comment exporter du txt depuis Excel avec Java et Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+Apprenez à exporter des données au format txt depuis un classeur Excel en Java avec Aspose.Cells. Guide complet avec exemples de code.
 ### [Exporter Excel vers PowerPoint avec Java](./how-to-export-excel-to-powerpoint-with-java/)
 Apprenez à convertir des classeurs Excel en présentations PowerPoint en Java avec Aspose.Cells, grâce à ce guide étape par étape.
 ### [Exporter Excel vers XML Java](./export-excel-to-xml-java/)
@@ -214,6 +216,9 @@ Apprenez à enregistrer un classeur Excel au format CSV avec Aspose.Cells pour J
 
 ### [Comment exporter Excel en texte avec une sortie à délimitation par tabulation](./how-to-export-excel-as-text-with-tab-delimited-output/)
 Apprenez à exporter un classeur Excel au format texte avec des séparateurs de tabulation en Java grâce à Aspose.Cells.
+
+### [Convertir xlsx en pptx avec Aspose.Cells – guide complet Java](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+Apprenez à convertir des fichiers XLSX en présentations PPTX en Java avec Aspose.Cells, guide complet étape par étape.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

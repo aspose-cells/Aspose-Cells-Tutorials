@@ -68,7 +68,7 @@ weight: 22
 ### [Как обновлять книги Excel в Java с помощью Aspose.Cells](./how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 Кодовый учебник для Aspose.Cells Java
 
-### [Как принудительно выполнить расчёт формул в Java с Aspose.Cells](./how-to-force-formula-calculation-in-java-with-aspose-cells/)
+### [Как принудительно выполнить расчёт формул в Java с Aspose.Cells](./how-to-force-formula-calculation-in-java-withaspose-cells/)
 Узнайте, как принудительно запустить вычисление формул в книгах Excel с помощью Aspose.Cells for Java.
 
 ### [Пересчитать все формулы Excel с помощью Java Aspose.Cells](./recalculate-all-formulas-excel-with-java-aspose-cells/)
@@ -76,6 +76,8 @@ weight: 22
 
 ### [Принудительный полный расчёт и динамическая загрузка рабочей книги Excel](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Кодовый учебник
+
+### [Как использовать Aspose.Cells для вычисления формул в Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
 
 ## Дополнительные ресурсы
 - [Документация Aspose.Cells for Java](https://docs.aspose.com/cells/java/)

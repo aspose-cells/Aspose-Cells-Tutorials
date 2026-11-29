@@ -365,6 +365,9 @@ Aprenda a administrar archivos XLSB de Excel con Aspose.Cells para Java. Este tu
 ### [Crear libro de trabajo XLSB programáticamente – Guía completa de Java](./create-xlsb-workbook-programmatically-full-java-guide/)
 Aprenda a crear programáticamente un libro de trabajo XLSB en Java usando Aspose.Cells, con ejemplos completos y mejores prácticas.
 
+### [Cómo crear un libro de trabajo XLSB en Java – Guía paso a paso](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+Aprenda a crear un libro de trabajo XLSB en Java paso a paso con Aspose.Cells.
+
 ### [Cómo exportar propiedades personalizadas de Excel a PDF con Aspose.Cells para Java](./export-excel-custom-properties-pdf-aspose-cells-java/)
 Aprenda a exportar propiedades personalizadas de un libro de Excel a un PDF con Aspose.Cells para Java. Optimice la gestión de datos con esta guía paso a paso.
 

@@ -46,7 +46,7 @@ Ismerje meg, hogyan másolhat cellákat egy Excel munkafüzetből egy másikba J
 Kód oktatóanyag az Aspose.Words Java-hoz
 
 ### [Hogyan hozhat létre és exportálhat Excelt HTML-be Aspose.Cells Java használatával | Munkafüzet-műveletek útmutatója](./aspose-cells-java-excel-html-export/)
-Ismerd meg, hogyan használhatod az Aspose.Cells for Java-t Excel-munkafüzetek létrehozásához a semmiből, adatokkal való feltöltéséhez és HTML-fájlként történő exportálásához. Ez a lépésről lépésre szóló útmutató mindent tartalmaz, amire szükséged van.
+Ismerd meg, hogyan használhatod az Aspose.Cells for Java-t Excel-munkafüzetek létrehozásához a semmiből, adatokkal való feltöltéshez és HTML-fájlként történő exportálásához. Ez a lépésről lépésre szóló útmutató mindent tartalmaz, amire szükséged van.
 
 ### [Aspose.Cells Java útmutató: Excel munkafüzet-manipuláció elsajátítása](./aspose-cells-java-excel-manipulation-guide/)
 Ismerje meg, hogyan kezelheti az Excel-munkafüzeteket Java nyelven az Aspose.Cells segítségével. Ez az útmutató a munkafüzetek inicializálását, a munkalapok és képek hozzáadását, a képek pozíciójának beállítását és a fájlok hatékony mentését ismerteti.
@@ -353,6 +353,9 @@ Ismerje meg, hogyan kezelheti az Excel XLSB fájlokat az Aspose.Cells for Java h
 
 ### [XLSB munkafüzet létrehozása programozottan – Teljes Java útmutató](./create-xlsb-workbook-programmatically-full-java-guide/)
 Ismerje meg, hogyan hozhat létre XLSB munkafüzetet programozottan Java nyelven, részletes kódpéldákkal.
+
+### [Hogyan hozzunk létre XLSB munkafüzetet Java‑ban – lépésről‑lépésre útmutató](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+Ismerje meg, hogyan hozhat létre XLSB munkafüzetet Java‑ban lépésről‑lépésre útmutatóval.
 
 ### [Egyéni Excel-tulajdonságok exportálása PDF-be az Aspose.Cells for Java használatával](./export-excel-custom-properties-pdf-aspose-cells-java/)
 Ismerje meg, hogyan exportálhat egyéni tulajdonságokat egy Excel-munkafüzetből PDF-be az Aspose.Cells for Java használatával. Egyszerűsítse adatkezelését ezzel a lépésről lépésre bemutató útmutatóval.

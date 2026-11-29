@@ -73,7 +73,11 @@ weight: 4
 دروس برمجية لـ Aspose.Words Java
 
 ### [ضبط عرض العمود في Excel باستخدام Aspose.Cells Java](./set-column-width-excel-aspose-cells-java/)
+
+### [كيفية إنشاء مصنف Excel وكتابة التاريخ في خلية باستخدام Aspose.Cells في Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+
 دروس برمجية لـ Aspose.Words Java
+
 ### [تحويل الخلية إلى نص في Java – دليل تصدير كامل](./convert-cell-to-string-in-java-complete-export-guide/)
 تعلم كيفية تحويل محتوى الخلية إلى نص في Java باستخدام Aspose.Cells وتصديره بسهولة.
 

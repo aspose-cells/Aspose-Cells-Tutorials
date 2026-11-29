@@ -215,6 +215,8 @@ Aspose.Cells for Javaを使用して、XLSBファイルをマクロ対応のXLSM
 ### [XLSB ワークブックをプログラムで作成 – 完全 Java ガイド](./create-xlsb-workbook-programmatically-full-java-guide/)
 Aspose.Cells for Java を使用して、XLSB 形式のワークブックをコードで作成し、保存する方法をステップバイステップで解説します。
 
+### [How to create XLSB workbook in Java – step‑by‑step guide](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
 ### [Aspose.Cells for Java を使用して Excel ブックを作成およびアクセスし、PDF ブックマークを追加する](./create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 Aspose.Cells for Java を使用して Excel シートを作成してアクセスする方法、PDF にブックマークを追加する方法、ドキュメントのナビゲーションを効率化する方法について学習します。
 

@@ -54,6 +54,8 @@ Aprenda a extrair eficientemente diversos tipos de dados de arquivos Excel usand
 ### [Obter data e hora de célula no Excel usando Java – Guia completo](./get-datetime-from-cell-in-java-excel-complete-guide/)
 Aprenda a extrair valores de data e hora de células do Excel com Aspose.Cells para Java, incluindo configuração, leitura e formatação corretas.
 
+### [Como criar uma pasta de trabalho Excel e gravar data em célula usando Aspose.Cells em Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+
 ### [Como Definir uma Célula Ativa no Excel Usando Aspose.Cells para Java&#58; Um Guia Completo](./aspose-cells-java-set-active-cell-excel/)
 Aprenda a definir uma célula ativa no Excel usando Aspose.Cells para Java. Este guia cobre instalação, configuração e aplicações práticas para manipulação eficiente de planilhas.
 

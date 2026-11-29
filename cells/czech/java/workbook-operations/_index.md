@@ -26,6 +26,9 @@ Naše tutoriály pro práci se sešity poskytují komplexní návod pro programo
 
 ## Dostupné tutoriály
 
+### [How to create XLSB workbook in Java – step‑by‑step guide](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+
 ### [Aspose.Cells Java: Vytváření a ukládání sešitů Excelu – Podrobný návod](./aspose-cells-java-create-save-excel-workbooks/)
 Naučte se, jak automatizovat vytváření a správu sešitů aplikace Excel pomocí Aspose.Cells pro Javu. Tato příručka se zabývá vytvářením instancí, ukládáním a nastavováním vlastností stránky.
 

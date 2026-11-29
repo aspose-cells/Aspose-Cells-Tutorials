@@ -76,6 +76,9 @@ En kodhandledning för Aspose.Cells Java
 ### [Tvinga full beräkning och ladda Excel-arbetsbok dynamiskt](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Lär dig hur du tvingar en fullständig beräkning och dynamiskt laddar en Excel-arbetsbok med Aspose.Cells för Java.
 
+### [Hur man använder Aspose.Cells för att beräkna formler i Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+En guide som visar hur du använder Aspose.Cells för att beräkna Excel‑formler i Java‑applikationer.
+
 ## Ytterligare resurser
 - [Aspose.Cells för Java-dokumentation](https://docs.aspose.com/cells/java/)
 - [Aspose.Cells för Java API‑referens](https://reference.aspose.com/cells/java/)

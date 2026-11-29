@@ -539,3 +539,5 @@ Lär dig hur du skapar en ny Excel-arbetsbok i Java med Aspose.Cells steg för s
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
+
+### [Hur man skapar XLSB-arbetsbok i Java – steg‑för‑steg‑guide](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)

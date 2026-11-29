@@ -77,6 +77,9 @@ Leer hoe u alle formules in een Excel‑werkboek opnieuw kunt berekenen met Aspo
 ### [Forceer volledige berekening en laad Excel-werkmap dynamisch](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Leer hoe u een volledige berekening dwingt en een Excel-werkmap dynamisch laadt met Aspose.Cells voor Java.
 
+### [Hoe Aspose.Cells te gebruiken om formules te berekenen in Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Een code‑tutorial die laat zien hoe u formules in Excel‑werkboeken berekent met Aspose.Cells voor Java.
+
 ## Aanvullende bronnen
 - [Aspose.Cells voor Java-documentatie](https://docs.aspose.com/cells/java/)
 - [Aspose.Cells voor Java API‑referentie](https://reference.aspose.com/cells/java/)

@@ -141,7 +141,7 @@ Học cách quản lý các phiên bản và định dạng sổ làm việc Exc
 Học cách tự động hóa các tác vụ Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, tải, tạo, sao chép và lưu sổ làm việc hiệu quả.
 
 ### [Làm chủ thao tác sổ làm việc với Aspose.Cells cho Java: Hướng dẫn toàn diện](./aspose-cells-java-workbook-manipulation-guide/)
-Học cách tự động hóa thao tác sổ làm việc Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tạo, sửa đổi và lưu sổ làm việc hiệu quả.
+Học cách tự động hóa thao tác sổ làm việc Excel bằng Aspose.Cells cho Java. Hướng dẫn này bao gồm cách tạo, sửa đổi và lưu sổ làm việc hiệu quả.
 
 ### [Làm chủ Aspose.Cells Java: Quản lý sổ làm việc hiệu quả trong bộ nhớ](./aspose-cells-java-workbook-memory-management/)
 Tìm hiểu cách tạo, lưu và tải sổ làm việc Excel bằng Aspose.Cells for Java trực tiếp từ bộ nhớ. Tối ưu hóa quy trình làm việc của bạn với kích thước giấy tùy chỉnh và chuyển đổi PDF.
@@ -167,6 +167,10 @@ Tìm hiểu cách lưu sổ làm việc Excel vào tệp và sao chép các vùn
 Hướng dẫn chi tiết cách lưu sổ làm việc Excel dưới dạng XLSX bằng Aspose.Cells cho Java, bao gồm thiết lập, lưu và các tùy chọn nâng cao.
 ### [Tạo sổ làm việc mới trong Java – Hướng dẫn từng bước](./create-new-workbook-in-java-step-by-step-guide/)
 Hướng dẫn chi tiết cách tạo một sổ làm việc Excel mới trong Java bằng Aspose.Cells, bao gồm các bước cài đặt và mã mẫu.
+
+### [Cách tạo sổ làm việc XLSB trong Java – hướng dẫn từng bước](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+Tìm hiểu cách tạo sổ làm việc XLSB trong Java bằng Aspose.Cells, bao gồm các bước cài đặt, mã mẫu và lưu tệp.
+
 ### [Tạo Sổ làm việc Lịch Nhật Bản – Hướng dẫn Java đầy đủ](./create-workbook-japanese-calendar-complete-java-tutorial/)
 Tìm hiểu cách tạo sổ làm việc với lịch Nhật Bản trong Java bằng Aspose.Cells, bao gồm các bước chi tiết và ví dụ mã đầy đủ.
 ### [Tạo sổ làm việc XLSB bằng chương trình – Hướng dẫn Java đầy đủ](./create-xlsb-workbook-programmatically-full-java-guide/)
@@ -456,6 +460,7 @@ Tìm hiểu cách mở và quản lý các tệp Excel 95/5.0 XLS dễ dàng b�
 Tìm hiểu cách mở các tệp Microsoft Excel cũ một cách liền mạch bằng thư viện Aspose.Cells mạnh mẽ trong Java. Khám phá thiết lập, cách sử dụng và các ứng dụng thực tế.
 ### [Mở sổ làm việc Excel từ Stream bằng Aspose.Cells Java](./open-excel-workbook-stream-aspose-cells-java/)
 Hướng dẫn mã cho Aspose.Words Java
+
 ### [Cách mở và lấy tên tệp từ tệp XLSX bằng Aspose.Cells trong Java](./open-retrieve-filenames-excel-aspose-cells-java/)
 Tìm hiểu cách xử lý hiệu quả các tệp Excel bằng Aspose.Cells for Java bằng cách mở các tệp XLSX và lấy tên tệp. Tối ưu hóa các hoạt động bảng tính của bạn ngay hôm nay.
 ### [Cách mở tệp TSV bằng Aspose.Cells cho Java (Hướng dẫn từng bước)](./open-tsv-files-aspose-cells-java/)

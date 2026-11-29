@@ -67,18 +67,33 @@ Naučte se, jak pomocí Aspose.Cells pro Javu převést sešit do PDF s podrobn�
 ### [Jak uložit sešit jako PDF s číselnou přesností v Javě](./how-to-save-workbook-as-pdf-with-numeric-precision-in-java/)
 Naučte se, jak uložit Excel sešit jako PDF s nastavením číselné přesnosti pomocí Aspose.Cells pro Javu.
 ### [Převod XLSX na PPTX – Kompletní průvodce exportem editovatelných tvarů](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
-Naučte se, jak převést soubor XLSX na PPTX a exportovat editovatelné tvary pomocí Aspose.Cells pro Javu.
 ### [Jak exportovat Excel do PPTX s editovatelnými tvary](./how-to-export-excel-to-pptx-with-editable-shapes/)
 Naučte se exportovat soubory Excel do PPTX a zachovat editovatelné tvary pomocí Aspose.Cells pro Javu.
-### [Převod JSON na XLSX pomocí Aspose.Cells Java – Kompletní průvodce](./convert-json-to-xlsx-with-aspose-cells-full-guide/)
-Naučte se, jak převést soubory JSON do formátu XLSX pomocí Aspose.Cells pro Javu v podrobném průvodci.
-### [Vložení fontů do HTML – Excel do HTML s úplným vložením fontů](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
-Naučte se, jak exportovat Excel do HTML s plným vložením všech použitých fontů pomocí Aspose.Cells pro Javu.
-### [Převod Markdown do Excelu – Kompletní průvodce pomocí Aspose.Cells](./convert-markdown-to-excel-complete-guide-using-aspose-cells/)
-Naučte se, jak převést soubory Markdown do Excelu pomocí Aspose.Cells. Podrobný návod se zdrojovým kódem pro snadnou konverzi.
-### [Převod markdownu do tabulky v Javě – krok za krokem průvodce](./convert-markdown-to-spreadsheet-in-java-step-by-step-guide/)
-Naučte se, jak převést soubory markdown do formátu Excel v Javě pomocí Aspose.Cells, s podrobným ukázkovým kódem.
-### [Jak exportovat Excel do SVG – Kompletní průvodce v Javě](./how-to-export-excel-to-svg-complete-java-guide/)
+### [Převod xlsx na pptx pomocí Aspose.Cells – kompletní průvodce pro Javu](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+Naučte se, jak převést soubory XLSX na PPTX v Javě pomocí Aspose.Cells v podrobném průvodci s ukázkovým kódem.
+### [Převod XLSX do PowerPointu pomocí Javy – kompletní průvodce](./convert-xlsx-to-powerpoint-with-java-complete-guide/)
+Naučte se, jak převést soubory XLSX do prezentací PowerPoint pomocí Aspose.Cells a Aspose.Slides v Javě.
+### [Export Excel do HTML – Complete Guide with Frozen Panes](./export-excel-to-html-complete-guide-with-frozen-panes/)
+Naučte se exportovat Excel do HTML s kompletním návodem, včetně zmrazení řádků a sloupců pro lepší čitelnost.
+### [Vytvoření Excelu z JSON – Kompletní krok‑za‑krokem průvodce](./create-excel-from-json-full-step-by-step-guide/)
+Naučte se, jak pomocí Aspose.Cells pro Javu vytvořit soubor Excel z dat JSON pomocí podrobného návodu s ukázkovým kódem.
+### [Střídavé barvy sloupců v Excelu – Import DataTable s formátováním](./alternating-column-colors-in-excel-import-datatable-with-for/)
+Naučte se, jak importovat DataTable do Excelu s automatickým střídáním barev sloupců a zachováním formátování.
+### [Jak exportovat CSV z buněk Excelu – Kompletní průvodce](./how-to-export-csv-from-excel-cells-complete-guide/)
+Naučte se, jak exportovat data do CSV z buněk Excelu pomocí Aspose.Cells pro Javu. Podrobný návod se zdrojovým kódem.
+### [Uložení Excelu jako TSV – Kompletní průvodce exportem listů do textu](./save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/)
+Naučte se, jak exportovat listy Excelu do formátu TSV (text s oddělovačem tabulátoru) pomocí Aspose.Cells pro Javu.
+### [Jak vložit písma do SVG z Excelu – Kompletní průvodce v Javě](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
+Naučte se, jak vložit písma do SVG souborů generovaných z Excelu pomocí Aspose.Cells pro Javu.
+### [Vložení písem do HTML – Převod Excelu na HTML a uložení sešitu](./embed-fonts-in-html-convert-excel-to-html-save-workbook/)
+Naučte se, jak vložit písma do HTML souborů z Excelu a uložit sešit pomocí Aspose.Cells pro Javu.
+### [Převod Excelu do PPTX: Kompletní průvodce pro Javu](./convert-excel-to-pptx-complete-java-guide/)
+Naučte se, jak převést soubory Excel do PowerPoint PPTX pomocí Aspose.Cells pro Javu s podrobným příkladem kódu.
+### [Převod Excelu do PDF/A pomocí Javy – Kompletní průvodce krok za krokem](./convert-excel-to-pdf-a-with-java-complete-step-by-step-guide/)
+Naučte se, jak převést soubory Excel do formátu PDF/A pomocí Aspose.Cells pro Javu s podrobným krok za krokem návodem.
+### [Export grafu jako obrázek – Kompletní průvodce převodem Excelu do Wordu](./export-chart-as-image-complete-guide-to-convert-excel-to-wor/)
+Naučte se, jak exportovat grafy z Excelu jako obrázky a vložit je do dokumentu Word pomocí Aspose.Cells pro Javu.
+### [Jak exportovat Excel do SVG – krok za krokem průvodce v Javě](./how-to-export-excel-to-svg-step-by-step-java-guide/)
 Naučte se, jak pomocí Aspose.Cells pro Javu exportovat soubory Excel do formátu SVG s podrobným ukázkovým kódem.
 ### [Jak exportovat Excel do SVG – krok za krokem průvodce v Javě](./how-to-export-excel-to-svg-step-by-step-java-guide/)
 Naučte se, jak exportovat soubory Excel do formátu SVG pomocí Aspose.Cells pro Javu. Podrobný návod s ukázkovým kódem.
@@ -122,62 +137,15 @@ Kompletní průvodce exportem souborů Excel do HTML v Javě pomocí Aspose.Cell
 Naučte se, jak při exportu Excelu do SVG vložit písma přímo do SVG souboru pomocí Aspose.Cells pro Javu.
 ### [Jak exportovat Excel do TXT s omezeným počtem významných číslic v Javě](./how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 ### [Jak exportovat Excel jako text s tabulátorem odděleným výstupem](./how-to-export-excel-as-text-with-tab-delimited-output/)
-### [Jak exportovat Excel do PowerPointu pomocí Aspose.Cells – krok za krokem](./how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/)
-### [Export JSON do Excelu pomocí Aspose.Cells v Javě](./export-json-to-excel-with-aspose-cells-in-java/)
-Naučte se, jak exportovat data z JSON do souboru Excel pomocí Aspose.Cells pro Javu.
-### [Jak načíst JSON do Excelu pomocí Aspose.Cells pro Javu](./how-to-load-json-into-excel-with-aspose-cells-for-java/)
-Naučte se, jak načíst soubory JSON do Excelu pomocí Aspose.Cells pro Javu s podrobným ukázkovým kódem.
-### [Vytvoření Excelu z JSON – Kompletní Java průvodce s Aspose.Cells](./create-excel-from-json-full-java-guide-with-aspose-cells/)
-Naučte se, jak vytvořit soubor Excel z JSON pomocí Aspose.Cells v Javě s podrobným ukázkovým kódem.
-### [Uložení sešitu jako XLSX – Generování XLSX z JSON](./save-workbook-as-xlsx-generate-xlsx-from-json/)
-Naučte se, jak pomocí Smart Marker uložit sešit jako XLSX a exportovat objednávky do Excelu s Aspose.Cells pro Javu.
-### [Jak stylovat Excel – Importovat DataTable s vlastním formátováním v Javě](./how-to-style-excel-import-datatable-with-custom-formatting-i/)
-Naučte se, jak importovat DataTable do Excelu s vlastním formátováním pomocí Aspose.Cells pro Javu.
-### [Uložení sešitu jako CSV – Kompletní Java průvodce exportem Excelu do CSV](./save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-Kompletní návod, jak převést soubory XLSX na CSV v Javě pomocí Aspose.Cells.
-### [Uložení sešitu jako CSV pomocí Aspose.Cells pro Javu – krok za krokem](./save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-Naučte se, jak uložit sešit jako CSV pomocí Aspose.Cells pro Javu v podrobném průvodci krok za krokem.
-### [Jak uložit sešit jako CSV s přesným číselným formátováním v Javě](./how-to-save-workbook-as-csv-with-precise-numeric-formatting/)
-Naučte se, jak uložit sešit jako CSV s přesným číselným formátováním pomocí Aspose.Cells pro Javu.
-### [Export vzorců v Javě – Převod buněk Excelu na text](./include-formulas-export-in-java-convert-excel-cells-to-text/)
-### [Vytvoření Wordu z Excelu – Kompletní průvodce exportem XLSX](./create-word-from-excel-complete-guide-to-exporting-xlsx/)
-Naučte se, jak vytvořit dokument Word z Excelu a exportovat data do formátu XLSX pomocí Aspose.Cells pro Javu.
-### [Jak vložit písma do HTML z Excelu – Kompletní průvodce](./how-to-embed-fonts-in-html-from-excel-full-guide/)
-Naučte se, jak vložit písma do HTML souborů z Excelu pomocí Aspose.Cells pro Javu. Kompletní průvodce s ukázkovým kódem.
-### [Jak exportovat PPTX z Excelu – Kompletní průvodce v Javě](./how-to-export-pptx-from-excel-complete-java-guide/)
-Naučte se, jak exportovat PPTX soubory z Excelu pomocí Aspose.Cells pro Javu. Podrobný návod s ukázkovým kódem.
-### [Vložení JSON do Excelu pomocí Aspose Cells – Kompletní průvodce v Javě](./insert-json-into-excel-with-aspose-cells-full-java-guide/)
-Naučte se, jak vložit data JSON do souboru Excel pomocí Aspose.Cells pro Javu s podrobným ukázkovým kódem.
-### [Export Excel do TXT pomocí Javy – Kompletní průvodce krok za krokem](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
-Naučte se, jak exportovat data z Excelu do formátu TXT pomocí Aspose.Cells pro Javu. Podrobný návod s ukázkovým kódem.
-### [Nastavit vlastní oddělovač buněk – Export tabulky Excel do TXT](./set-custom-cell-separator-export-excel-table-to-txt/)
-Naučte se, jak nastavit vlastní oddělovač buněk při exportu tabulky Excel do souboru TXT pomocí Aspose.Cells pro Javu.
-### [Vytvoření Excelu z JSON pomocí Aspose Cells – Kompletní průvodce v Javě](./create-excel-from-json-with-aspose-cells-full-java-guide/)
-Naučte se, jak vytvořit soubor Excel z JSON pomocí Aspose.Cells v Javě. Kompletní návod se zdrojovým kódem.
-### [Jak exportovat Excel do PowerPointu – krok za krokem](./how-to-export-excel-to-powerpoint-step-by-step-guide/)
-Naučte se, jak převést soubory Excel do prezentací PowerPoint pomocí Aspose.Cells pro Javu.
-### [Export vybraných buněk do CSV v Javě – kompletní průvodce](./export-selected-cells-to-csv-in-java-complete-guide/)
-Naučte se, jak exportovat vybrané buňky do CSV pomocí Aspose.Cells pro Javu.
-### [Jak nastavit oblast tisku v Excelu a exportovat do PowerPointu](./how-to-set-print-area-excel-and-export-to-powerpoint/)
-Naučte se nastavit oblast tisku v Excelu a exportovat ji do PowerPointu pomocí Aspose.Cells pro Javu.
-### [Jak použít Aspose Smart Markers pro převod JSON do Excelu v Javě](./how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
-Naučte se, jak pomocí Aspose Smart Markers v Javě převést data z JSON do souboru Excel s praktickým ukázkovým kódem.
+### [Jak exportovat Excel do TXT pomocí Javy – Kompletní průvodce krok za krokem](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
 ### [Jak exportovat Excel do TXT s Aspose.Cells a řídit desetinnou přesnost](./how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/)
-Naučte se exportovat data z Excelu do formátu TXT a nastavit požadovanou přesnost desetinných čísel pomocí Aspose.Cells.
-### [Jak exportovat Excel do PowerPointu pomocí Javy](./how-to-export-excel-to-powerpoint-with-java/)
-Naučte se, jak převést soubory Excel do PowerPointu pomocí Aspose.Cells pro Javu.
-### [Jak exportovat list Excelu do PowerPointu pomocí Aspose.Cells v Javě](./how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-Naučte se, jak exportovat list Excelu do PowerPointu pomocí Aspose.Cells v Javě. Praktický návod s ukázkovým kódem pro snadnou konverzi.
-### [Jak převést JSON do Excelu a naplnit Excel z JSON pomocí Aspose.Cells](./how-to-convert-json-to-excel-and-populate-excel-from-json-us/)
-### [Jak exportovat list do CSV s přesností v Javě](./how-to-export-worksheet-to-csv-with-precision-in-java/)
-Naučte se exportovat list do CSV s nastavením přesnosti v Javě.
-### [Uložení sešitu jako CSV pomocí Aspose.Cells pro Javu – krok za krokem](./save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-Naučte se, jak uložit sešit jako CSV pomocí Aspose.Cells pro Javu v podrobném průvodci krok za krokem.
+### [Jak exportovat txt z Excelu pomocí Javy a Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 
-### [Jak vytvořit sešit Excel v Javě s JSON daty](./how-to-create-excel-workbook-in-java-with-json-data/)
-
-### [Jak vložit písma při ukládání Excelu jako HTML – kompletní průvodce](./how-to-embed-fonts-when-saving-excel-as-html-complete-guide/)
-Naučte se, jak při ukládání sešitu Excel do HTML vložit písma, aby výstup vypadal správně, v kompletním průvodci.
+### [Jak exportovat Excel do TXT s omezeným počtem významných číslic v Javě](./how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+### [Jak exportovat Excel jako text s tabulátorem odděleným výstupem](./how-to-export-excel-as-text-with-tab-delimited-output/)
+### [Jak exportovat Excel do TXT pomocí Javy – Kompletní průvodce krok za krokem](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
+### [Jak exportovat Excel do TXT s Aspose.Cells a řídit desetinnou přesnost](./how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/)
+### [Jak exportovat txt z Excelu pomocí Javy a Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

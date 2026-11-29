@@ -76,6 +76,8 @@
 ### [Μετατροπή XLSX σε PPTX – Πλήρης Οδηγός για Εξαγωγή Επεξεργάσιμων Σχημάτων](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
 ### [Πώς να εξάγετε Excel σε PPTX με επεξεργάσιμα σχήματα](./how-to-export-excel-to-pptx-with-editable-shapes/)
 Μάθετε πώς να μετατρέψετε φύλλα Excel σε αρχεία PPTX με επεξεργάσιμα σχήματα χρησιμοποιώντας Aspose.Cells για Java.
+### [Μετατροπή xlsx σε pptx με Aspose.Cells – πλήρης οδηγός Java](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+Μάθετε πώς να μετατρέψετε αρχεία XLSX σε PPTX χρησιμοποιώντας Aspose.Cells για Java με πλήρη οδηγό βήμα‑βήμα.
 ### [Ενσωμάτωση γραμματοσειρών HTML – Excel σε HTML με πλήρη ενσωμάτωση](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
 Μάθετε πώς να εξάγετε αρχεία Excel σε HTML με πλήρη ενσωμάτωση γραμματοσειρών, διασφαλίζοντας σωστή εμφάνιση σε όλα τα προγράμματα περιήγησης.
 ### [Πώς να ενσωματώσετε γραμματοσειρές σε HTML από το Excel – Πλήρης Οδηγός](./how-to-embed-fonts-in-html-from-excel-full-guide/)
@@ -84,6 +86,8 @@
 Μάθετε πώς να ενσωματώσετε γραμματοσειρές σε αρχεία HTML κατά την αποθήκευση του Excel, ακολουθώντας έναν πλήρη οδηγό βήμα‑βήμα.
 ### [Δημιουργία Excel από JSON – Πλήρης Οδηγός Java με Aspose.Cells](./create-excel-from-json-full-java-guide-with-aspose-cells/)
 Μάθετε πώς να δημιουργήσετε αρχεία Excel από δεδομένα JSON χρησιμοποιώντας το Aspose.Cells για Java. Οδηγός βήμα προς βήμα με πηγαίο κώδικα.
+### [Πώς να ενσωματώσετε γραμματοσειρές σε HTML από το Excel – Πλήρης Οδηγός](./how-to-embed-fonts-in-html-from-excel-full-guide/)
+Μάθετε πώς να ενσωματώσετε γραμματοσειρές σε αρχεία HTML εξάγοντας τα από ένα βιβλίο εργασίας Excel με Aspose.Cells για Java.
 ### [Πώς να ενσωματώσετε γραμματοσειρές σε HTML από το Excel – Πλήρης Οδηγός](./how-to-embed-fonts-in-html-from-excel-full-guide/)
 Μάθετε πώς να ενσωματώσετε γραμματοσειρές σε αρχεία HTML εξάγοντας τα από ένα βιβλίο εργασίας Excel με Aspose.Cells για Java.
 ### [Δημιουργία Excel από JSON – Πλήρης Οδηγός Java με Aspose.Cells](./create-excel-from-json-full-java-guide-with-aspose-cells/)
@@ -117,6 +121,8 @@
 ### [Πώς να εισάγετε λίστα στο Excel και να μορφοποιήσετε στήλες σε Java](./how-to-import-list-to-excel-and-style-columns-in-java/)
 ### [Πώς να εξάγετε Excel σε TXT με περιορισμένα σημαντικά ψηφία χρησιμοποιώντας Java](./how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 Μάθετε πώς να ρυθμίσετε τα σημαντικά ψηφία και να εξάγετε συγκεκριμένο εύρος κελιών σε αρχείο CSV χρησιμοποιώντας το Aspose.Cells για Java.
+### [Πώς να εξάγετε txt από το Excel χρησιμοποιώντας Java και Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+Μάθετε πώς να εξάγετε δεδομένα Excel σε αρχείο txt με Java και Aspose.Cells, βήμα‑βήμα οδηγίες και κώδικα.
 ### [Πώς να εξάγετε Excel ως κείμενο με διαχωριστικό Tab](./how-to-export-excel-as-text-with-tab-delimited-output/)
 Μάθετε πώς να εξάγετε φύλλα Excel σε αρχείο κειμένου με διαχωριστικό Tab χρησιμοποιώντας Aspose.Cells για Java.
 ### [Πώς να εξάγετε Excel σε PowerPoint με το Aspose.Cells – οδηγός βήμα‑βήμα](./how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/)

@@ -77,6 +77,8 @@ Aspose.Words Java 代码教程
 
 ### [使用 Aspose.Cells 与智能标记填充 Excel 数据](./populate-excel-aspose-cells-smart-markers/)
 
+### [如何使用 Aspose.Cells 在 Java 中创建 Excel 工作簿并写入日期到单元格](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+
 Aspose.Words Java 代码教程
 
 ### [使用 Aspose.Cells Java 设置 Excel 列宽](./set-column-width-excel-aspose-cells-java/)

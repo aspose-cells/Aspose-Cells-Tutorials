@@ -77,6 +77,9 @@ Apprenez à recalculer toutes les formules d’un classeur Excel en Java avec As
 ### [Forcer le calcul complet et charger dynamiquement le classeur Excel](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Apprenez à forcer le calcul complet et à charger dynamiquement un classeur Excel avec Aspose.Cells for Java.
 
+### [Comment utiliser Aspose.Cells pour calculer des formules en Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Apprenez à calculer des formules Excel avec Aspose.Cells en Java.
+
 ## Ressources supplémentaires
 - [Documentation Aspose.Cells for Java](https://docs.aspose.com/cells/java/)
 - [Référence API Aspose.Cells for Java](https://reference.aspose.com/cells/java/)

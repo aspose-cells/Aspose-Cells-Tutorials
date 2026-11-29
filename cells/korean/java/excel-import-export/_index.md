@@ -112,7 +112,9 @@ Aspose.Cells for Java를 사용하여 Excel에서 SVG로 글꼴을 삽입하는 
 ### [HTML에 글꼴 삽입 – Excel을 HTML로 변환하고 워크북 저장](./embed-fonts-in-html-convert-excel-to-html-save-workbook/)
 Aspose.Cells for Java를 사용하여 Excel 파일을 HTML로 변환하고, 글꼴을 삽입한 뒤 워크북을 저장하는 방법을 단계별로 안내합니다.
 ### [Excel을 PPTX로 변환: 완전한 Java 가이드](./convert-excel-to-pptx-complete-java-guide/)
-Aspose.Cells for Java를 사용하여 Excel 파일을 PPTX 프레젠테이션으로 변환하는 방법을 단계별로 안내합니다.
+Aspose.Cells for Java를 사용해 Excel 파일을 PPTX 프레젠테이션으로 변환하는 전체 과정을 단계별로 안내합니다.
+### [Aspose.Cells로 xlsx를 pptx로 변환 – 완전 Java 가이드](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+Aspose.Cells를 사용하여 xlsx 파일을 pptx 프레젠테이션으로 변환하는 전체 단계별 가이드.
 ### [차트를 이미지로 내보내기 – Excel을 Word로 변환하는 완전 가이드](./export-chart-as-image-complete-guide-to-convert-excel-to-wor/)
 Aspose.Cells for Java를 사용하여 Excel 차트를 이미지로 내보내고 Word 문서에 삽입하는 방법을 단계별로 안내합니다.
 ### [Excel을 SVG로 내보내는 방법 – 단계별 Java 가이드](./how-to-export-excel-to-svg-step-by-step-java-guide/)
@@ -189,6 +191,8 @@ Aspose.Cells for Java를 사용하여 Excel 파일을 HTML로 변환하고, 글�
 ### [Excel을 HTML로 저장할 때 글꼴 삽입 방법 – 완전 가이드](./how-to-embed-fonts-when-saving-excel-as-html-complete-guide/)
 Aspose.Cells for Java를 사용해 Excel을 HTML로 저장하면서 모든 글꼴을 포함하는 전체 단계별 가이드를 확인하세요.
 ### [Java를 사용한 JSON을 Excel로 내보내기 – 완전 단계별 가이드](./export-json-to-excel-with-java-complete-step-by-step-guide/)
+
+### [Java와 Aspose.Cells를 사용하여 Excel에서 txt 내보내기](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

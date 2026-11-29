@@ -26,6 +26,9 @@ nostri tutorial sulle operazioni con le cartelle di lavoro offrono una guida com
 
 ## Tutorial disponibili
 
+### [How to create XLSB workbook in Java – step‑by‑step guide](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+
 ### [Aspose.Cells Java: creare e salvare cartelle di lavoro di Excel - Una guida passo passo](./aspose-cells-java-create-save-excel-workbooks/)
 Scopri come automatizzare la creazione e la gestione di cartelle di lavoro Excel utilizzando Aspose.Cells per Java. Questa guida illustra come creare istanze, salvare e impostare le proprietà di impostazione pagina.
 

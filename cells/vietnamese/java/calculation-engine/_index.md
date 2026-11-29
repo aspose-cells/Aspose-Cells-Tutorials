@@ -75,6 +75,9 @@ Hướng dẫn cách tính lại toàn bộ công thức trong workbook Excel b�
 ### [Buộc tính toán đầy đủ và tải workbook Excel một cách động](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Hướng dẫn cách buộc tính toán toàn bộ và tải workbook Excel một cách động trong Java
 
+### [Cách sử dụng Aspose.Cells để tính công thức trong Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Hướng dẫn chi tiết cách tính các công thức Excel bằng Aspose.Cells trong Java.
+
 ## Tài nguyên bổ sung
 - [Tài liệu Aspose.Cells cho Java](https://docs.aspose.com/cells/java/)
 - [Tham chiếu API Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

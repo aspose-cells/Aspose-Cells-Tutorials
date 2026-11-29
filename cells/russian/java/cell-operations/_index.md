@@ -83,6 +83,8 @@ weight: 4
 ### [Получить дату и время из ячейки в Java Excel – Полное руководство](./get-datetime-from-cell-in-java-excel-complete-guide/)
 Узнайте, как извлечь значение даты и времени из ячеек Excel с помощью Aspose.Cells для Java, включая настройку форматов и обработку часовых поясов.
 
+### [Как создать книгу Excel и записать дату в ячейку с помощью Aspose.Cells в Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+
 ## Дополнительные ресурсы
 
 - [Документация Aspose.Cells for Java](https://docs.aspose.com/cells/java/)

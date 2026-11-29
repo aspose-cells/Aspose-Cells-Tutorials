@@ -214,8 +214,11 @@ Aspose.Words Java 程式碼教程
 
 ### [以程式方式建立 XLSB 工作簿 – 完整 Java 指南](./create-xlsb-workbook-programmatically-full-java-guide/)
 了解如何使用 Aspose.Cells for Java 程式化建立 XLSB 工作簿，並設定與儲存相關屬性。
+
 ### [如何使用 Aspose.Cells for Java 儲存具有自訂屬性的 xlsb 檔案](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-了解如何使用 Aspose.Cells for Java 儲存帶有自訂屬性的 xlsb 檔案。
+
+### [如何在 Java 中建立 XLSB 工作簿 – 逐步指南](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+了解如何使用 Aspose.Cells for Java 程式化建立 XLSB 工作簿，涵蓋設定與儲存的完整步驟。
 
 ### [使用 Aspose.Cells for Java 建立和存取 Excel 工作表、新增 PDF 書籤](./create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 了解如何使用 Aspose.Cells for Java 建立和存取 Excel 表格、在 PDF 中新增書籤以及簡化文件導覽。
@@ -504,7 +507,7 @@ Aspose.Words Java 程式碼教程
 ### [在 Java 中儲存新工作簿 – 複製範圍於工作簿之間教學](./save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 ### [Java 建立 Excel 檔案，新增自訂屬性並儲存為 XLSB](./java-create-excel-file-add-custom-property-and-save-as-xlsb/)
 了解如何使用 Aspose.Cells for Java 建立 Excel 檔案、加入自訂屬性，並儲存為 XLSB 格式。
-### [如何使用 Aspose.Cells for Java 在 Excel 中新增自訂屬性 – 完整指南](./how-to-add-custom-property-in-excel-using-java-complete-guid/)
+### [如何使用 Aspose.Cells for Java 在 Excel 中新增自訂屬性 – 完整指南](./how-to-add-custom-property-in-excel-using-aspose-c/)
 了解如何使用 Aspose.Cells for Java 在 Excel 工作簿中新增自訂屬性並儲存。
 ### [Aspose.Cells Java：建立新工作簿 – 完整指南](./create-new-workbook-java-complete-guide/)
 

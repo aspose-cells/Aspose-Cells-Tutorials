@@ -71,6 +71,9 @@ Erfahren Sie, wie Sie mit Aspose.Cells für Java alle Formeln in einer Excel‑A
 ### [Vollständige Berechnung erzwingen und Excel‑Arbeitsmappe dynamisch laden](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Ein Code‑Tutorial, das zeigt, wie man die komplette Berechnung auslöst und Arbeitsmappen dynamisch lädt.
 
+### [Wie man Aspose.Cells verwendet, um Formeln in Java zu berechnen](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Ein Code‑Tutorial, das zeigt, wie Formeln mit Aspose.Cells in Java berechnet werden.
+
 ## Zusätzliche Ressourcen
 - [Aspose.Cells für Java Dokumentation](https://docs.aspose.com/cells/java/)
 - [Aspose.Cells für Java API‑Referenz](https://reference.aspose.com/cells/java/)

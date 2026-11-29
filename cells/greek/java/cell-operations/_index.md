@@ -83,6 +83,8 @@ weight: 4
 ### [Ανάλυση ημερομηνίας ιαπωνικής εποχής από το Excel σε Java – Πλήρης οδηγός](./parse-japanese-era-date-from-excel-in-java-full-guide/)
 Μάθετε πώς να εξάγετε και να μετατρέπετε ημερομηνίες ιαπωνικής εποχής από αρχεία Excel χρησιμοποιώντας το Aspose.Cells για Java.
 
+### [Πώς να δημιουργήσετε βιβλίο εργασίας Excel και να γράψετε ημερομηνία σε κελί χρησιμοποιώντας Aspose.Cells σε Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+
 ## Πρόσθετοι Πόροι
 
 - [Τεκμηρίωση Aspose.Cells για Java](https://docs.aspose.com/cells/java/)

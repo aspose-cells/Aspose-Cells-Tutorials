@@ -59,6 +59,9 @@ Aspose.Words Java 的代码教程
 ### [如何在 Java 中使用 Aspose.Cells 强制公式计算](./how-to-force-formula-calculation-in-java-with-aspose-cells/)
 演示如何使用 Aspose.Cells 在 Java 环境下强制重新计算工作簿中的公式。
 
+### [如何在 Java 中使用 Aspose.Cells 计算公式](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+演示如何使用 Aspose.Cells 在 Java 中计算 Excel 公式。
+
 ### [强制完整计算并动态加载 Excel 工作簿](./force-full-calculation-and-load-excel-workbook-dynamically/)
 演示如何在 Java 中强制完整计算并动态加载工作簿。
 

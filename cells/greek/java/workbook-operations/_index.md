@@ -518,6 +518,9 @@
 
 ### [Πώς να ορίσετε το locale σε ένα βιβλίο εργασίας Java χρησιμοποιώντας το Aspose.Cells](./how-to-set-locale-in-a-java-workbook-using-aspose-cells/)
 
+### [Πώς να δημιουργήσετε XLSB βιβλίο εργασίας σε Java – οδηγός βήμα‑βήμα](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+Μάθετε πώς να δημιουργήσετε ένα βιβλίο εργασίας XLSB σε Java με πλήρη παραδείγματα κώδικα και βήματα.
+
 ## Πρόσθετοι Πόροι
 
 - [Aspose.Cells για τεκμηρίωση Java](https://docs.aspose.com/cells/java/)

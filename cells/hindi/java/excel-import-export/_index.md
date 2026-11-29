@@ -31,6 +31,7 @@ Aspose.Cells for Java के साथ एक्सेल आयात और �
 ## एक्सेल आयात निर्यात ट्यूटोरियल
 ### [How to export Excel to PPTX with editable shapes](./how-to-export-excel-to-pptx-with-editable-shapes/)
 
+### [Aspose.Cells के साथ xlsx को pptx में बदलें – पूर्ण जावा गाइड](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
 
 ### [बल्क डेटा आयात एक्सेल](./bulk-data-import-excel/)
 Aspose.Cells for Java API का उपयोग करके Excel से बल्क डेटा आयात करना सीखें। इस चरण-दर-स्टेप मार्गदर्शिका के साथ अपने डेटा प्रोसेसिंग को सुव्यवस्थित करें।
@@ -53,7 +54,7 @@ Aspose.Cells for Java का उपयोग करके Excel को PowerPoin
 जावा के लिए Aspose.Cells का उपयोग करके Excel से डेटा आयात करना सीखें। निर्बाध डेटा पुनर्प्राप्ति के लिए स्रोत कोड के साथ एक व्यापक गाइड।
 
 ### [एक्सेल को JSON में निर्यात करें](./export-excel-to-json/)
-### [एक्सेल आयात डेटा सत्यापन](./excel-import-data-validation/)
+### [Excel आयात डेटा सत्यापन](./excel-import-data-validation/)
 इस विस्तृत चरण‑दर‑स्तर मार्गदर्शिका के साथ Java के लिए Aspose.Cells का उपयोग करके Excel आयात डेटा सत्यापन को लागू करना सीखें। डेटा सटीकता सुनिश्चित करें और उपयोगकर्ता अनुभव को बेहतर बनाएँ। 
 ### [एक्सेल को HTML जावा में निर्यात करें](./export-excel-to-html-java/)
 जावा के लिए Aspose.Cells का उपयोग करके जावा में Excel को HTML में निर्यात करना सीखें। अपनी Excel फ़ाइलों को आसानी से HTML में बदलने के लिए स्रोत कोड के साथ इस चरण‑दर‑स्तर मार्गदर्शिका का पालन करें।
@@ -178,7 +179,7 @@ Aspose.Cells का उपयोग करके JSON डेटा से Excel 
 Aspose.Cells for Java का उपयोग करके कस्टम ऑब्जेक्ट्स को Excel में आयात करने की प्रक्रिया सीखें।
 
 ### [जावा में एक्सेल को HTML में निर्यात – पूर्ण चरण‑दर‑स्टेप गाइड](./export-excel-to-html-in-java-complete-step-by-step-guide/)
-Aspose.Cells for Java का उपयोग करके Excel को HTML में निर्यात करने की पूरी प्रक्रिया सीखें। विस्तृत कोड उदाहरणों के साथ चरण‑दर‑स्टेप मार्गदर्शिका।
+Aspose.Cells for Java का उपयोग करके Excel को HTML में निर्यात करने की पूरी प्रक्रिया सीखें। विस्तृत कोड उदाहरणों के साथ चरण‑दर‑स्टप मार्गदर्शिका।
 
 ### [Aspose.Cells के साथ डिलिमिटर सेट करके CSV के रूप में सहेजें](./how-to-set-delimiter-and-save-as-csv-with-aspose-cells/)
 Aspose.Cells API का उपयोग करके डिलिमिटर सेट करके डेटा को CSV फ़ाइल में सहेजना सीखें।
@@ -297,6 +298,10 @@ Aspose.Cells for Java का उपयोग करके JSON डेटा क�
 
 ### [जावा के साथ Excel को TXT में निर्यात – पूर्ण चरण‑दर‑स्टेप गाइड](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
 जावा के लिए Aspose.Cells का उपयोग करके Excel को TXT फ़ॉर्मेट में निर्यात करना सीखें। चरण‑दर‑स्टप गाइड के साथ आसान रूपांतरण।
+
+### [जावा के साथ Excel को TXT में निर्यात – पूर्ण चरण‑दर‑स्टेप गाइड](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
+
+### [जावा और Aspose.Cells का उपयोग करके Excel से txt निर्यात कैसे करें](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

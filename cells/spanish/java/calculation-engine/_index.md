@@ -65,6 +65,9 @@ Aprenda a abrir archivos XLSX, cargar libros de trabajo y recalcular todas las f
 ### [Fórmulas de matriz dinámica en Java: crear libro de Excel y calcular todas las fórmulas](./dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 Aprenda a crear libros de Excel en Java y a calcular automáticamente todas las fórmulas de matrices dinámicas para mejorar la eficiencia de sus hojas de cálculo.
 
+### [Cómo usar Aspose.Cells para calcular fórmulas en Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Aprende a calcular fórmulas de Excel en Java usando Aspose.Cells con ejemplos paso a paso.
+
 ### [Cómo actualizar libros de Excel en Java usando Aspose.Cells](./how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 Aprende a recargar y actualizar libros de Excel en tiempo de ejecución con Aspose.Cells para Java.
 

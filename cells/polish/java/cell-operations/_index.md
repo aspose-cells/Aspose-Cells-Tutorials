@@ -82,6 +82,8 @@ Dowiedz się, jak konwertować komórki Excela na ciągi znaków w Javie przy u�
 ### [Analiza daty japońskiej ery z Excela w Javie – pełny przewodnik](./parse-japanese-era-date-from-excel-in-java-full-guide/)
 Dowiedz się, jak odczytywać i konwertować daty japońskiej ery z plików Excel przy użyciu Aspose.Cells dla Java.
 
+### [Jak utworzyć skoroszyt Excel i zapisać datę w komórce przy użyciu Aspose.Cells w Javie](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+
 ## Dodatkowe zasoby
 
 - [Dokumentacja Aspose.Cells for Java](https://docs.aspose.com/cells/java/)

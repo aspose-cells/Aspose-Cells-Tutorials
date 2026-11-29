@@ -74,6 +74,9 @@ weight: 22
 ### [บังคับการคำนวณเต็มรูปแบบและโหลดเวิร์กบุ๊ก Excel อย่างไดนามิก](./force-full-calculation-and-load-excel-workbook-dynamically/)
 บังคับให้คำนวณทั้งหมดและโหลดไฟล์ Excel อย่างไดนามิกใน Java ด้วย Aspose.Cells
 
+### [วิธีใช้ Aspose.Cells เพื่อคำนวณสูตรใน Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+บทเรียนโค้ดสำหรับการคำนวณสูตรด้วย Aspose.Cells Java
+
 ## แหล่งข้อมูลเพิ่มเติม
 - [Aspose.Cells for Java Documentation](https://docs.aspose.com/cells/java/)
 - [Aspose.Cells for Java API Reference](https://reference.aspose.com/cells/java/)

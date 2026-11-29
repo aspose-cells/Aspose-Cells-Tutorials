@@ -70,6 +70,8 @@ Java와 Aspose.Cells를 활용해 워크북의 모든 수식을 한 번에 재�
 ### [전체 계산 강제 실행 및 Excel 워크북 동적 로드](./force-full-calculation-and-load-excel-workbook-dynamically/)
 전체 계산을 강제로 수행하고 Excel 워크북을 동적으로 로드하는 방법을 안내합니다.
 
+### [Aspose.Cells를 사용하여 Java에서 수식 계산하는 방법](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+
 ## 추가 리소스
 - [Aspose.Cells for Java 문서](https://docs.aspose.com/cells/java/)
 - [Aspose.Cells for Java API 레퍼런스](https://reference.aspose.com/cells/java/)

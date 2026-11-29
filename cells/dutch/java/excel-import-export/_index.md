@@ -77,6 +77,8 @@ Leer hoe u Excel-importgegevens kunt valideren met Aspose.Cells voor Java met de
 ### [Excel exporteren naar HTML Java](./export-excel-to-html-java/)
 ### [XLSX naar PPTX converteren – Complete gids voor het exporteren van bewerkbare vormen](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
 Leer hoe u Excel‑bestanden (XLSX) omzet naar PowerPoint‑presentaties (PPTX) en bewerkbare vormen exporteert met Aspose.Cells voor Java.
+### [XLSX naar PPTX converteren met Aspose.Cells – volledige Java‑gids](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+Leer hoe u een XLSX-bestand converteert naar PPTX met Aspose.Cells in Java, stap‑voor‑stap met voorbeeldcode.
 ### [JSON naar XLSX converteren met Aspose.Cells Java – Complete gids](./convert-json-to-xlsx-with-aspose-cells-java-full-guide/)
 Leer hoe u JSON-gegevens omzet naar XLSX-bestanden met Aspose.Cells voor Java in deze stapsgewijze volledige gids.
 ### [Lettertypen insluiten HTML – Excel naar HTML met volledige lettertype-inkapseling](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
@@ -164,6 +166,9 @@ Leer hoe u met Aspose.Cells voor Java Excel-werkbladen exporteert naar PPTX met 
 
 ### [Hoe een werkmap opslaan als CSV met precieze numerieke opmaak in Java](./how-to-save-workbook-as-csv-with-precise-numeric-formatting/)
 Leer hoe u een werkmap opslaat als CSV met nauwkeurige numerieke opmaak met Aspose.Cells voor Java.
+
+### [Hoe txt exporteren vanuit Excel met Java en Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+Leer hoe u met Aspose.Cells voor Java Excel-gegevens naar een txt-bestand exporteert in een paar stappen.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

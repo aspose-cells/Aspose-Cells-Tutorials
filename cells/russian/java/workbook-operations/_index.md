@@ -26,6 +26,9 @@
 
 ## Доступные обучающие материалы
 
+### [How to create XLSB workbook in Java – step‑by‑step guide](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+
 ### [Aspose.Cells Java: создание и сохранение рабочих книг Excel — пошаговое руководство](./aspose-cells-java-create-save-excel-workbooks/)
 Узнайте, как автоматизировать создание и управление книгами Excel с помощью Aspose.Cells для Java. В этом руководстве рассматривается создание экземпляров, сохранение и настройка свойств страницы.
 

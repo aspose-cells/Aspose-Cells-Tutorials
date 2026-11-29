@@ -100,6 +100,8 @@ Learn how to convert Excel cells to string values using Aspose.Cells for Java, c
 ### [Get datetime from cell in Java Excel – Complete Guide](./get-datetime-from-cell-in-java-excel-complete-guide/)
 Learn how to extract date and time values from Excel cells using Aspose.Cells for Java, with clear code examples.
 
+### [How to create excel workbook and write date to cell using Aspose.Cells in Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+
 ## Additional Resources
 
 - [Aspose.Cells for Java Documentation](https://docs.aspose.com/cells/java/)

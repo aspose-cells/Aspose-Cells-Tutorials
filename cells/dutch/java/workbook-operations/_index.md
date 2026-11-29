@@ -372,163 +372,157 @@ Leer hoe u een aangepaste eigenschap toevoegt aan een Excel-werkmap, de waarde o
 Leer hoe u aangepaste documenteigenschappen toevoegt aan een Excel-werkmap met Aspose.Cells voor Java.
 
 ### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-Leer hoe u xlsb-bestanden kunt opslaan met aangepaste documenteigenschappen met Aspose.Cells voor Java.
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
 ### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
-Leer hoe u aangepaste eigenschappen van een Excel-werkmap kunt ophalen met Aspose.Cells voor Java.
 
-### [Excel exporteren naar HTML met Aspose.Cells Java: een stapsgewijze handleiding](./export-excel-html-aspose-cells-java/)
-Leer hoe je Excel-bestanden naadloos exporteert als HTML met Aspose.Cells voor Java. Deze handleiding behandelt het laden van werkmappen, aangepaste streamproviders en het eenvoudig opslaan van werkmappen.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Excel exporteren naar HTML met IStreamProvider en Aspose.Cells voor Java: een uitgebreide handleiding](./export-excel-html-streamprovider-aspose-cells-java/)
-Leer hoe u Excel-bestanden efficiënt naar HTML kunt exporteren in Java met behulp van de IStreamProvider-interface met Aspose.Cells. Deze handleiding behandelt de installatie, configuratie en praktische toepassingen.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Exporteer Excel-afdrukgebied naar HTML met Aspose.Cells Java](./export-excel-print-area-html-aspose-cells-java/)
-Een codetutorial voor Aspose.Words Java
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Excel-bladen exporteren naar afbeeldingen met Aspose.Cells voor Java - een uitgebreide handleiding](./export-excel-sheets-images-aspose-cells-java/)
-Leer hoe je Excel-sheets converteert naar afbeeldingen van hoge kwaliteit met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding voor het exporteren van spreadsheets en het weergeven ervan als JPEG's of PNG's.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Excel exporteren naar HTML met Aspose.Cells voor Java: een complete handleiding](./export-excel-to-html-aspose-cells-java/)
-Leer hoe u Excel-bestanden als HTML kunt exporteren met Aspose.Cells voor Java, waarbij u gebruikmaakt van aangepaste opties en robuuste functies voor documentconversie.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Exporteer Excel naar HTML met schaalbare kolommen in Java](./export-excel-to-html-scalable-columns-java/)
-Een codetutorial voor Aspose.Words Java
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](./export-excel-to-png-aspose-cells-java/)
-Leer hoe u Excel-werkbladen naadloos exporteert als PNG-afbeeldingen met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding om uw workflows voor gegevensuitwisseling en rapportage te verbeteren.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Genereer beveiligde PDF's vanuit Excel met Aspose.Cells Java: een uitgebreide handleiding](./generate-secure-pdfs-excel-aspose-cells-java/)
-Leer hoe u beveiligde PDF's genereert uit Excel-bestanden met Aspose.Cells voor Java. Deze handleiding behandelt het instellen van wachtwoorden, machtigingen en het optimaliseren van de prestaties.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [PDF-bladwijzers maken in Java met Aspose.Cells: een uitgebreide handleiding](./guide-create-pdf-bookmarks-java-aspose-cells/)
-Leer hoe u PDF-bladwijzers kunt maken en beheren met Aspose.Cells voor Java. Deze handleiding behandelt het laden van werkmappen, het configureren van bladwijzers en het exporteren als PDF.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Handleiding voor het importeren van werkmapgegevens in Java met Aspose.Cells: aanbevolen procedures en technieken](./java-aspose-cells-workbook-data-import-guide/)
-Master werkmapgegevens importeren met Aspose.Cells voor Java. Leer hoe u complexe datastructuren efficiënt instelt, optimaliseert en verwerkt.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Manipulatie van Java Excel-werkmappen met Aspose.Cells: een uitgebreide handleiding](./java-aspose-cells-workbook-manipulation/)
-Leer hoe je werkmapbewerking in Java onder de knie krijgt met Aspose.Cells. Leer hoe je Excel-bestanden naadloos kunt openen, wijzigen en opslaan.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Leer Java-bestandsverwerking met Aspose.Cells: lees, schrijf en verwerk gegevens efficiënt](./java-file-handling-aspose-cells-read-write-process/)
-Leer hoe u bestandsbewerkingen in Java kunt beheren met Aspose.Cells. Deze handleiding behandelt het efficiënt lezen, schrijven en verwerken van gegevensbestanden.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Automatisch herstel van Java-werkmappen: Excel-bestanden beheren met Aspose.Cells](./java-workbook-autorecovery-aspose-cells/)
-Leer hoe u automatisch herstel van Excel-werkmappen in Java kunt beheren met Aspose.Cells. Verbeter de gegevensbeveiliging en stroomlijn uw workflow.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [PDF-pagina's in Java beperken met Aspose.Cells: een stapsgewijze handleiding](./limit-pages-pdf-aspose-cells-java/)
-Leer hoe u het aantal pagina's in PDF's gegenereerd vanuit Excel-bestanden kunt beperken met Aspose.Cells voor Java. Deze handleiding biedt stapsgewijze instructies en praktische toepassingen.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Een CSV-bestand laden met Aspose.Cells voor Java: een uitgebreide handleiding](./load-csv-aspose-cells-java-tutorial/)
-Leer hoe u CSV-bestanden efficiënt kunt laden en bewerken met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding om uw gegevensverwerkingsmogelijkheden te verbeteren.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Excel-werkmappen en slicers beheren met Aspose.Cells voor Java: een uitgebreide handleiding](./manage-excel-workbooks-aspose-cells-java/)
-Leer hoe je werkboekbeheer in Java kunt automatiseren met Aspose.Cells. Deze handleiding behandelt het laden van bestanden, het openen van werkbladen, het verwijderen van slicers en het opslaan van wijzigingen.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Aspose.Cells Java onder de knie krijgen: Excel-werkmappen efficiënt maken en beheren](./master-aspose-cells-java-create-excel-workbooks/)
-Leer hoe u Excel-taken kunt automatiseren met Aspose.Cells voor Java. Deze handleiding behandelt het maken van werkmappen, VBA-projectbeheer en het toevoegen van referenties.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Aspose.Cells voor Java onder de knie krijgen: efficiënte technieken voor het manipuleren van Excel-werkmappen](./master-aspose-cells-java-excel-manipulation/)
-Leer hoe u efficiënt Excel-werkmappen kunt maken, wijzigen en opslaan met Aspose.Cells voor Java. Ideaal voor het automatiseren van rapporten en gegevensverwerking.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Efficiënte CSV naar JSON-conversie met Aspose.Cells Java](./master-csv-to-json-conversion-aspose-cells-java/)
-Leer moeiteloos CSV-bestanden converteren naar JSON-formaat met Aspose.Cells voor Java en verbeter uw mogelijkheden voor gegevensverwerking en -integratie.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Excel-bestandsmanipulatie onder de knie krijgen met Aspose.Cells voor Java | Handleiding voor werkmapbewerkingen](./master-excel-manipulation-aspose-cells-java/)
-Leer hoe u Excel-bestanden efficiënt kunt bewerken met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, werkmapbewerkingen en aanbevolen procedures.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Excel-manipulatie in Java onder de knie krijgen: vormen en ActiveX-besturingselementen beheren met Aspose.Cells](./master-excel-manipulation-java-aspose-cells/)
-Leer hoe u Excel-vormen en ActiveX-besturingselementen beheert met Aspose.Cells voor Java. Automatiseer rapporten, verbeter spreadsheets en verwerk complexe bestanden efficiënt.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Excel-werkmapbeheer in Java: een complete handleiding met Aspose.Cells](./master-excel-workbook-management-aspose-cells-java/)
-Beheer Excel-werkmappen in Java onder de knie met deze uitgebreide handleiding voor het gebruik van Aspose.Cells voor het efficiënt maken, opmaken en automatiseren van Excel-taken.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Beheers Excel-werkmapmanipulatie in Java met Aspose.Cells: een uitgebreide handleiding](./master-excel-workbook-manipulation-aspose-cells-java/)
-Leer hoe u Excel-werkmappen in Java kunt bewerken met Aspose.Cells. Deze handleiding behandelt het efficiënt maken en hernoemen van werkbladen en het opslaan van wijzigingen.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Beheers Excel-werkmappen in Java met Aspose.Cells](./master-excel-workbooks-java-aspose-cells/)
-Een codetutorial voor Aspose.Words Java
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Masterwerkboek maken en stylen met Aspose.Cells voor Java | Uitgebreide handleiding](./master-workbook-creation-aspose-cells-java/)
-Leer hoe u Excel-werkmappen kunt maken, openen, wijzigen en stylen met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding voor werkmapbewerkingen.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Uitgebreide handleiding voor het converteren van werkboeken naar PDF's met Aspose.Cells Java](./master-workbook-pdf-conversion-aspose-cells-java/)
-Leer hoe u Excel-werkmappen kunt converteren naar geoptimaliseerde PDF-bestanden met Aspose.Cells voor Java, met gedetailleerde implementatiehandleidingen en geavanceerde opties.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Werkmap-XML-onderdelen beheren met Aspose.Cells voor Java: een uitgebreide handleiding](./master-workbook-xml-parts-aspose-cells-java/)
-Beheer XML-onderdelen van werkmappen met Aspose.Cells voor Java. Leer hoe u aangepaste XML-gegevens in Excel-werkmappen kunt toevoegen, beheren en doorzoeken.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Aspose.Cells voor Java onder de knie krijgen: tekst efficiënt laden en extraheren uit Excel-werkmappen](./mastering-aspose-cells-excel-load-extract-text/)
-Leer hoe u efficiënt tekst uit Excel-werkmappen kunt laden, openen en extraheren met Aspose.Cells voor Java. Deze handleiding behandelt alles, van installatie tot geavanceerde functies.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Aspose.Cells voor Java: uitgebreide handleiding voor het manipuleren van Excel-werkmappen](./mastering-aspose-cells-java-excel-manipulation/)
-Leer Aspose.Cells voor Java onder de knie te krijgen met deze stapsgewijze tutorial over het bewerken van Excel-werkmappen. Leer hoe u licenties toepast en werkmappen efficiënt maakt en wijzigt.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [CSV-verwerking in Java onder de knie krijgen met Aspose.Cells: een uitgebreide handleiding](./mastering-csv-handling-aspose-cells-java/)
-Leer hoe u CSV-bestanden efficiënt kunt beheren en opschonen met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, laadopties en het vervangen van ongeldige tekens.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Efficiënte CSV-verwerking in Java met Aspose.Cells: een handleiding voor ontwikkelaars](./mastering-csv-handling-java-aspose-cells/)
-Leer hoe u CSV-bestanden efficiënt kunt laden en importeren in Excel-werkmappen met Aspose.Cells voor Java. Leer technieken voor gegevensverwerking, opmaak en optimalisatie.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Excel-werkmappen maken en stylen in Java met Aspose.Cells](./mastering-excel-workbook-aspose-cells-java/)
-Leer hoe je Aspose.Cells voor Java gebruikt om effectief Excel-werkmappen te maken, te openen en te stylen. De perfecte gids voor Java-ontwikkelaars.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Open Excel 95/5.0-bestanden in Java met Aspose.Cells: een complete handleiding](./open-excel-95-xls-files-aspose-cells-java/)
-Leer hoe u moeiteloos Excel 95/5.0 XLS-bestanden kunt openen en beheren met Aspose.Cells voor Java, waardoor naadloze gegevensintegratie en -migratie wordt gegarandeerd.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Open Excel 97/2003-bestanden in Java met Aspose.Cells: een uitgebreide handleiding](./open-excel-97-2003-files-java-aspose-cells/)
-Leer hoe je naadloos oudere Microsoft Excel-bestanden opent met de krachtige Aspose.Cells-bibliotheek in Java. Ontdek de installatie, het gebruik en de praktische toepassingen.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Open Excel-werkmap vanuit stream met Aspose.Cells Java](./open-excel-workbook-stream-aspose-cells-java/)
-Een codetutorial voor Aspose.Words Java
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Bestandsnamen openen en ophalen uit XLSX-bestanden met Aspose.Cells in Java](./open-retrieve-filenames-excel-aspose-cells-java/)
-Leer hoe u efficiënt Excel-bestanden kunt verwerken met Aspose.Cells voor Java door XLSX-bestanden te openen en bestandsnamen op te halen. Stroomlijn uw spreadsheetbewerkingen vandaag nog.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [TSV-bestanden openen met Aspose.Cells voor Java (stap-voor-stap handleiding)](./open-tsv-files-aspose-cells-java/)
-Leer hoe u TSV-bestanden in Java kunt openen en bewerken met Aspose.Cells in deze uitgebreide gids, waarin de installatie, implementatie en praktische toepassingen aan bod komen.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Hoe u het exporteren van verborgen werkbladen in Aspose.Cells Java kunt voorkomen: een complete gids](./prevent-export-hidden-worksheets-aspose-cells-java/)
-Leer hoe u Aspose.Cells voor Java zo kunt configureren dat verborgen werkbladen tijdens het exporteren worden overgeslagen. Zo krijgt u schone en beknopte gegevensuitvoer.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [CSV-bestanden efficiënt lezen en converteren met Aspose.Cells Java](./read-and-convert-csv-aspose-cells-java/)
-Leer hoe u multi-gecodeerde CSV-bestanden kunt lezen en ze kunt converteren naar Excel-indeling met Aspose.Cells voor Java, met stapsgewijze instructies.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Converteer Excel naar PNG, TIFF en PDF in Java met Aspose.Cells](./render-excel-as-png-tiff-pdf-aspose-cells-java/)
-Leer hoe u Excel-bestanden converteert naar afbeeldingen (PNG, TIFF) of PDF's met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding om het delen van rapporten te verbeteren.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Converteer Excel efficiënt naar PDF met aangepaste datumnotaties met Aspose.Cells voor Java](./render-excel-custom-date-forms-pdf-aspose-cells-java/)
-Leer Excel-bestanden converteren naar PDF's met behoud van aangepaste datumnotaties met Aspose.Cells voor Java. Leer tips voor installatie, implementatie en prestaties.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Converteer Excel efficiënt naar PDF met aangepaste datumnotaties met Aspose.Cells voor Java](./render-excel-custom-date-formats-pdf-aspose-cells-java/)
-Leer Excel-bestanden converteren naar PDF's met behoud van aangepaste datumnotaties met Aspose.Cells voor Java. Leer tips voor installatie, implementatie en prestaties.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Excel naar PDF renderen met foutbehandeling met Aspose.Cells voor Java: een uitgebreide handleiding](./render-excel-pdf-aspose-cells-java-error-handling/)
-Leer hoe u Excel-bestanden naar PDF converteert met Aspose.Cells voor Java, met robuuste foutverwerkingsstrategieën. Ideaal voor batchverwerking en datarapportage.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Excel-sheets als afbeeldingen weergeven met Aspose.Cells voor Java (werkmapbewerkingen)](./render-excel-sheets-images-aspose-cells-java/)
-Leer hoe u Excel-sheets kunt omzetten in afbeeldingen met Aspose.Cells voor Java. Beheers werkmapbewerkingen, optimaliseer rapportagefuncties en integreer Excel-visuals naadloos.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Excel-bladen converteren naar XPS-indeling met Aspose.Cells Java](./render-excel-to-xps-aspose-cells-java/)
-Leer hoe u eenvoudig Excel-bestanden naar XPS-formaat kunt converteren met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, configuratie en stapsgewijze implementatie.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Excel-bestandsversies ophalen met Aspose.Cells voor Java: een handleiding voor ontwikkelaars](./retrieve-excel-file-versions-aspose-cells-java/)
-Leer hoe u programmatisch Excel-bestandsversies kunt ophalen met Aspose.Cells voor Java. Deze handleiding behandelt alle stappen, van installatie tot implementatie, en garandeert compatibiliteit met verschillende Excel-formaten.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 
-### [Hoe u Excel-bestanden in verschillende formaten kunt opslaan met Aspose.Cells Java](./save-excel-files-aspose-cells-java/)
-Leer hoe je Excel-bestanden naadloos in meerdere formaten kunt opslaan met Aspose.Cells voor Java. Deze handleiding behandelt XLSX, PDF, HTML en meer.
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
 
-### [Hoe u de versie van een Excel-document instelt met Aspose.Cells voor Java](./set-excel-version-aspose-cells-java/)
-Leer hoe u documenteigenschappen zoals versiebeheer in Excel-bestanden kunt instellen en beheren met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding voor efficiënte werkmapbewerkingen.
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
 
-### [Werkmap maken met Japanse kalender – volledige Java-tutorial](./create-workbook-japanese-calendar-complete-java-tutorial/)
-Leer hoe u een werkmap met een Japanse kalender maakt met Aspose.Cells voor Java in deze volledige tutorial.
-### [Opslaan van nieuwe werkmap in Java – Bereik tussen werkmappen kopiëren - een stapsgewijze handleiding](./save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
-Leer hoe u een nieuwe werkmap opslaat en een bereik tussen werkmappen kopieert met Aspose.Cells voor Java.
-### [Excel-bestand genereren Java – Complete stapsgewijze handleiding](./generate-excel-file-java-complete-step-by-step-guide/)
-Leer hoe u met Aspose.Cells voor Java een Excel-bestand van nul af aan maakt met volledige codevoorbeelden en best practices.
-### [Excel-werkmap maken in Java: Japanse jaartijdperken verwerken](./create-excel-workbook-java-handle-japanese-era-dates/)
-Leer hoe u Japanse jaartijdperken correct verwerkt bij het maken van Excel-werkmappen met Aspose.Cells voor Java.
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
+
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
+
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
+
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
+
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
+
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+### [Hoe aangepaste eigenschap opvragen in Java met Aspose.Cells](./how-to-get-custom-property-java-using-aspose-cells/)
+
+### [Hoe xlsb-bestanden met aangepaste eigenschappen opslaan met Aspose.Cells voor Java](./how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+### [Hoe een XLSB-werkmap in Java te maken – stap‑voor‑stap gids](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+### [Hoe een XLSB-werkmap in Java maken en opslaan – volledige Java-gids](./create-xlsb-workbook-programmatically-full-java-guide/)
+Leer hoe u met Aspose.Cells voor Java een XLSB-werkmap programmatically kunt maken en opslaan met volledige codevoorbeelden.
 
 ### [Hoe de locale instellen in een Java-werkmap met Aspose.Cells](./how-to-set-locale-in-a-java-workbook-using-aspose-cells/)
 

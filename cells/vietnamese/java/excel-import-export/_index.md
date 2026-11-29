@@ -87,12 +87,15 @@ Tìm hiểu cách lưu workbook dưới dạng PDF trong Java với độ chính
 ### [Cách xuất Excel sang PPTX với các hình dạng có thể chỉnh sửa](./how-to-export-excel-to-pptx-with-editable-shapes/)
 Hướng dẫn chi tiết cách xuất tệp Excel sang PPTX với các hình dạng có thể chỉnh sửa bằng Aspose.Cells cho Java.
 
-### [Nhúng phông chữ HTML – Excel sang HTML với việc nhúng phông chữ đầy đủ](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
-Hướng dẫn chi tiết cách xuất Excel sang HTML và nhúng toàn bộ phông chữ để đảm bảo hiển thị chính xác trên mọi trình duyệt.
-### [Chuyển đổi Markdown sang Excel – Hướng dẫn toàn diện sử dụng Aspose.Cells](./convert-markdown-to-excel-complete-guide-using-aspose-cells/)
-Tìm hiểu cách chuyển đổi tệp Markdown sang Excel bằng Aspose.Cells trong hướng dẫn chi tiết này.
-### [Chuyển đổi Markdown sang Bảng tính trong Java – Hướng dẫn chi tiết](./convert-markdown-to-spreadsheet-in-java-step-by-step-guide/)
-Hướng dẫn chi tiết cách chuyển đổi tệp Markdown sang bảng tính trong Java bằng Aspose.Cells.
+### [Chuyển đổi Excel sang PPTX: Hướng dẫn Java toàn diện](./convert-excel-to-pptx-complete-java-guide/)
+Tìm hiểu cách chuyển đổi tệp Excel sang PPTX trong Java bằng Aspose.Cells, kèm ví dụ mã nguồn chi tiết và hướng dẫn từng bước.
+
+### [Chuyển đổi xlsx sang pptx với Aspose.Cells – hướng dẫn Java toàn diện](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tệp xlsx sang pptx trong Java bằng Aspose.Cells, kèm ví dụ mã nguồn thực tế.
+
+### [Xuất biểu đồ dưới dạng hình ảnh – Hướng dẫn toàn diện chuyển đổi Excel sang Word](./export-chart-as-image-complete-guide-to-convert-excel-to-wor/)
+Hướng dẫn chi tiết cách xuất biểu đồ Excel thành hình ảnh và chèn vào tài liệu Word bằng Aspose.Cells for Java.
+
 ### [Cách xuất Excel sang SVG – Hướng dẫn Java đầy đủ](./how-to-export-excel-to-svg-complete-java-guide/)
 Tìm hiểu cách xuất dữ liệu Excel sang định dạng SVG trong Java bằng Aspose.Cells. Hướng dẫn chi tiết với mã nguồn để chuyển đổi mượt mà.
 ### [Cách xuất Excel sang SVG – Hướng dẫn Java từng bước](./how-to-export-excel-to-svg-step-by-step-java-guide/)
@@ -158,6 +161,8 @@ Hướng dẫn xuất dữ liệu Excel sang tệp TXT, chỉ giữ lại số c
 Hướng dẫn chi tiết cách xuất dữ liệu Excel sang file TXT và điều chỉnh độ chính xác thập phân bằng Aspose.Cells cho Java.
 ### [Cách xuất Excel dưới dạng văn bản với đầu ra phân tách bằng tab](./how-to-export-excel-as-text-with-tab-delimited-output/)
 Hướng dẫn chi tiết cách xuất dữ liệu Excel sang tệp văn bản với định dạng phân tách bằng tab bằng Aspose.Cells cho Java.
+### [Cách xuất txt từ Excel bằng Java và Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+Hướng dẫn chi tiết cách xuất dữ liệu Excel sang tệp txt bằng Java và Aspose.Cells, kèm ví dụ mã nguồn thực tế.
 ### [Cách xuất Excel sang PowerPoint với Aspose.Cells – hướng dẫn từng bước](./how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/)
 Hướng dẫn chi tiết cách xuất tệp Excel sang PowerPoint bằng Aspose.Cells cho Java. Hướng dẫn chi tiết với mã nguồn để chuyển đổi mượt mà.
 ### [Cách xuất sheet Excel sang PowerPoint bằng Aspose.Cells trong Java](./how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
