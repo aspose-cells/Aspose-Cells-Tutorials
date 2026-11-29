@@ -1,0 +1,7 @@
+Title: How to save workbook as CSV and format cells
+Slug: how-to-save-workbook-as-csv-and-format-cells
+Category: csv-file-handling
+ProcessedDate: 2026-11-29T01:49:18.960559
+SourceRepo: AI Search API
+Keywords: save workbook as csv, prepend apostrophe to cell, set cultureinfo ja-jp
+PRNumber: 217
