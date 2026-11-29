@@ -1,0 +1,7 @@
+Title: Embed fonts in SVG and export Excel to PowerPoint with C#
+Slug: embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c
+Category: converting-excel-files-to-other-formats
+ProcessedDate: 2026-11-29T01:49:21.629305
+SourceRepo: AI Search API
+Keywords: embed fonts in svg, export excel to powerpoint, save workbook as svg, populate excel from json
+PRNumber: 217
