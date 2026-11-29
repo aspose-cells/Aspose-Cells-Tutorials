@@ -110,7 +110,8 @@
 ### [Как обновить элементы среза Excel с помощью Aspose.Cells для .NET](./update-excel-slicers-aspose-cells-net)
 Узнайте, как программно обновлять элементы среза Excel с помощью Aspose.Cells для .NET, с помощью пошагового руководства по настройке, внедрению и сохранению изменений.
 
-
+### [Как удалить автофильтр из таблицы и выполнять расширенные задачи книги в C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Узнайте, как удалить автофильтр из таблицы и решить сложные задачи работы с книгой Excel с помощью Aspose.Cells для .NET и C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

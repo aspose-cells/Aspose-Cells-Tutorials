@@ -74,7 +74,7 @@ Aspose.Cells สำหรับ .NET ทำให้การแปลงเอ�
 ### [คัดลอก Pivot Table และส่งออก Excel ไปเป็น PPTX ด้วย Aspose.Cells](./copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 เรียนรู้วิธีคัดลอก Pivot Table จาก Excel และส่งออกเป็นไฟล์ PowerPoint (PPTX) ด้วย Aspose.Cells สำหรับ .NET
 ### [การส่งออก Excel ไปยัง PowerPoint – คู่มือครบถ้วน](./how-to-export-excel-to-powerpoint-complete-guide/)
-เรียนรู้วิธีส่งออกไฟล์ Excel เป็นงานนำเสนอ PowerPoint ด้วย Aspose.Cells สำหรับ .NET ผ่านขั้นตอนที่ละเอียดและตัวอย่างโค้ดที่เข้าใจง่าย
+เรียนรู้วิธีส่งออกไฟล์ Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET ผ่านขั้นตอนที่ละเอียดและตัวอย่างโค้ดที่เข้าใจง่าย
 ### [วิธีบันทึก Excel เป็น PowerPoint ด้วย C# และ Aspose.Cells](./how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 เรียนรู้วิธีแปลงไฟล์ Excel เป็น PowerPoint ด้วย C# โดยใช้ Aspose.Cells อย่างง่ายดาย
 ### [วิธีบันทึก Excel เป็น PowerPoint ด้วย Aspose.Cells ใน C#](./how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/)
@@ -119,7 +119,7 @@ Aspose.Cells สำหรับ .NET ทำให้การแปลงเอ�
 เรียนรู้วิธีสร้างไฟล์ PowerPoint จากข้อมูล Excel ด้วย Aspose.Cells สำหรับ .NET ด้วยคำแนะนำ C# ขั้นตอนเต็มรูปแบบ
 ### [วิธีส่งออก Excel ไปยัง PowerPoint – คำแนะนำขั้นตอนต่อขั้นตอน](./how-to-export-excel-to-powerpoint-step-by-step-guide/)
 เรียนรู้วิธีส่งออกไฟล์ Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET ผ่านขั้นตอนที่ชัดเจนและตัวอย่างโค้ด
-### [สร้าง PowerPoint จาก Excel – คู่มือแบบทีละขั้นตอน](./create-powerpoint-from-excel-step-by-step-guide/)
+### [สร้าง PowerPoint จาก Excel – คู่มือแบบทีละขั้นตอน](./create-powerpoint-from-excel-step-by-step/)
 เรียนรู้วิธีสร้างไฟล์ PowerPoint จากข้อมูล Excel ด้วย Aspose.Cells สำหรับ .NET ในคู่มือขั้นตอนต่อขั้นตอนนี้
 ### [บันทึก Excel เป็นข้อความ – คู่มือ C# ครบถ้วนสำหรับส่งออก Excel ไปเป็นไฟล์ TXT](./save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 เรียนรู้วิธีบันทึกไฟล์ Excel เป็นรูปแบบข้อความ (TXT) ด้วย C# โดยใช้ Aspose.Cells สำหรับ .NET พร้อมตัวอย่างโค้ดที่ทำตามได้ง่าย
@@ -135,7 +135,8 @@ Aspose.Cells สำหรับ .NET ทำให้การแปลงเอ�
 เรียนรู้วิธีบันทึกไฟล์ Excel เป็น CSV และส่งออกเป็น TXT พร้อมการจัดรูปแบบที่กำหนดเองโดยใช้ C# และ Aspose.Cells
 ### [วิธีฝังฟอนต์ใน SVG เมื่อแปลงไฟล์ Excel เป็น SVG และ PowerPoint](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 เรียนรู้วิธีฝังฟอนต์ในไฟล์ SVG ระหว่างการแปลง Excel เป็น SVG หรือ PowerPoint ด้วย Aspose.Cells
-
+### [ฝังฟอนต์ใน SVG และส่งออก Excel ไปยัง PowerPoint ด้วย C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+เรียนรู้วิธีฝังฟอนต์ในไฟล์ SVG และส่งออกไฟล์ Excel เป็น PowerPoint โดยใช้ C# กับ Aspose.Cells
 ### [สร้าง PowerPoint จาก Excel ด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด](./create-powerpoint-from-excel-with-aspose-cells-step-by-step/)
 เรียนรู้วิธีสร้าง PowerPoint จากข้อมูล Excel ด้วย Aspose.Cells อย่างละเอียดตามขั้นตอน
 

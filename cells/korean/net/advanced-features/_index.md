@@ -110,7 +110,8 @@ Aspose.Cells for .NET을 사용하여 슬라이서를 제거하여 Excel 통합 
 ### [Aspose.Cells for .NET을 사용하여 Excel 슬라이서 항목을 업데이트하는 방법](./update-excel-slicers-aspose-cells-net)
 Aspose.Cells for .NET을 사용하여 Excel 슬라이서 항목을 프로그래밍 방식으로 업데이트하는 방법을 알아보세요. 설정, 구현 및 변경 사항 저장에 대한 단계별 가이드가 제공됩니다.
 
-
+### [C#에서 테이블의 자동 필터를 제거하고 고급 워크북 작업을 처리하는 방법](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+테이블에서 자동 필터를 제거하고 고급 워크북 작업을 수행하는 방법을 단계별로 안내합니다.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

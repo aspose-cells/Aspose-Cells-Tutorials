@@ -85,6 +85,8 @@ Ismerje meg, hogyan exportálhat Excel-fájlokat PowerPointba szerkeszthető dia
 Tanuld meg, hogyan adhatsz meg HTML CrossType-ot az Aspose.Cells for .NET-ben. Kövesd lépésről lépésre útmutatónkat az Excel-fájlok precíz HTML-be konvertálásához.
 ### [Hogyan ágyazzunk be betűtípusokat SVG-be Excel-fájlok SVG- és PowerPoint-formátumba konvertálásakor .NET-ben](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Tanuld meg, hogyan ágyazhat be egyedi betűtípusokat SVG-be Excel-fájlok SVG- és PowerPoint-exportálásakor .NET-ben.
+### [Betűtípusok beágyazása SVG-be és Excel exportálása PowerPointba C#-val](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Ismerje meg, hogyan ágyazhat be betűtípusokat SVG-be, és exportálhat Excel-fájlokat PowerPointba C#-ban az Aspose.Cells segítségével.
 ### [Numbers táblázatok programozott olvasása .NET-ben](./reading-numbers-spreadsheet/)
 Ebben a részletes oktatóanyagban megtudhatod, hogyan olvashatsz Numbers-táblázatokat és hogyan konvertálhatod őket PDF formátumba az Aspose.Cells for .NET segítségével.
 ### [Munkafüzet mentése szigorú nyílt XML táblázatkezelő formátumban .NET-ben](./saving-workbook-to-strict-open-xml-spreadsheet-format/)
@@ -100,7 +102,7 @@ Ismerje meg, hogyan konvertálhat XLSX fájlokat CSV formátumba C#‑ban az Asp
 Ismerje meg, hogyan hozhat létre PowerPoint‑prezentációt Excel‑adatokból C#‑ban az Aspose.Cells segítségével.
 
 ### [PowerPoint létrehozása Excelből – Teljes C# útmutató](./create-powerpoint-from-excel-full-c-automation-guide/)
-Ismerje meg, hogyan hozhat létre PPT prezentációt Excel-fájlokból C#-ban az Aspose.Cells segítségével lépésről‑lépésre.
+Ismerje meg, hogyan hozhat létre PPT prezentációt Excel-fájlokból C#‑ban az Aspose.Cells segítségével lépésről‑lépésre.
 
 ### [PowerPoint létrehozása Excelből az Aspose.Cells‑szel – lépésről‑lépésre útmutató](./create-powerpoint-from-excel-with-aspose-cells-step-by-step/)
 Ismerje meg, hogyan hozhat PowerPoint‑prezentációt Excel‑adatokból az Aspose.Cells segítségével, részletes lépésről‑lépésre útmutatóval.
@@ -137,13 +139,13 @@ Tanuld meg, hogyan exportálhatod az Excel diagramokat DOCX fájlba a Wordben, l
 ### [Excel konvertálása PowerPointba – Lépésről‑lépésre C# útmutató](./convert-excel-to-powerpoint-step-by-step-c-guide/)
 Ismerje meg, hogyan konvertálhat Excel-fájlokat PowerPoint diákba C#-ban az Aspose.Cells segítségével, részletes kódmintákkal.
 ### [Excel exportálása PowerPointba – Teljes C# útmutató](./how-to-export-excel-to-powerpoint-complete-c-guide/)
-Ismerje meg, hogyan exportálhat Excel-fájlokat PowerPoint bemutatóvá C#-ban az Aspose.Cells for .NET segítségével, lépésről lépésre útmutatóval.
+Ismerje meg, hogyan exportálhat Excel-fájlokat PowerPoint bemutatóvá C#-ban az Aspose.Cells for .NET segítségével, lépésről‑lépésre útmutatóval.
 ### [Nyomtatási terület beállítása Excelben és exportálás PowerPointba – Lépés‑ről‑lépésre útmutató](./set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 Ismerje meg, hogyan állíthat be nyomtatási területet Excelben, majd exportálhatja a munkalapot PowerPoint diára az Aspose.Cells for .NET segítségével.
 ### [Excel konvertálása PowerPointba és nyomtatási terület beállítása](./convert-excel-to-powerpoint-and-set-print-area/)
 Ismerje meg, hogyan konvertálhat Excel-fájlokat PowerPoint prezentációvá, és állíthat be nyomtatási területet a folyamat során.
 ### [PowerPoint létrehozása Excelből – Lépésről‑lépésre útmutató](./create-powerpoint-from-excel-step-by-step-guide/)
-Tanulja meg, hogyan hozhat létre PowerPoint prezentációt Excel adatból az Aspose.Cells for .NET segítségével, részletes lépésről lépésre útmutatóval.
+Tanulja meg, hogyan hozhat létre PowerPoint prezentációt Excel adatból az Aspose.Cells for .NET segítségével, részletes lépésről‑lépésre útmutatóval.
 ### [Excel exportálása txt-be C#-ban – teljes programozási útmutató](./export-excel-to-txt-in-c-complete-programming-guide/)
 Ismerje meg, hogyan exportálhat Excel-fájlokat TXT formátumba C#-ban az Aspose.Cells segítségével lépésről lépésre útmutatóval.
 ### [Excel mentése PowerPointba C# és Aspose.Cells használatával](./how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)

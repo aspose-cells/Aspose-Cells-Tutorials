@@ -110,7 +110,7 @@ Scopri come semplificare le tue cartelle di lavoro di Excel rimuovendo i filtri 
 ### [Come aggiornare gli elementi del filtro Excel utilizzando Aspose.Cells per .NET](./update-excel-slicers-aspose-cells-net)
 Scopri come aggiornare a livello di programmazione gli elementi dell'affettatrice di Excel utilizzando Aspose.Cells per .NET, con una guida dettagliata sulla configurazione, l'implementazione e il salvataggio delle modifiche.
 
-
+### [Come rimuovere l'autofiltro da una tabella e gestire attività avanzate del workbook in C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

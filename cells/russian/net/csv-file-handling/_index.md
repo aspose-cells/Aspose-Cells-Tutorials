@@ -31,6 +31,7 @@
 ## Учебники по работе с CSV-файлами
 ### [How to save workbook as CSV in C# – step‑by‑step guide](./how-to-save-workbook-as-csv-in-c-step-by-step-guide/)
 
+### [Как сохранить книгу в CSV и отформатировать ячейки](./how-to-save-workbook-as-csv-and-format-cells/)
 
 ### [Открытие CSV-файлов](./csv-file-opening-csv-files/)
 Узнайте, как открывать файлы CSV с помощью Aspose.Cells для .NET с помощью нашего всеобъемлющего пошагового руководства. Освойте манипуляцию данными.

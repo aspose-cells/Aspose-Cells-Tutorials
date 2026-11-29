@@ -110,7 +110,8 @@ Leer hoe u uw Excel-werkmappen kunt stroomlijnen door slicers te verwijderen met
 ### [Excel Slicer-items bijwerken met Aspose.Cells voor .NET](./update-excel-slicers-aspose-cells-net)
 Leer hoe u Excel-sliceritems programmatisch kunt bijwerken met Aspose.Cells voor .NET, met een stapsgewijze handleiding voor installatie, implementatie en het opslaan van wijzigingen.
 
-
+### [Hoe u autofilter uit een tabel verwijdert en geavanceerde werkmaptaken afhandelt in C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Leer hoe u een autofilter uit een Excel-tabel verwijdert en geavanceerde werkmaptaken uitvoert met C# en Aspose.Cells.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

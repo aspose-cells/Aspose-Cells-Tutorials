@@ -110,7 +110,8 @@ Aprenda a otimizar suas pastas de trabalho do Excel removendo segmentações usa
 ### [Como atualizar itens do Excel Slicer usando Aspose.Cells para .NET](./update-excel-slicers-aspose-cells-net)
 Aprenda a atualizar programaticamente itens do segmentador do Excel usando o Aspose.Cells para .NET, com um guia passo a passo sobre configuração, implementação e salvamento de alterações.
 
-
+### [Como remover o autofiltro de uma tabela e lidar com tarefas avançadas de pasta de trabalho em C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Aprenda a remover o autofiltro de tabelas e executar tarefas avançadas de manipulação de pastas de trabalho usando Aspose.Cells para .NET em C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

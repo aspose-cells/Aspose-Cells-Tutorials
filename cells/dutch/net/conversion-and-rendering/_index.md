@@ -52,6 +52,8 @@ Leer hoe u met Aspose.Cells een Excel-werkblad als PNG-afbeelding opslaat via ee
 Leer hoe u met Aspose.Cells en C# Markdown-bestanden naar Excel converteert in een stapsgewijze handleiding.
 ### [Hoe een Excel-bestand maken vanuit Markdown in C# – stapsgewijze handleiding](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Leer hoe u met Aspose.Cells een Excel-bestand maakt vanuit een Markdown-bestand in C# via een volledige stapsgewijze handleiding.
+### [Hoe markdown naar Excel te converteren en de expand-functie te gebruiken](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+Leer hoe u markdown-bestanden omzet naar Excel en de expand‑functie toepast met Aspose.Cells in .NET.
 ### [Docx naar SVG converteren – Volledige gids voor het opslaan van Word als SVG](./convert-docx-to-svg-full-guide-for-saving-word-as-svg/)
 Leer hoe u Word-documenten naar SVG converteert met Aspose.Words voor .NET in deze stapsgewijze volledige gids.
 ### [Lettertypen insluiten in HTML – Volledige gids voor .NET-ontwikkelaars](./embed-fonts-in-html-complete-guide-for-net-developers/)

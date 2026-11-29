@@ -58,6 +58,8 @@ Aspose.Cells for .NETを使えば、Excelをツールチップ付きのHTMLに�
 Aspose.Cells for .NET を使用して、C# で Excel ファイルを PNG 画像に変換する方法をステップバイステップで解説します。
 ### [Excel ファイルを SVG および PowerPoint に変換する際の SVG フォント埋め込み方法](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Aspose.Cells for .NET を使用して、Excel を SVG に変換する際にフォントを埋め込み、PowerPoint でも正しく表示させる手順を解説します。
+### [C# で SVG にフォントを埋め込み、Excel を PowerPoint にエクスポートする](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Aspose.Cells for .NET を使用し、C# で SVG にフォントを埋め込み、Excel を PowerPoint スライドに変換する手順を解説します。
 ### [.NET でプログラム的に Excel ファイルを PDF に変換する (A-1a)](./converting-excel-file-to-pdf-a-1a/)
 Aspose.Cells for .NET を使用して、Excel ファイルをアーカイブ用に PDF/A-1a に変換する方法を学びます。コード例を含むステップバイステップのガイドです。
 ### [.NET でプログラム的に JSON を CSV に変換する](./converting-json-to-csv/)
@@ -76,7 +78,7 @@ Aspose.Cells for .NET を使用して、Excel データから PowerPoint プレ�
 Aspose.Cells を利用して .NET で Excel を PowerPoint (PPTX) に変換する完全な手順とコード例を紹介します。
 ### [Excel を PowerPoint にエクスポートする完全ガイド](./how-to-export-excel-to-powerpoint-complete-guide/)
 Aspose.Cells for .NET を使用して、Excel データを PowerPoint プレゼンテーションに変換する方法をステップバイステップで解説します。
-### [Aspose.Cells でピボットテーブルをコピーし、Excel を PPTX にエクスポートする](./copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
+### [Aspose.Cellsでピボットテーブルをコピーし、Excel を PPTX にエクスポートする](./copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 このチュートリアルでは、ピボットテーブルをコピーし、Aspose.Cells を使用して Excel を PPTX に変換する手順を解説します。
 ### [C# で編集可能なテキストボックス付きの PPT として Excel を保存する方法](./how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/)
 Aspose.Cells for .NET を使用して、Excel シートを編集可能なテキストボックスを含む PowerPoint スライドとして保存する手順を解説します。

@@ -109,6 +109,8 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET Excel‑Arbeitsmappen programmg
 Erfahren Sie, wie Sie mit Aspose.Cells eine Arbeitsmappe als CSV speichern und Excel‑Daten nach TXT mit benutzerdefinierten Formatierungen exportieren.
 ### [Wie man Schriftarten in SVG einbettet, wenn Excel-Dateien in SVG und PowerPoint konvertiert werden](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Erfahren Sie, wie Sie beim Konvertieren von Excel nach SVG und PowerPoint Schriftarten einbetten, um korrekte Darstellung sicherzustellen.
+### [Schriftarten in SVG einbetten und Excel nach PowerPoint exportieren mit C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Erfahren Sie, wie Sie mit Aspose.Cells Schriftarten in SVG einbetten und Excel-Dateien nach PowerPoint exportieren.
 ### [Programmgesteuertes Konvertieren einer Excel-Datei in DOCX mit C# – Vollständige Schritt‑für‑Schritt‑Anleitung](./save-excel-as-docx-with-c-complete-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Excel-Dateien programmgesteuert in DOCX speichern. Schritt‑für‑Schritt‑Anleitung mit Codebeispielen.
 ### [Programmgesteuertes Erstellen eines neuen Arbeitsbuchs – Excel mit voller Präzision nach TXT exportieren in .NET](./create-new-workbook-export-excel-to-txt-with-full-precision/)

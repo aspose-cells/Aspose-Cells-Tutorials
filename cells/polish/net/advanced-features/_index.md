@@ -96,7 +96,7 @@ Samouczek dotyczący kodu dla Aspose.Cells Net
 Dowiedz się, jak skutecznie wyszukiwać mapy XML w programie Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje wskazówki dotyczące konfiguracji, implementacji i optymalizacji.
 
 ### [Modyfikowanie kodu VBA w programie Excel przy użyciu Aspose.Cells dla .NET: kompleksowy przewodnik](./modify-vba-code-excel-aspose-cells-net)
-Dowiedz się, jak automatyzować i modyfikować makra VBA w programie Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje sprawdzanie podpisów, modyfikowanie modułów i najlepsze praktyki.
+Dowiedz się, jak automatyzować i modyfikować makra VBA w programie Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje sprawdzanie podpisów, modyfikowanie modułów i najlepsze praktyki.
 
 ### [Poznaj automatyzację .NET Excel z Aspose.Cells dla hiperłączy](./net-excel-automation-aspose-cells-hyperlinks)
 Samouczek dotyczący kodu dla Aspose.Cells Net
@@ -110,7 +110,8 @@ Dowiedz się, jak usprawnić swoje skoroszyty programu Excel, usuwając fragment
 ### [Jak aktualizować elementy fragmentatora programu Excel za pomocą Aspose.Cells dla platformy .NET](./update-excel-slicers-aspose-cells-net)
 Dowiedz się, jak programowo aktualizować elementy fragmentatora programu Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z przewodnika krok po kroku dotyczącego konfiguracji, implementacji i zapisywania zmian.
 
-
+### [Jak usunąć autofilter z tabeli i obsłużyć zaawansowane zadania skoroszytu w C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Dowiedz się, jak programowo usunąć autofilter z tabeli i wykonać zaawansowane operacje na skoroszycie przy użyciu Aspose.Cells w C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

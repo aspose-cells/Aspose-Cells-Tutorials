@@ -73,6 +73,8 @@
 เรียนรู้วิธีบันทึกไฟล์ Excel เป็น CSV อย่างละเอียด พร้อมการควบคุมจำนวนทศนิยมเพื่อผลลัพธ์ที่แม่นยำ
 ### [วิธีบันทึกเวิร์กบุ๊กเป็น CSV ด้วยการจัดรูปแบบที่แม่นยำโดยใช้ Aspose.Cells](./how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 เรียนรู้วิธีบันทึกเวิร์กบุ๊กเป็นไฟล์ CSV พร้อมการจัดรูปแบบที่แม่นยำด้วย Aspose.Cells สำหรับ .NET
+### [วิธีบันทึกเวิร์กบุ๊กเป็น CSV และจัดรูปแบบเซลล์](./how-to-save-workbook-as-csv-and-format-cells/)
+เรียนรู้วิธีบันทึกไฟล์เวิร์กบุ๊กเป็น CSV พร้อมการจัดรูปแบบเซลล์ใน C# ด้วย Aspose.Cells
 ### [บันทึกเวิร์กบุ๊กเป็น CSV ใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](./save-workbook-as-csv-in-c-complete-programming-guide/)
 เรียนรู้วิธีบันทึกไฟล์เวิร์กบุ๊กเป็น CSV ด้วย C# โดยใช้ Aspose.Cells สำหรับ .NET อย่างละเอียดและครบถ้วน
 ### [วิธีบันทึกเวิร์กบุ๊กเป็น CSV ด้วยการจัดรูปแบบที่กำหนดเองใน C#](./how-to-save-workbook-as-csv-with-custom-formatting-in-c/)

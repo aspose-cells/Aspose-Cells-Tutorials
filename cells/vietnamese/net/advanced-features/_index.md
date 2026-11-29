@@ -110,7 +110,8 @@ Tìm hiểu cách sắp xếp hợp lý sổ làm việc Excel của bạn bằn
 ### [Cách cập nhật các mục Excel Slicer bằng Aspose.Cells cho .NET](./update-excel-slicers-aspose-cells-net)
 Tìm hiểu cách cập nhật các mục trong trình cắt Excel theo chương trình bằng Aspose.Cells cho .NET, với hướng dẫn từng bước về thiết lập, triển khai và lưu thay đổi.
 
-
+### [Cách xóa autofilter khỏi bảng và xử lý các tác vụ sổ làm việc nâng cao trong C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+Tìm hiểu cách loại bỏ autofilter khỏi bảng và thực hiện các tác vụ sổ làm việc nâng cao trong C# bằng Aspose.Cells.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

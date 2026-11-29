@@ -77,6 +77,8 @@
 学习如何使用 Aspose.Cells 将工作簿导出为 CSV，同时保留数字、日期等精确格式。
 ### [使用 C# 将工作簿保存为 CSV – 完整编程指南](./save-workbook-as-csv-in-c-complete-programming-guide/)
 学习如何使用 Aspose.Cells for .NET 将 Excel 工作簿导出为 CSV 文件的完整步骤和最佳实践。
+### [将工作簿另存为 CSV 并格式化单元格](./how-to-save-workbook-as-csv-and-format-cells/)
+学习如何在 C# 中使用 Aspose.Cells将工作簿另存为 CSV 并对单元格进行格式化，确保数据保持所需样式。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

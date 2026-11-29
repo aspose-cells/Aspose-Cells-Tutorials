@@ -77,6 +77,8 @@ Aspose.Cells for .NET का उपयोग करके C# में वर्
 Aspose.Cells for .NET का उपयोग करके C# में वर्कबुक को CSV फ़ाइल में चरण‑दर‑चरण सहेजने की प्रक्रिया सीखें।
 ### [C# में कस्टम फ़ॉर्मेटिंग के साथ वर्कबुक को CSV के रूप में सहेजें](./how-to-save-workbook-as-csv-with-custom-formatting-in-c/)
 C# में Aspose.Cells का उपयोग करके कस्टम फ़ॉर्मेटिंग के साथ वर्कबुक को CSV फ़ाइल में सहेजने का तरीका सीखें।
+### [वर्कबुक को CSV के रूप में सहेजें और सेल्स को फ़ॉर्मेट करें](./how-to-save-workbook-as-csv-and-format-cells/)
+Aspose.Cells for .NET का उपयोग करके वर्कबुक को CSV फ़ाइल में सहेजें और सेल फ़ॉर्मेटिंग लागू करें।
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

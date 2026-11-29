@@ -85,6 +85,8 @@ Naučte se, jak vložit písma z dokumentu DOCX do HTML pomocí Aspose.Words v .
 Naučte se převést JSON do Excel v C# pomocí jedné buňky s čárkou oddělených hodnot.
 ### [Jak vytvořit Excel z Markdownu v C# – krok‑za‑krokem průvodce](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Naučte se pomocí Aspose.Cells v C# převést soubor Markdown na sešit Excel v podrobném krok‑za‑krokem návodu.
+### [Jak převést markdown do Excelu a použít funkci expand](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+Naučte se převést soubory Markdown do Excelu a využít funkci expand pomocí Aspose.Cells v .NET.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

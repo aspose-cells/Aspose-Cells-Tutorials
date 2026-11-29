@@ -110,7 +110,8 @@ Aspose.Cells for .NET を使用してスライサーを削除し、Excel ブッ�
 ### [Aspose.Cells for .NET を使用して Excel スライサー項目を更新する方法](./update-excel-slicers-aspose-cells-net)
 Aspose.Cells for .NET を使用して Excel スライサー項目をプログラムで更新する方法を、セットアップ、実装、変更の保存に関するステップバイステップ ガイドとともに学習します。
 
-
+### [C# でテーブルからオートフィルターを削除し、上級ブックタスクを処理する方法](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+C# を使用してテーブルのオートフィルターを削除し、複雑なブック操作を実装する手順を学びます。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -71,7 +71,7 @@ Aprenda a convertir un archivo de Excel en una presentación de PowerPoint (PPTX
 Aprenda a definir el área de impresión en Excel y exportarla a PowerPoint usando Aspose.Cells para .NET paso a paso.
 ### [Exportar Excel a PowerPoint – Guía completa en C#](./export-excel-to-powerpoint-complete-c-guide/)
 ### [Convertir Excel a PowerPoint con C# – Guía completa](./convert-excel-to-powerpoint-with-c-complete-guide/)
-Aprenda a convertir archivos de Excel a presentaciones PowerPoint usando C# y Aspose.Cells con esta guía paso a paso.
+Aprenda a convertir archivos de Excel a presentaciones PowerPoint usando C# y Aspose.Cells con una guía paso a paso.
 
 ### [Exportar Excel a PowerPoint con Aspose.Cells – guía completa de programación](./export-excel-to-powerpoint-with-aspose-cells-complete-progra/)
 Aprenda a exportar datos de Excel a una presentación PowerPoint usando Aspose.Cells con una guía completa paso a paso.
@@ -84,6 +84,9 @@ Aprenda a copiar una tabla dinámica y exportar un libro de Excel a una presenta
 Aprenda a guardar un libro de Excel como presentación PowerPoint mediante C# y Aspose.Cells para .NET.
 ### [Cómo incrustar fuentes en SVG al convertir archivos de Excel a SVG y PowerPoint](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Aprenda a incrustar fuentes en archivos SVG al convertir Excel a SVG y PowerPoint con Aspose.Cells para .NET.
+### [Cómo incrustar fuentes en SVG y exportar Excel a PowerPoint con C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Aprenda a incrustar fuentes en SVG y exportar hojas de Excel a PowerPoint con C# usando Aspose.Cells.
+
 ### [Exportar Excel a PowerPoint con gráficos editables en C#](./export-excel-to-powerpoint-with-editable-charts-in-c/)
 Aprenda a exportar un libro de Excel a PowerPoint manteniendo los gráficos editables usando Aspose.Cells para .NET y C#.
 ### [Especificación de HTML CrossType en la salida HTML mediante programación en .NET](./specifying-html-crosstype-in-output-html/)

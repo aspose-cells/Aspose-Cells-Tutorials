@@ -89,6 +89,9 @@ Dowiedz się, jak w C# zamienić dane JSON w arkusz Excel, wykorzystując jedną
 ### [Jak utworzyć Excel z Markdown w C# – przewodnik krok po kroku](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Dowiedz się, jak w C# przekształcić plik Markdown w arkusz Excel przy użyciu Aspose.Cells, krok po kroku.
 
+### [Jak przekonwertować markdown do Excela i użyć funkcji Expand](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+Dowiedz się, jak zamienić plik markdown na arkusz Excel i wykorzystać funkcję Expand w Aspose.Cells.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -110,7 +110,8 @@
 ### [วิธีการอัปเดตรายการตัวแบ่งส่วน Excel โดยใช้ Aspose.Cells สำหรับ .NET](./update-excel-slicers-aspose-cells-net)
 เรียนรู้วิธีการอัปเดตรายการตัวแบ่งส่วน Excel ด้วยโปรแกรมโดยใช้ Aspose.Cells สำหรับ .NET พร้อมด้วยคำแนะนำทีละขั้นตอนเกี่ยวกับการตั้งค่า การใช้งาน และการบันทึกการเปลี่ยนแปลง
 
-
+### [วิธีการลบ Autofilter จากตารางและจัดการงานสมุดงานขั้นสูงใน C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
+เรียนรู้วิธีลบ Autofilter จากตาราง Excel และจัดการงานสมุดงานขั้นสูงด้วย Aspose.Cells สำหรับ .NET ใน C#
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

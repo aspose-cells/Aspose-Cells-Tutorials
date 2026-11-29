@@ -44,6 +44,9 @@ Apprenez à convertir une feuille de calcul Excel en image PNG avec Aspose.Cells
 ### [Convertir Markdown en Excel avec C# – Guide étape par étape](./convert-markdown-to-excel-with-c-step-by-step-guide/)
 Apprenez à transformer des fichiers Markdown en classeur Excel en C# grâce à un guide complet pas à pas.
 
+### [Comment convertir le markdown en Excel et utiliser la fonction d'extension](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+Apprenez à transformer du texte markdown en classeur Excel et à exploiter la fonction d'extension pour développer les données.
+
 ### [Enregistrer un docx en txt – Convertir Word en txt facilement avec Aspose.Words](./save-docx-as-txt-convert-word-to-txt-easily-with-aspose-word/)
 Apprenez à convertir rapidement des documents Word (.docx) en fichiers texte (.txt) avec Aspose.Words pour .NET.
 

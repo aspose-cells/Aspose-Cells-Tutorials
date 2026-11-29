@@ -89,6 +89,8 @@ Pelajari cara membaca lembar kerja Numbers dan mengonversinya ke PDF menggunakan
 Pelajari cara menyimpan buku kerja dalam format Strict Open XML Spreadsheet menggunakan Aspose.Cells untuk .NET dalam tutorial terperinci ini.
 ### [Cara Menyematkan Font dalam SVG saat Mengonversi File Excel ke SVG dan PowerPoint](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Pelajari cara menyematkan font ke dalam file SVG saat mengonversi Excel ke SVG atau PowerPoint menggunakan Aspose.Cells untuk .NET.
+### [Menyematkan font dalam SVG dan mengekspor Excel ke PowerPoint dengan C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Pelajari cara menyematkan font dalam SVG dan mengekspor Excel ke PowerPoint menggunakan C# dengan Aspose.Cells.
 ### [Pelacakan Kemajuan Konversi Dokumen Secara Terprogram di .NET](./tracking-document-conversion-progress/)
 deskripsi: Pelajari cara melacak kemajuan konversi dokumen secara terprogram menggunakan Aspose.Cells untuk .NET dalam tutorial terperinci ini.
 ### [Melacak Kemajuan Konversi Dokumen untuk TIFF Secara Terprogram di .NET](./tracking-document-conversion-progress-for-tiff/)

@@ -110,7 +110,7 @@ Lär dig hur du sparar en Excel-arbetsbok som en TXT-fil med Aspose.Cells i C# m
 Lär dig hur du sparar en Excel-arbetsbok som ett DOCX-dokument med C# med en komplett steg‑för‑steg‑guide.
 ### [Spara Excel som txt – Komplett C#‑guide för att exportera tal med signifikanta siffror](./save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 Lär dig hur du sparar en Excel-arbetsbok som txt-fil med exakt signifikanta siffror i C# med Aspose.Cells.
-### [Skapa PowerPoint från Excel – Steg‑för‑steg‑guide](./create-powerpoint-from-excel-step-by-step-guide/)
+### [Skapa PowerPoint från Excel – Steg‑för‑steg C#‑guide](./create-powerpoint-from-excel-step-by-step-c-guide/)
 Lär dig hur du skapar en PowerPoint-presentation från en Excel-arbetsbok steg för steg med Aspose.Cells för .NET.
 ### [Hur man exporterar Excel till PowerPoint med C# – Komplett guide](./how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 Lär dig hur du exporterar Excel till PowerPoint med C# med Aspose.Cells för .NET i en komplett steg‑för‑steg‑guide.
@@ -134,10 +134,12 @@ Lär dig hur du omsluter celler och konverterar en Excel-arbetsbok till en Power
 ### [Hur du sparar arbetsbok som CSV och exporterar Excel till TXT med anpassad formatering i C#](./how-to-save-workbook-as-csv-and-extract-excel-to-txt-with-cus/)
 Lär dig spara en arbetsbok som CSV och exportera Excel till TXT med anpassad formatering i C# med Aspose.Cells.
 
-### [Hur man bäddar in typsnitt i SVG när man konverterar Excel-filer till SVG och PowerPoint](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
+### [Hur du bäddar in typsnitt i SVG när du konverterar Excel-filer till SVG och PowerPoint](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Lär dig hur du bäddar in typsnitt i SVG vid konvertering av Excel-filer till SVG och PowerPoint med Aspose.Cells för .NET.
 ### [Exportera Excel till PowerPoint med redigerbara diagram i C#](./export-excel-to-powerpoint-with-editable-charts-in-c/)
 Lär dig hur du exporterar en Excel-arbetsbok till PowerPoint med diagram som kan redigeras, med C# och Aspose.Cells.
+### [Bädda in typsnitt i SVG och exportera Excel till PowerPoint med C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Lär dig hur du bäddar in typsnitt i SVG och exporterar Excel till PowerPoint med C# med Aspose.Cells för .NET.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

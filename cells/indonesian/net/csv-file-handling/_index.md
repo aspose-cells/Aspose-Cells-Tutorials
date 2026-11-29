@@ -77,6 +77,8 @@ Pelajari cara menyimpan workbook ke format CSV dengan pemformatan yang tepat men
 Pelajari cara menyimpan workbook sebagai file CSV dengan format khusus menggunakan Aspose.Cells untuk .NET di C#.
 ### [Simpan Workbook sebagai CSV di C# – Panduan Pemrograman Lengkap](./save-workbook-as-csv-in-c-complete-programming-guide/)
 Panduan lengkap untuk menyimpan workbook sebagai file CSV menggunakan C# dengan Aspose.Cells, mencakup contoh kode dan tip praktis.
+### [Cara menyimpan workbook sebagai CSV dan memformat sel](./how-to-save-workbook-as-csv-and-format-cells/)
+Pelajari cara menyimpan workbook ke CSV sambil memformat sel secara khusus menggunakan Aspose.Cells untuk .NET.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -72,9 +72,9 @@ Leer hoe u met Aspose.Cells voor .NET het printgebied in Excel instelt en vervol
 ### [Excel naar PowerPoint converteren en printgebied instellen – Stapsgewijze handleiding](./convert-excel-to-powerpoint-and-set-print-area/)
 Leer hoe u met Aspose.Cells voor .NET Excel-werkbladen naar PowerPoint converteert en het printgebied instelt voor optimale weergave.
 ### [PowerPoint maken vanuit Excel – Complete C#-automatiseringsgids](./create-powerpoint-from-excel-full-c-automation-guide/)
-Leer hoe u met Aspose.Cells voor .NET een PowerPoint-presentatie genereert vanuit een Excel-werkmap met volledige C#-automatisering.
+Leer hoe u met Aspose.Cells voor .NET een PowerPoint-presentatie genereert vanuit een Excel-werkmap met volledige C#‑automatisering.
 ### [Maak PPT vanuit Excel – Volledige C#-automatiseringsgids](./create-ppt-from-excel-full-c-automation-guide/)
-Leer hoe u met Aspose.Cells voor .NET een PowerPoint-presentatie genereert vanuit een Excel-werkmap met volledige C#-automatisering.
+Leer hoe u met Aspose.Cells voor .NET een PowerPoint-presentatie genereert vanuit een Excel-werkmap met volledige C#‑automatisering.
 ### [Nieuw werkboek maken – Excel exporteren naar TXT met volledige precisie](./create-new-workbook-export-excel-to-txt-with-full-precision/)
 Leer hoe u een nieuw werkboek maakt en Excel-gegevens exporteert naar een TXT-bestand met volledige precisie via Aspose.Cells voor .NET.
 ### [PowerPoint maken vanuit Excel met Aspose.Cells](./how-to-create-powerpoint-from-excel-using-aspose-cells/)
@@ -105,6 +105,10 @@ Leer hoe u Excel-werkbladen exporteert naar tab‑gescheiden tekstbestanden met 
 Leer hoe u een draaitabel kopieert en een Excel-werkblad exporteert naar PPTX met Aspose.Cells voor .NET.
 ### [Lettertypen insluiten in SVG bij het converteren van Excel-bestanden naar SVG en PowerPoint](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Leer hoe u lettertypen insluit in SVG-bestanden bij het converteren van Excel naar SVG of PowerPoint met Aspose.Cells voor .NET.
+
+### [Lettertypen insluiten in SVG en Excel exporteren naar PowerPoint met C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Leer hoe u lettertypen insluit in SVG en Excel-werkbladen exporteert naar PowerPoint met C# en Aspose.Cells.
+
 ### [PowerPoint maken vanuit Excel – Complete C#-tutorial](./create-powerpoint-from-excel-complete-c-tutorial/)
 Leer hoe u met Aspose.Cells voor .NET een PowerPoint-presentatie maakt vanuit een Excel-werkmap met een volledige C#‑stapsgewijze handleiding.
 ### [Hoe Excel naar PowerPoint exporteren – Stapsgewijze handleiding](./how-to-export-excel-to-powerpoint-step-by-step-guide/)

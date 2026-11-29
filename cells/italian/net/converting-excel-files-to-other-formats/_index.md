@@ -142,7 +142,11 @@ Scopri come salvare un file Excel come presentazione PowerPoint con caselle di t
 ### [Come incorporare i font in SVG durante la conversione di file Excel in SVG e PowerPoint](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Scopri come incorporare i font nei file SVG generati da Excel e PowerPoint usando Aspose.Cells per .NET.
 
+### [Incorporare i font in SVG ed esportare Excel in PowerPoint con C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Scopri come incorporare i font nei file SVG e esportare un foglio Excel in PowerPoint usando C# e Aspose.Cells.
+
 ### [Conversione di file Excel in Markdown tramite programmazione in .NET](./converting-excel-file-to-markdown/)
+Scopri come convertire i file Excel in formato Markdown utilizzando Aspose.Cells per .NET in questa guida dettagliata e passo dopo passo. Aumenta la produttività con una facile conversione dei file.
 ### [Esporta Excel in PowerPoint con grafici modificabili in C#](./export-excel-to-powerpoint-with-editable-charts-in-c/)
 Scopri come esportare un foglio Excel in PowerPoint mantenendo i grafici editabili usando Aspose.Cells per .NET con C#.
 

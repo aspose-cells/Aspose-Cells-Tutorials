@@ -134,6 +134,8 @@ Aspose.Cells for .NET 簡化了文件轉換，讓開發人員可以自動化流�
 ### [在將 Excel 檔案轉換為 SVG 和 PowerPoint 時嵌入字型](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 說明如何在將 Excel 轉換為 SVG 或 PowerPoint 時嵌入字型，以確保正確顯示。
 
+### [在 C# 中將字型嵌入 SVG 並匯出 Excel 為 PowerPoint](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

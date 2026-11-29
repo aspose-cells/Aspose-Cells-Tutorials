@@ -180,6 +180,9 @@ Apprenez à suivre la progression de vos conversions TIFF par programmation avec
 ### [Comment intégrer des polices dans SVG lors de la conversion de fichiers Excel en SVG et PowerPoint](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Apprenez à incorporer des polices dans les fichiers SVG générés à partir d'Excel, y compris lors de la conversion vers PowerPoint.
 
+### [Intégrer des polices dans SVG et exporter Excel vers PowerPoint avec C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
+Apprenez à intégrer des polices dans les fichiers SVG et à exporter des classeurs Excel vers PowerPoint en C# avec Aspose.Cells.
+
 ### [Comment enregistrer Excel au format TXT avec Aspose.Cells en C#](./how-to-save-excel-as-txt-using-aspose-cells-in-c/)
 Apprenez à enregistrer un classeur Excel au format texte (TXT) en utilisant Aspose.Cells avec C#.
 

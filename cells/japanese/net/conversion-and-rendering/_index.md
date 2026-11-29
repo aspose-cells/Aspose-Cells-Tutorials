@@ -56,16 +56,16 @@ Aspose.Cells for .NET を使用して、HTML にフォントを埋め込み、�
 Aspose.Words for .NET を使用して、Word 文書（docx）を高品質な SVG 形式に変換する方法をステップバイステップで解説します。
 ### [JSON を Excel に変換 – C# で単一のカンマ区切りセルを使用](./how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/)
 Aspose.Cells を使用して、JSON データを単一のカンマ区切りセルから Excel に変換する方法をステップバイステップで解説します。
-
 ### [Excel シートを PNG に変換 – C# でピボットテーブルを PNG としてエクスポート](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Aspose.Cells for .NET を使用して、C# でピボットテーブルを PNG 画像としてエクスポートする方法をステップバイステップで解説します。
-
 ### [C# で新しいワークブックを作成 – Markdown を Excel にインポート](./create-new-workbook-in-c-import-markdown-to-excel/)
 C# を使用して新しい Excel ワークブックを作成し、Markdown コンテンツをインポートして表形式に変換する手順を解説します。
 ### [Markdown を Excel に変換 – 完全 C# ガイド](./convert-markdown-to-excel-complete-c-guide/)
 Aspose.Cells を使用して、Markdown ファイルを Excel に変換する方法を C# で詳しく解説します。
 ### [C# で Markdown から Excel を作成する – ステップバイステップ ガイド](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Aspose.Cells for .NET を使用して、C# で Markdown ファイルを読み込み、Excel ブックに変換する手順を詳しく解説します。
+### [Markdown を Excel に変換し、expand 関数を使用する方法](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+Aspose.Cells for .NET を利用して、Markdown を Excel に変換し、expand 関数でデータを展開する手順を解説します。
 ### [Aspose.Cells で Excel を PNG にエクスポート – 完全ステップバイステップガイド](./export-excel-to-png-with-aspose-cells-complete-step-by-step/)
 Aspose.Cells を使用して Excel シートを高品質な PNG 画像に変換する方法を、手順ごとに詳しく解説します。
 ### [XLSX を PNG に変換する方法 – 完全 C# ガイド](./how-to-convert-xlsx-to-png-complete-c-guide/)

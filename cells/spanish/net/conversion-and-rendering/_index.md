@@ -73,6 +73,8 @@ Aprenda a crear un nuevo libro de trabajo en C# e importar contenido Markdown a 
 Aprenda a generar archivos Excel desde Markdown usando Aspose.Cells en C# con esta guía paso a paso.
 ### [Convertir markdown a Excel – Guía completa en C#](./convert-markdown-to-excel-complete-c-guide/)
 Aprenda a convertir archivos markdown a Excel usando Aspose.Cells con C# paso a paso.
+### [Cómo convertir markdown a Excel y usar la función expandir](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
+Aprenda a convertir archivos markdown a Excel y aplicar la función expand para manejar datos dinámicos con Aspose.Cells en .NET.
 ### [Exportar Excel a PNG con Aspose.Cells – Guía completa paso a paso](./export-excel-to-png-with-aspose-cells-complete-step-by-step/)
 Aprenda a exportar hojas de cálculo de Excel a imágenes PNG con Aspose.Cells en .NET mediante una guía detallada paso a paso.
 ### [Cómo convertir XLSX a PNG – Guía completa en C#](./how-to-convert-xlsx-to-png-complete-c-guide/)

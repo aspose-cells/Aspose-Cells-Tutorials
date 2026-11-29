@@ -31,6 +31,8 @@ Hãy nghĩ về việc tổ chức một bữa tiệc—bạn cần biết có b
 ## Hướng dẫn xử lý tệp CSV
 ### [How to save workbook as CSV in C# – step‑by‑step guide](./how-to-save-workbook-as-csv-in-c-step-by-step-guide/)
 
+### [Cách lưu workbook dưới dạng CSV và định dạng ô](./how-to-save-workbook-as-csv-and-format-cells/)
+Hướng dẫn lưu workbook thành CSV và áp dụng định dạng ô trong Aspose.Cells cho .NET.
 
 ### [Mở tệp CSV](./csv-file-opening-csv-files/)
 Tìm hiểu cách mở tệp CSV bằng Aspose.Cells cho .NET với hướng dẫn từng bước toàn diện của chúng tôi. Làm chủ thao tác dữ liệu.
