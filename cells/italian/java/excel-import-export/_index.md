@@ -115,48 +115,6 @@ Scopri come convertire file JSON in fogli Excel usando Aspose.Cells per Java. Gu
 Scopri come caricare file JSON in Excel utilizzando Aspose.Cells per Java. Guida passo passo con esempi di codice.
 ### [Crea Excel da JSON – Guida completa passo‑passo](./create-excel-from-json-full-step-by-step-guide/)
 Scopri come generare file Excel a partire da dati JSON usando Aspose.Cells per Java. Guida dettagliata con esempi di codice passo passo.
-### [Come creare una cartella di lavoro Excel in Java con dati JSON](./how-to-create-excel-workbook-in-java-with-json-data/)
-Scopri come generare una cartella di lavoro Excel in Java a partire da dati JSON usando Aspose.Cells per Java.
-### [Colori alternati delle colonne in Excel – Importa DataTable con formattazione](./alternating-column-colors-in-excel-import-datatable-with-for/)
-Scopri come importare un DataTable in Excel applicando colori alternati alle colonne per una migliore leggibilità.
-### [Salva Excel come TSV – Guida completa all'esportazione dei fogli di lavoro in formato testo](./save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/)
-Scopri come esportare i fogli di lavoro Excel in file TSV con Aspose.Cells per Java. Guida passo passo con esempi di codice.
-### [Come incorporare i font in SVG da Excel – Guida completa Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
-Scopri come incorporare i font nei file SVG generati da Excel usando Aspose.Cells per Java, con esempi di codice passo passo.
-### [Incorpora i font in HTML – Converti Excel in HTML e salva la cartella di lavoro](./embed-fonts-in-html-convert-excel-to-html-save-workbook/)
-Scopri come incorporare i font nei file HTML generati da Excel usando Aspose.Cells per Java, con esempi di codice passo passo.
-### [Esporta Excel in HTML – Guida completa con riquadri congelati](./export-excel-to-html-complete-guide-with-frozen-panes/)
-Scopri come esportare un file Excel in HTML mantenendo i riquadri congelati, con esempi di codice passo passo.
-### [Converti Excel in PPTX: Guida completa Java](./convert-excel-to-pptx-complete-java-guide/)
-Scopri come convertire file Excel in presentazioni PPTX utilizzando Aspose.Slides per Java. Guida passo passo con esempi di codice.
-### [Esporta grafico come immagine – Guida completa per convertire Excel in Word](./export-chart-as-image-complete-guide-to-convert-excel-to-wor/)
-Scopri come esportare grafici di Excel come immagini e inserirli in documenti Word usando Aspose.Cells per Java. Guida passo passo con esempi di codice.
-### [Come esportare Excel in SVG – Guida passo‑passo Java](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Scopri come esportare file Excel in formato SVG utilizzando Aspose.Cells per Java. Guida dettagliata con esempi di codice passo‑passo.
-### [Come incorporare i font durante la conversione di Excel in HTML – Guida completa](./how-to-embed-fonts-when-converting-excel-to-html-complete-gu/)
-Scopri come incorporare i font nella conversione di Excel in HTML con Aspose.Cells per Java. Guida passo passo con esempi di codice.
-### [Crea file FlatOPC da cartella di lavoro Excel – Guida passo‑passo](./create-flatopc-file-from-excel-workbook-step-by-step-guide/)
-Scopri come creare un file FlatOPC da una cartella di lavoro Excel utilizzando Aspose.Cells per Java. Guida dettagliata passo passo.
-### [Converti xlsx in PowerPoint con Java – guida completa](./convert-xlsx-to-powerpoint-with-java-complete-guide/)
-Scopri come convertire file xlsx in presentazioni PowerPoint usando Aspose.Slides per Java. Guida passo passo con esempi di codice.
-### [Importazione di oggetti personalizzati in Excel con Aspose.Cells – Guida Java](./import-custom-objects-into-excel-with-aspose-cells-java-guid/)
-Scopri come importare oggetti personalizzati in file Excel usando Aspose.Cells per Java. Guida passo passo con esempi di codice.
-### [Esportazione Excel in HTML in Java – guida completa passo‑a‑passo](./export-excel-to-html-in-java-complete-step-by-step-guide/)
-Scopri come esportare file Excel in HTML usando Aspose.Cells per Java con una guida dettagliata passo‑a‑passo.
-### [Come impostare il delimitatore e salvare come CSV con Aspose.Cells](./how-to-set-delimiter-and-save-as-csv-with-aspose-cells/)
-Impara a impostare il delimitatore personalizzato e salvare i dati in CSV usando Aspose.Cells per Java.
-### [Incorporare i font in SVG durante l'esportazione di Excel in SVG](./embed-fonts-in-svg-while-exporting-excel-to-svg/)
-Scopri come incorporare i font nei file SVG durante l'esportazione di Excel con Aspose.Cells per Java.
-### [Come importare un elenco in Excel e formattare le colonne in Java](./how-to-import-list-to-excel-and-style-columns-in-java/)
-Scopri come importare un elenco in Excel e applicare stili alle colonne usando Aspose.Cells per Java.
-### [Come esportare Excel in TXT con cifre significative limitate usando Java](./how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-Scopri come esportare file Excel in formato TXT limitando le cifre significative con Aspose.Cells per Java.
-### [Come esportare Excel in PowerPoint con Aspose.Cells – guida passo‑a‑passo](./how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/)
-Scopri come convertire file Excel in presentazioni PowerPoint utilizzando Aspose.Cells per Java, con esempi di codice passo‑a‑passo.
-### [Esporta JSON in Excel con Aspose.Cells in Java](./export-json-to-excel-with-aspose-cells-in-java/)
-Scopri come convertire file JSON in fogli Excel usando Aspose.Cells per Java. Guida passo passo con esempi di codice.
-### [Come caricare JSON in Excel con Aspose.Cells per Java](./how-to-load-json-into-excel-with-aspose-cells-for-java/)
-Scopri come caricare file JSON in Excel utilizzando Aspose.Cells per Java. Guida passo passo con esempi di codice.
 ### [Crea Excel da JSON – Guida Java completa con Aspose.Cells](./create-excel-from-json-full-java-guide-with-aspose-cells/)
 Scopri come creare file Excel da JSON utilizzando Aspose.Cells per Java. Guida completa con esempi di codice passo passo.
 ### [Salva cartella di lavoro come XLSX – Genera XLSX da JSON](./save-workbook-as-xlsx-generate-xlsx-from-json/)
@@ -176,7 +134,7 @@ Scopri come esportare presentazioni PPTX da file Excel utilizzando Aspose.Cells 
 ### [Inserire JSON in Excel con Aspose Cells – Guida completa Java](./insert-json-into-excel-with-aspose-cells-full-java-guide/)
 Scopri come inserire dati JSON in un file Excel utilizzando Aspose.Cells per Java con esempi di codice passo passo.
 ### [Esporta Excel in TXT – Guida completa passo‑per‑passo](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
-Scopri come esportare file Excel in formato TXT usando Aspose.Cells per Java con esempi di codice passo passo.
+Scopri come esportare file Excel in formato TXT usando Aspose.Cells per Java. Guida passo passo con esempi di codice.
 ### [Imposta separatore di cella personalizzato – Esporta tabella Excel in TXT](./set-custom-cell-separator-export-excel-table-to-txt/)
 Scopri come impostare un separatore di cella personalizzato per esportare tabelle Excel in file TXT con Aspose.Cells per Java.
 ### [Come esportare un foglio di lavoro in CSV con precisione in Java](./how-to-export-worksheet-to-csv-with-precision-in-java/)
@@ -221,6 +179,15 @@ Scopri come importare una DataTable in Excel applicando formattazioni personaliz
 Scopri come salvare una cartella di lavoro come CSV usando Aspose.Cells per Java. Guida passo passo con esempi di codice.
 ### [Come esportare Excel in SVG usando Aspose.Cells per Java](./how-to-export-excel-to-svg-using-aspose-cells-in-java/)
 Scopri come convertire file Excel in formato SVG con Aspose.Cells per Java. Guida passo passo con esempi di codice.
+
+### [Come esportare txt da Excel usando Java e Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+Scopri come esportare dati da Excel in formato TXT con Java e Aspose.Cells, passo passo con esempi di codice.
+
+### [Converti xlsx in PPTX – Guida completa Java](./convert-xlsx-to-pptx-complete-guide/)
+Scopri come convertire file xlsx in presentazioni PowerPoint usando Aspose.Slides per Java. Guida passo passo con esempi di codice.
+
+### [Converti xlsx in pptx con Aspose.Cells – guida completa Java](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+Scopri come convertire file xlsx in presentazioni PowerPoint utilizzando Aspose.Cells per Java. Guida passo passo con esempi di codice.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

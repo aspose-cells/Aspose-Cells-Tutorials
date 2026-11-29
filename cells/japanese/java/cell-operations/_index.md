@@ -80,7 +80,8 @@ Aspose.Words Java 用のコードチュートリアル
 Aspose.Words Javaのコードチュートリアル
 
 ### [Javaでセルを文字列に変換する – 完全エクスポートガイド](./convert-cell-to-string-in-java-complete-export-guide/)
-Aspose.Cells for Java を使用して、セルの内容を文字列に変換し、エクスポートする方法をステップバイステップで解説します。
+
+### [Aspose.Cells for Java を使用して Excel ワークブックを作成し、セルに日付を書き込む方法](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
 
 ## 追加リソース
 

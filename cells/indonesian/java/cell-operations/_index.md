@@ -85,6 +85,10 @@ Tutorial kode untuk Aspose.Words Java
 ### [Mengonversi Sel menjadi String di Java – Panduan Ekspor Lengkap](./convert-cell-to-string-in-java-complete-export-guide/)
 Pelajari cara mengonversi nilai sel menjadi string di Java menggunakan Aspose.Cells, termasuk contoh kode lengkap untuk ekspor data.
 
+### [Cara Membuat Workbook Excel dan Menulis Tanggal ke Sel Menggunakan Aspose.Cells di Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+
+Pelajari cara membuat workbook Excel dan menulis tanggal ke sel menggunakan Aspose.Cells untuk Java.
+
 ## Sumber Daya Tambahan
 
 - [Dokumentasi Aspose.Cells untuk Java](https://docs.aspose.com/cells/java/)

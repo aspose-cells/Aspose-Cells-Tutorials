@@ -77,6 +77,9 @@ weight: 22
 ### [Εξαναγκάστε πλήρη υπολογισμό και φορτώστε δυναμικά βιβλίο εργασίας Excel](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Μάθετε πώς να εξαναγκάσετε πλήρη υπολογισμό και να φορτώσετε βιβλία εργασίας Excel δυναμικά με Aspose.Cells for Java.
 
+### [Πώς να χρησιμοποιήσετε το Aspose.Cells για υπολογισμό τύπων σε Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Μάθετε πώς να υπολογίζετε τύπους Excel χρησιμοποιώντας το Aspose.Cells σε Java.
+
 ## Πρόσθετοι Πόροι
 - [Τεκμηρίωση Aspose.Cells για Java](https://docs.aspose.com/cells/java/)
 - [Αναφορά API Aspose.Cells για Java](https://reference.aspose.com/cells/java/)

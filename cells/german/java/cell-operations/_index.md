@@ -75,7 +75,7 @@ Wie man Excel‑Zellnamen in Indizes mit Aspose.Cells für Java&#58; Ein Schritt
 Wie man Text‑formatierte Zahlen in Excel mit Aspose.Cells für Java in echte Zahlen umwandelt
 
 ### [Zelle in String konvertieren in Java – Vollständiger Exportleitfaden](./convert-cell-to-string-in-java-complete-export-guide/)
-Erfahren Sie, wie Sie mit Aspose.Cells für Java Zellen in String-Werte konvertieren und Daten effizient exportieren.
+Erfahren Sie, wie Sie mit Aspose.Cells für Java Zellen in String‑Werte konvertieren und Daten effizient exportieren.
 
 ### [Excel Automation with Aspose.Cells for Java&#58; Embedding HTML in Cells for Enhanced Reports](./excel-automation-aspose-cells-java-html-cells/)
 Excel‑Automatisierung mit Aspose.Cells für Java&#58; Einbetten von HTML in Zellen für erweiterte Berichte
@@ -97,6 +97,7 @@ Meisterhaftes Zusammenführen & Aufheben von Zell‑Zusammenführungen in Java m
 
 ### [Populate Excel with Data Using Aspose.Cells and Smart Markers](./populate-excel-aspose-cells-smart-markers/)
 Ein Code‑Tutorial für Aspose.Words Java
+
 ### [Japanisches Ära-Datum aus Excel in Java parsen – Vollständiger Leitfaden](./parse-japanese-era-date-from-excel-in-java-full-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für Java japanische Ära-Daten aus Excel-Dateien korrekt parsen und verarbeiten.
 
@@ -105,6 +106,9 @@ Ein Code‑Tutorial für Aspose.Words Java
 
 ### [Datum und Uhrzeit aus einer Zelle in Java Excel – Vollständiger Leitfaden](./get-datetime-from-cell-in-java-excel-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für Java das Datum und die Uhrzeit aus Excel‑Zellen extrahieren und verarbeiten.
+
+### [How to create excel workbook and write date to cell using Aspose.Cells in Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+Wie man eine Excel‑Arbeitsmappe erstellt und ein Datum in eine Zelle schreibt mit Aspose.Cells für Java
 
 ## Additional Resources
 

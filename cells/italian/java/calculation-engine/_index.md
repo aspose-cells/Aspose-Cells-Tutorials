@@ -77,6 +77,9 @@ Un tutorial di codice per ricalcolare tutte le formule Excel usando Aspose.Cells
 ### [Forza il calcolo completo e carica dinamicamente la cartella di lavoro Excel](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Scopri come forzare il calcolo completo e caricare dinamicamente un workbook Excel usando Aspose.Cells per Java.
 
+### [Come utilizzare Aspose.Cells per calcolare le formule in Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Scopri come calcolare le formule Excel in Java usando il motore di calcolo di Aspose.Cells con esempi pratici.
+
 ## Risorse aggiuntive
 - [Documentazione di Aspose.Cells per Java](https://docs.aspose.com/cells/java/)
 - [Riferimento API di Aspose.Cells per Java](https://reference.aspose.com/cells/java/)

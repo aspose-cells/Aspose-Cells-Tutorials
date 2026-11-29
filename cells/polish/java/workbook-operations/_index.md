@@ -26,6 +26,9 @@ Nasze samouczki dotyczące operacji skoroszytu zapewniają kompleksowe wskazówk
 
 ## Dostępne samouczki
 
+### [How to create XLSB workbook in Java – step‑by‑step guide](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
+
 ### [How to copy cells between Excel workbooks in Java](./how-to-copy-cells-between-excel-workbooks-in-java/)
 
 

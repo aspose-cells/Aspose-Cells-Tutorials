@@ -57,6 +57,9 @@ Aspose.Cells for Java का उपयोग करके Excel फ़ाइल�
 ### [Aspose.Cells for Java का उपयोग करके Excel में एक्टिव सेल सेट करना&#58; एक पूर्ण गाइड](./aspose-cells-java-set-active-cell-excel/)
 Aspose.Cells for Java का उपयोग करके Excel में एक्टिव सेल सेट करना सीखें। यह गाइड इंस्टॉलेशन, कॉन्फ़िगरेशन, और प्रभावी स्प्रेडशीट मैनिपुलेशन के व्यावहारिक अनुप्रयोगों को कवर करता है।
 
+### [Aspose.Cells in Java का उपयोग करके Excel वर्कबुक बनाना और सेल में तिथि लिखना](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+Aspose.Cells for Java के साथ Excel वर्कबुक बनाएं और सेल में तिथि मान लिखें।
+
 ### [Aspose.Cells Java के साथ नामों को कॉलम्स में विभाजित करें](./aspose-cells-java-split-names-columns/)
 Aspose.Words Java के लिए एक कोड ट्यूटोरियल
 

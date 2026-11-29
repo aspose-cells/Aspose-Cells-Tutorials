@@ -93,6 +93,8 @@ Aprenda a incrustar fuentes en archivos HTML a partir de Excel usando Aspose.Cel
 Aprenda a incrustar fuentes al guardar archivos de Excel como HTML usando Aspose.Cells para Java. Guía paso a paso con ejemplos de código.
 ### [Cómo exportar PPTX desde Excel – Guía completa en Java](./how-to-export-pptx-from-excel-complete-java-guide/)
 Aprenda a exportar presentaciones PPTX desde Excel usando Aspose.Cells para Java. Guía paso a paso con ejemplos de código.
+### [Convertir xlsx a pptx con Aspose.Cells – guía completa de Java](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+
 ### [Convertir Excel a PDF – Guía completa de Java con Aspose.Cells](./convert-excel-to-pdf-complete-java-guide-with-aspose-cells/)
 Aprenda a convertir archivos de Excel a PDF usando Aspose.Cells para Java. Guía paso a paso con ejemplos de código.
 ### [Convertir Excel a PDF/A con Java – Guía completa paso a paso](./convert-excel-to-pdf-a-with-java-complete-step-by-step-guide/)
@@ -130,6 +132,8 @@ Aprenda a incrustar fuentes al guardar archivos de Excel como HTML usando Aspose
 Aprenda a exportar presentaciones PPTX desde Excel usando Aspose.Cells para Java. Guía paso a paso con ejemplos de código.
 ### [Cómo exportar Excel a SVG usando Aspose.Cells en Java](./how-to-export-excel-to-svg-using-aspose-cells-in-java/)
 Aprenda a convertir hojas de cálculo Excel a formato SVG con Aspose.Cells para Java. Guía paso a paso con ejemplos de código.
+
+### [Cómo exportar txt desde Excel usando Java y Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

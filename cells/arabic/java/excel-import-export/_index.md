@@ -29,6 +29,9 @@
 بإتقانك لفن استيراد وتصدير بيانات Excel باستخدام Aspose.Cells لجافا، ستكتسب مهارات قيّمة. سواءً كنت بحاجة لاستيراد البيانات للتحليل، أو إنشاء التقارير، أو أتمتة تبادل البيانات، فإن هذه الدروس التعليمية تُزودك بالمعرفة اللازمة للتفوق في معالجة البيانات. انضم إلينا اليوم وابدأ بإتقان استيراد وتصدير بيانات Excel باستخدام Aspose.Cells لجافا!
 
 ## دروس الاستيراد والتصدير في Excel
+### [How to export txt from Excel using Java and Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+
+
 ### [استيراد البيانات المجمعة إلى Excel](./bulk-data-import-excel/)
 تعرّف على كيفية استيراد بيانات مجمعة من Excel باستخدام واجهة برمجة تطبيقات Aspose.Cells لـ Java. بسّط معالجة بياناتك باتباع هذا الدليل المفصل.
 ### [طرق تصدير بيانات Excel](./excel-data-export-methods/)
@@ -103,20 +106,29 @@
 تعلم كيفية استيراد DataTable إلى Excel وتطبيق ألوان متناوبة على الأعمدة لتنسيق جذاب وسهل القراءة.
 ### [كيفية تصدير CSV من خلايا Excel – دليل كامل](./how-to-export-csv-from-excel-cells-complete-guide/)
 تعرف على طريقة تصدير بيانات CSV من ملفات Excel باستخدام Aspose.Cells لجافا خطوة بخطوة مع أمثلة عملية.
-### [حفظ إكسل بصيغة TSV – دليل كامل لتصدير أوراق العمل إلى نص](./save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/)
+### [حفظ إكسل بصيفة TSV – دليل كامل لتصدير أوراق العمل إلى نص](./save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/)
 تعرف على كيفية حفظ ملفات إكسل بصيغة TSV وتصدير أوراق العمل إلى نص بسهولة باستخدام Aspose.Cells لجافا.
 ### [كيفية تضمين الخطوط في SVG من Excel – دليل Java كامل](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
 تعلم كيفية تضمين الخطوط في ملفات SVG المستخرجة من Excel باستخدام Aspose.Cells لجافا خطوة بخطوة.
 ### [تضمين الخطوط في HTML – تحويل Excel إلى HTML وحفظ المصنف](./embed-fonts-in-html-convert-excel-to-html-save-workbook/)
 تعرّف على كيفية تضمين الخطوط عند تحويل ملفات Excel إلى HTML وحفظ المصنف باستخدام Aspose.Cells لـ Java.
+### [تحويل Excel إلى PPTX – دليل Java كامل](./convert-excel-to-pptx-complete-java-guide/)
+### [تحويل Excel إلى PPTX – دليل Java كامل (2026)](./convert-excel-to-pptx-complete-java-guide-2026/)
 ### [تحويل Excel إلى PPTX: دليل Java كامل](./convert-excel-to-pptx-complete-java-guide/)
-تعلم كيفية تحويل ملفات Excel إلى عروض PowerPoint (PPTX) باستخدام Aspose.Cells لـ Java في دليل شامل خطوة بخطوة.
-### [تحويل Excel إلى PDF/A باستخدام Java – دليل كامل خطوة بخطوة](./convert-excel-to-pdf-a-with-java-complete-step-by-step-guide/)
-تعلم كيفية تحويل ملفات Excel إلى PDF/A باستخدام Aspose.Cells لجافا من خلال دليل شامل خطوة بخطوة مع أمثلة الكود.
-### [تصدير المخطط كصورة – دليل كامل لتحويل Excel إلى Word](./export-chart-as-image-complete-guide-to-convert-excel-to-wor/)
-تعرّف على كيفية تصدير المخططات كصور ثم تحويل ملفات Excel إلى مستندات Word باستخدام Aspose.Cells لجافا خطوة بخطوة.
-### [كيفية تصدير Excel إلى SVG – دليل Java خطوة بخطوة](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-تعرّف على طريقة تصدير ملفات Excel إلى صيغة SVG باستخدام Aspose.Cells لجافا من خلال دليل خطوة بخطوة مع أمثلة الكود.
+### [تحويل xlsx إلى pptx باستخدام Aspose.Cells – دليل Java كامل](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+دليل شامل خطوة بخطوة لتحويل ملفات XLSX إلى PPTX باستخدام Aspose.Cells في Java.
+### [تحويل JSON إلى XLSX باستخدام Aspose.Cells Java – دليل كامل](./convert-json-to-xlsx-with-aspose-cells-java-full-guide/)
+تعرف على كيفية تحويل ملفات JSON إلى XLSX باستخدام Aspose.Cells لجافا خطوة بخطوة مع أمثلة الكود.
+### [تضمين الخطوط في HTML – Excel إلى HTML مع تضمين كامل للخطوط](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
+تعرّف على تحويل ملفات Excel إلى HTML مع تضمين كامل للخطوط باستخدام Aspose.Cells لجافا خطوة بخطوة.
+### [تحويل Markdown إلى Excel – دليل كامل باستخدام Aspose.Cells](./convert-markdown-to-excel-complete-guide-using-aspose-cells/)
+تعرف على كيفية تحويل ملفات Markdown إلى جداول Excel بسهولة باستخدام Aspose.Cells في دليل خطوة بخطوة شامل.
+### [تحميل ملف JSON في Java – دليل كامل لتحويل JSON إلى Excel](./load-json-file-java-full-guide-to-convert-json-to-excel/)
+تعرّف على كيفية تحميل ملفات JSON وتحويلها إلى Excel باستخدام Aspose.Cells لجافا. دليل خطوة بخطوة مع الكود المصدري.
+### [إنشاء ملف Excel باستخدام Java – دليل كامل مع تنسيق الصف وتصدير XLSX](./create-excel-file-java-full-guide-with-row-styling-and-xlsx/)
+تعلم كيفية إنشاء ملف Excel في Java مع تنسيق الصفوف وتصديره بصيغة XLSX خطوة بخطوة باستخدام Aspose.Cells.
+### [كيفية تصدير إكسل إلى SVG – دليل Java كامل](./how-to-export-excel-to-svg-complete-java-guide/)
+تعرف على طريقة تصدير ملفات Excel إلى صيغة SVG باستخدام Aspose.Cells لجافا مع أمثلة شاملة خطوة بخطوة.
 ### [كيفية إنشاء SVG من Excel باستخدام Java – دليل خطوة بخطوة](./how-to-create-svg-from-excel-with-java-step-by-step-guide/)
 تعرّف على كيفية إنشاء ملفات SVG من مصنفات Excel باستخدام Aspose.Cells لجافا خطوة بخطوة مع أمثلة الكود.
 ### [كيفية تضمين الخطوط عند تحويل Excel إلى HTML – دليل كامل](./how-to-embed-fonts-when-converting-excel-to-html-complete-gu/)

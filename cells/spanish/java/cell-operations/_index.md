@@ -80,7 +80,8 @@ Un tutorial de código para Aspose.Words Java
 Un tutorial de código para Aspose.Words Java
 
 ### [Obtener fecha y hora de una celda en Excel con Java – Guía completa](./get-datetime-from-cell-in-java-excel-complete-guide/)
-Aprenda a extraer valores de fecha y hora de celdas de Excel usando Aspose.Cells para Java, con ejemplos de código completos.
+
+### [Cómo crear un libro de Excel y escribir una fecha en una celda usando Aspose.Cells en Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
 
 ## Recursos Adicionales
 ### [Analizar fecha de era japonesa de Excel en Java – Guía completa](./parse-japanese-era-date-from-excel-in-java-full-guide/)

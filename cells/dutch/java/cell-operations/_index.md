@@ -82,6 +82,8 @@ Leer hoe u een celwaarde naar een tekenreeks converteert en exporteert met Aspos
 
 ### [Kolombreedte instellen in Excel met Aspose.Cells Java](./set-column-width-excel-aspose-cells-java/)
 
+### [Hoe een Excel-werkmap te maken en een datum naar een cel te schrijven met Aspose.Cells in Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+
 ## Aanvullende bronnen
 
 - [Aspose.Cells voor Java Documentatie](https://docs.aspose.com/cells/java/)

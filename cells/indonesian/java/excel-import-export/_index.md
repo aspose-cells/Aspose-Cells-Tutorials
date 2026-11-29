@@ -91,6 +91,8 @@ Pelajari cara menyimpan workbook Excel sebagai PDF dengan mengatur presisi angka
 Pelajari cara mengonversi file JSON menjadi XLSX menggunakan Aspose.Cells untuk Java dengan panduan langkah demi langkah lengkap.
 ### [Mengonversi XLSX ke PPTX – Panduan Lengkap untuk Mengekspor Bentuk yang Dapat Diedit](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
 Pelajari cara mengonversi file XLSX menjadi PPTX dan mengekspor bentuk yang dapat diedit menggunakan Aspose.Cells untuk Java.
+### [Mengonversi XLSX ke PPTX dengan Aspose.Cells – Panduan Lengkap Java](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+Pelajari cara mengonversi file XLSX menjadi PPTX menggunakan Aspose.Cells untuk Java dalam panduan langkah demi langkah lengkap.
 ### [Cara mengekspor Excel ke PPTX dengan bentuk yang dapat diedit](./how-to-export-excel-to-pptx-with-editable-shapes/)
 Pelajari cara mengekspor file Excel ke PPTX dengan bentuk yang dapat diedit menggunakan Aspose.Cells untuk Java.
 ### [Sematkan Font HTML – Excel ke HTML dengan Penyematan Font Penuh](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
@@ -240,6 +242,7 @@ Pelajari cara mengekspor sel tertentu dari file Excel ke format CSV menggunakan 
 Pelajari cara menentukan area cetak pada file Excel dan mengekspornya ke PowerPoint menggunakan Aspose.Cells untuk Java.
 
 ### [Cara mengekspor Excel ke TXT dengan Aspose.Cells dan mengontrol presisi desimal](./how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/)
+Pelajari cara mengekspor Excel ke TXT dengan Aspose.Cells dan mengontrol presisi desimal menggunakan Aspose.Cells untuk Java.
 
 ### [Cara Mengekspor Excel ke PowerPoint dengan Java](./how-to-export-excel-to-powerpoint-with-java/)
 Pelajari cara mengekspor file Excel ke presentasi PowerPoint menggunakan Aspose.Cells untuk Java dalam panduan langkah demi langkah.
@@ -258,6 +261,9 @@ Pelajari cara mengekspor file Excel menjadi teks dengan pemisah tab menggunakan 
 
 ### [Cara menyematkan font saat menyimpan Excel sebagai HTML – panduan lengkap](./how-to-embed-fonts-when-saving-excel-as-html-complete-guide/)
 Pelajari cara menyematkan font saat menyimpan file Excel sebagai HTML menggunakan Aspose.Cells untuk Java.
+
+### [Cara mengekspor txt dari Excel menggunakan Java dan Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+Pelajari cara mengekspor data Excel ke file txt menggunakan Java dan Aspose.Cells dengan contoh kode langkah demi langkah.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

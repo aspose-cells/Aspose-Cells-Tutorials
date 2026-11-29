@@ -76,6 +76,9 @@ Naučte se přepočítat všechny vzorce v Excelu pomocí Aspose.Cells pro Javu.
 ### [Vynutit úplný výpočet a dynamicky načíst sešit Excel](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Naučte se, jak vynutit kompletní přepočet všech vzorců a dynamicky načíst sešit Excel pomocí Aspose.Cells pro Javu.
 
+### [Jak použít Aspose.Cells k výpočtu vzorců v Javě](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Naučte se, jak pomocí Aspose.Cells v Javě vypočítat Excelové vzorce.
+
 ## Další zdroje
 - [Dokumentace Aspose.Cells pro Java](https://docs.aspose.com/cells/java/)
 - [API reference Aspose.Cells pro Java](https://reference.aspose.com/cells/java/)

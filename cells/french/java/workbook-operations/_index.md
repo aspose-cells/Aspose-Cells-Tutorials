@@ -212,7 +212,7 @@ Apprenez à convertir une feuille de calcul Excel en image JPEG avec Aspose.Cell
 Apprenez à transformer des chaînes HTML en classeurs Excel structurés avec Aspose.Cells Java. Simplifiez votre analyse de données grâce à des étapes faciles à suivre.
 
 ### [Convertir XLSB en XLSM avec Aspose.Cells pour Java : guide étape par étape](./convert-xlsb-to-xlsm-aspose-cells-java/)
-Apprenez à convertir des fichiers XLSB en classeurs XLSM avec macros grâce à Aspose.Cells pour Java. Suivez ce guide complet avec des exemples de code et des bonnes pratiques.
+Apprenez à convertir des fichiers XLSB en classeurs XLSM avec macros grâce à Aspose.Cells pour Java. Suivez ce guide complet avec des exemples de code et les bonnes pratiques.
 
 ### [Créer et accéder à des feuilles Excel, ajouter des signets PDF avec Aspose.Cells pour Java](./create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 Apprenez à utiliser Aspose.Cells pour Java pour créer et accéder à des feuilles Excel, ajouter des signets dans des fichiers PDF et rationaliser la navigation dans vos documents.
@@ -359,6 +359,9 @@ Apprenez à gérer vos fichiers Excel XLSB avec Aspose.Cells pour Java. Ce tutor
 
 ### [Créer un classeur XLSB par programmation – Guide complet Java](./create-xlsb-workbook-programmatically-full-java-guide/)
 Apprenez à créer un classeur XLSB en Java avec Aspose.Cells, incluant la configuration, la génération et l’enregistrement.
+
+### [Comment créer un classeur XLSB en Java – guide étape par étape](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+Apprenez à créer un classeur XLSB en Java avec Aspose.Cells, étape par étape, incluant la configuration et l’enregistrement.
 
 ### [Comment exporter des propriétés Excel personnalisées au format PDF avec Aspose.Cells pour Java](./export-excel-custom-properties-pdf-aspose-cells-java/)
 Apprenez à exporter des propriétés personnalisées d'un classeur Excel vers un PDF avec Aspose.Cells pour Java. Simplifiez la gestion de vos données grâce à ce guide étape par étape.

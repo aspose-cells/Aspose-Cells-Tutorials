@@ -43,6 +43,9 @@ Um tutorial de código para Aspose.Words Java
 ### [Criar pasta de trabalho XLSB programaticamente – Guia completo em Java](./create-xlsb-workbook-programmatically-full-java-guide/)
 Aprenda a criar programaticamente uma pasta de trabalho XLSB usando Aspose.Cells para Java, com exemplos completos de código.
 
+### [Como criar pasta de trabalho XLSB em Java – guia passo a passo](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+Aprenda a criar uma pasta de trabalho XLSB em Java usando Aspose.Cells, com instruções passo a passo e exemplos de código.
+
 ### [Criar Pasta de Trabalho Excel em Java – Guia Completo Passo a Passo](./create-excel-workbook-in-java-complete-step-by-step-guide/)
 Aprenda a criar uma pasta de trabalho do Excel em Java usando Aspose.Cells, com exemplos completos passo a passo.
 

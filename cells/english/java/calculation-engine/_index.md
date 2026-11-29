@@ -72,6 +72,9 @@ Learn how to force a full workbook recalculation of all formulas using Aspose.Ce
 ### [Force full calculation and load Excel workbook dynamically](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Learn how to force a full workbook calculation while dynamically loading Excel files using Aspose.Cells for Java.
 
+### [How to use Aspose.Cells to calculate formulas in Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Learn how to calculate Excel formulas programmatically with Aspose.Cells for Java.
+
 ## Additional Resources
 - [Aspose.Cells for Java Documentation](https://docs.aspose.com/cells/java/)
 - [Aspose.Cells for Java API Reference](https://reference.aspose.com/cells/java/)

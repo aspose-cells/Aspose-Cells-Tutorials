@@ -100,6 +100,8 @@
 了解如何使用 Aspose.Cells for Java 將 Excel 工作表轉換為 PowerPoint，並匯出可編輯的圖形與形狀。
 ### [如何將 Excel 匯出為 PPTX 並保留可編輯形狀](./how-to-export-excel-to-pptx-with-editable-shapes/)
 了解如何使用 Aspose.Cells for Java 將 Excel 匯出為 PPTX，並保留可編輯的形狀與圖形。
+### [將 xlsx 轉換為 pptx（使用 Aspose.Cells） – 完整 Java 指南](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+了解如何使用 Aspose.Cells for Java 將 XLSX 完整轉換為 PPTX，提供逐步說明與原始碼範例。
 ### [使用 Aspose.Cells for Java 將 JSON 轉換為 XLSX – 完整指南](./convert-json-to-xlsx-with-aspose-cells-java-full-guide/)
 了解如何使用 Aspose.Cells for Java 將 JSON 資料轉換為 XLSX 檔案，並提供完整的步驟與原始程式碼示例。
 ### [將 Markdown 轉換為 Excel – 使用 Aspose.Cells 完整指南](./convert-markdown-to-excel-complete-guide-using-aspose-cells/)
@@ -184,13 +186,16 @@
 ### [將 Excel 匯出為 HTML – 完整指南（含凍結窗格）](./export-excel-to-html-complete-guide-with-frozen-panes/)
 了解如何使用 Aspose.Cells for Java 將 Excel 匯出為 HTML，並保留凍結窗格設定的完整步驟與原始碼示例。
 ### [從 JSON 建立 Excel – 完整逐步指南](./create-excel-from-json-full-step-by-step-guide/)
-了解如何使用 Aspose.Cells for Java 從 JSON 資料建立 Excel 檔案。提供完整步驟與原始程式碼範例。
+了解如何使用 Aspose.Cells for Java 從 JSON 資料建立 Excel 檔案。提供完整步驟與原始碼範例。
 
 ### [如何在 Java 中將工作簿另存為 CSV 並精確設定數值格式](./how-to-save-workbook-as-csv-with-precise-numeric-formatting/)
 了解如何在 Java 中將工作簿另存為 CSV，並確保數值格式精確。
 
 ### [如何將 Excel 匯出為文字（以 Tab 分隔）](./how-to-export-excel-as-text-with-tab-delimited-output/)
 說明如何將 Excel 匯出為以 Tab 分隔的文字檔，提供完整步驟與原始碼示例。
+
+### [如何使用 Java 和 Aspose.Cells 從 Excel 匯出 txt](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+了解如何使用 Aspose.Cells for Java 將 Excel 資料匯出為 txt 檔案，提供完整程式碼範例與步驟說明。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

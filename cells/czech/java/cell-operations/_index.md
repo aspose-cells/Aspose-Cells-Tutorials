@@ -98,6 +98,9 @@ Naučte se, jak převést buňku na řetězec v Javě pomocí Aspose.Cells a kom
 ### [Rozbor japonského data éry z Excelu v Javě – Kompletní průvodce](./parse-japanese-era-date-from-excel-in-java-full-guide/)
 Naučte se, jak pomocí Aspose.Cells v Javě načíst a převést japonská data v systému era z Excelu.
 
+### [Jak vytvořit Excel sešit a zapsat datum do buňky pomocí Aspose.Cells v Javě](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+Naučte se vytvořit nový sešit Excel a zapsat aktuální datum do buňky pomocí Aspose.Cells pro Javu.
+
 ## Další zdroje
 
 - [Dokumentace Aspose.Cells pro Java](https://docs.aspose.com/cells/java/)

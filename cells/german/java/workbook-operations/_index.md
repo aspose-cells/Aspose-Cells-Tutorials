@@ -355,10 +355,12 @@ Erfahren Sie, wie Sie Excel-XLSB-Dateien mit Aspose.Cells für Java verwalten. D
 
 ### [XLSB-Arbeitsmappe programmgesteuert erstellen – Vollständige Java-Anleitung](./create-xlsb-workbook-programmatically-full-java-guide/)
 
+### [Wie man ein XLSB-Arbeitsbuch in Java erstellt – Schritt‑für‑Schritt‑Anleitung](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
 ### [So exportieren Sie benutzerdefinierte Excel-Eigenschaften mit Aspose.Cells für Java in PDF](./export-excel-custom-properties-pdf-aspose-cells-java/)
 Erfahren Sie, wie Sie benutzerdefinierte Eigenschaften aus einer Excel-Arbeitsmappe mit Aspose.Cells für Java in eine PDF-Datei exportieren. Optimieren Sie Ihr Datenmanagement mit dieser Schritt‑für‑Schritt‑Anleitung.
 
-### [Exportieren Sie Excel mit Aspose.Cells Java nach HTML: Eine Schritt‑für‑Schritt‑Anleitung](./export-excel-html-aspose-cells-java/)
+### [Exportieren Sie Excel mit Aspose.Cells Java nach HTML | Schritt‑für‑Schritt‑Anleitung](./export-excel-html-aspose-cells-java/)
 Erfahren Sie, wie Sie Excel-Dateien mit Aspose.Cells für Java nahtlos als HTML exportieren. Diese Anleitung behandelt das Laden von Arbeitsmappen, benutzerdefinierte Stream‑Anbieter und das einfache Speichern von Arbeitsmappen.
 ### [Excel-Arbeitsmappe mit benutzerdefinierten Eigenschaften in Java erstellen – Schritt‑für‑Schritt‑Anleitung](./create-excel-workbook-with-custom-properties-in-java-step-by/)
 

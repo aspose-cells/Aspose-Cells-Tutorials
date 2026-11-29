@@ -75,6 +75,9 @@ Aspose.Cells for Java を使用して、ワークブック内のすべての数�
 ### [フル計算を強制し、Excel ワークブックを動的にロードする](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Aspose.Cells の計算エンジンでフル再計算を実行し、ワークブックを動的に読み込む方法を解説します。
 
+### [Aspose.Cells を使用して Java で数式を計算する方法](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Aspose.Cells の計算エンジンを使い、Java で Excel 数式を正確に評価する手順を解説します。
+
 ## 追加リソース
 - [Aspose.Cells for Java ドキュメント](https://docs.aspose.com/cells/java/)
 - [Aspose.Cells for Java API リファレンス](https://reference.aspose.com/cells/java/)

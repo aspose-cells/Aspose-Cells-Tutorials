@@ -77,6 +77,9 @@ Samouczek kodu pokazujący, jak przeliczyć wszystkie formuły w skoroszycie.
 ### [Wymuś pełne obliczenia i dynamicznie załaduj skoroszyt Excel](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Jak wymusić pełne przeliczenie i dynamicznie wczytać skoroszyt Excel przy użyciu Aspose.Cells Java.
 
+### [Jak używać Aspose.Cells do obliczania formuł w Javie](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Samouczek kodu dla Aspose.Cells Java
+
 ## Dodatkowe zasoby
 - [Dokumentacja Aspose.Cells for Java](https://docs.aspose.com/cells/java/)
 - [Referencja API Aspose.Cells for Java](https://reference.aspose.com/cells/java/)

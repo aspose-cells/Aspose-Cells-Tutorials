@@ -38,6 +38,10 @@ Java ve Aspose.Cells kullanarak sıfırdan bir Excel çalışma kitabı oluştur
 
 ### [XLSB Çalışma Kitabı Programlı Olarak Oluşturma – Tam Java Kılavuzu](./create-xlsb-workbook-programmatically-full-java-guide/)
 Aspose.Cells for Java kullanarak programlı olarak XLSB çalışma kitabı oluşturmayı ve kaydetmeyi öğrenin.
+Aspose.Cells for Java kullanarak programlı olarak XLSB çalışma kitabı oluşturmayı ve kaydetmeyi öğrenin.
+
+### [Java'da XLSB Çalışma Kitabı Oluşturma – Adım Adım Kılavuz](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+Java'da XLSB formatında çalışma kitabı oluşturmayı ve kaydetmeyi adım adım öğrenin.
 
 ### [Aspose.Cells Java: Sürümü Görüntüle ve Paylaşılan Çalışma Kitabı Oluştur](./aspose-cells-java-display-version-create-shared-workbook/)
 Aspose.Words Java için bir kod eğitimi

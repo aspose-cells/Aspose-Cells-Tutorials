@@ -99,6 +99,9 @@ Pelajari cara mengonversi file XLSB ke buku kerja XLSM yang mendukung makro meng
 ### [Membuat Buku Kerja XLSB Secara Programatis – Panduan Lengkap Java](./create-xlsb-workbook-programmatically-full-java-guide/)
 Pelajari cara membuat buku kerja XLSB secara programatis menggunakan Aspose.Cells untuk Java dengan panduan lengkap langkah demi langkah.
 
+### [Cara membuat workbook XLSB di Java – panduan langkah demi langkah](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+Pelajari cara membuat workbook XLSB di Java langkah demi langkah dengan Aspose.Cells.
+
 ### [Membuat & Mengakses Lembar Excel, Menambahkan Bookmark PDF Menggunakan Aspose.Cells untuk Java](./create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 ### [Membuat Buku Kerja dengan Aspose.Cells Java](./create-configure-workbooks-aspose-cells-java/)
 ### [Membuat dan Menyesuaikan Buku Kerja Excel Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah](./create-customize-excel-workbooks-aspose-cells-java/)

@@ -70,6 +70,9 @@ Aprenda a criar uma pasta de trabalho Excel em Java e calcular todas as fórmula
 ### [Forçar cálculo completo e carregar a pasta de trabalho Excel dinamicamente](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Aprenda a forçar o cálculo total e carregar dinamicamente uma pasta de trabalho Excel usando Aspose.Cells para Java.
 
+### [Como usar Aspose.Cells para calcular fórmulas em Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Aprenda a calcular fórmulas em planilhas Excel usando Aspose.Cells para Java.
+
 ## Recursos adicionais
 
 ### [Como atualizar pastas de trabalho Excel em Java usando Aspose.Cells](./how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)

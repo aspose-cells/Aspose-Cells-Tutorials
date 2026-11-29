@@ -77,6 +77,9 @@ Java Aspose.Cells kullanarak Excel dosyalarındaki tüm formülleri nasıl yenid
 ### [Tam Hesaplamayı Zorla ve Excel Çalışma Kitabını Dinamik Olarak Yükle](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Excel çalışma kitabını dinamik olarak yükleyip tam hesaplamayı zorlayarak sonuçları anında alın.
 
+### [Aspose.Cells'i Java'da Formülleri Hesaplamak İçin Nasıl Kullanılır](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Aspose.Cells ile Java'da formül hesaplamalarını adım adım uygulayın.
+
 ## Ek Kaynaklar
 - [Aspose.Cells for Java Documentation](https://docs.aspose.com/cells/java/)
 - [Aspose.Cells for Java API Reference](https://reference.aspose.com/cells/java/)

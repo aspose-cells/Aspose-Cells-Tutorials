@@ -77,6 +77,9 @@ Tanulja meg, hogyan számítsa újra az összes képletet egy munkafüzetben az 
 ### [Kényszerítsd a teljes számítást és töltsd be dinamikusan az Excel munkafüzetet](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Tanulja meg, hogyan kényszerítheti a teljes számítást és dinamikusan betöltheti az Excel munkafüzetet Aspose.Cells Java-val.
 
+### [Hogyan használjuk az Aspose.Cells-et képletek számításához Java-ban](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Ismerje meg, hogyan számíthatja ki az Excel képleteket az Aspose.Cells Java segítségével.
+
 ## További források
 - [Aspose.Cells for Java dokumentáció](https://docs.aspose.com/cells/java/)
 - [Aspose.Cells for Java API referencia](https://reference.aspose.com/cells/java/)

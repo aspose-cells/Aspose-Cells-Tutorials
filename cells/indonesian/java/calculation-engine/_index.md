@@ -70,6 +70,9 @@ Pelajari cara membuat buku kerja Excel dengan formula array dinamis menggunakan 
 ### [Paksa perhitungan penuh dan muat workbook Excel secara dinamis](./force-full-calculation-and-load-excel-workbook-dynamically/)
 Panduan untuk memaksa perhitungan penuh dan memuat workbook Excel secara dinamis menggunakan Aspose.Cells untuk Java.
 
+### [Cara menggunakan Aspose.Cells untuk menghitung rumus di Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Panduan langkah demi langkah menggunakan Aspose.Cells dalam menghitung semua rumus Excel secara programatik di Java.
+
 ## Sumber Daya Tambahan
 
 ### [Cara menyegarkan workbook Excel di Java menggunakan Aspose.Cells](./how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)

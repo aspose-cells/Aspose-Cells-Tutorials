@@ -73,7 +73,7 @@ Aspose.Words Java에 대한 코드 튜토리얼
 ### [Excel 통합 문서 관리를 위한 Aspose.Cells Java 마스터하기: 종합 가이드](./aspose-cells-java-excel-workbook-manipulation/)
 Aspose.Cells for Java를 사용하여 Excel 통합 문서를 손쉽게 관리하는 방법을 알아보세요. Excel 파일을 효율적으로 생성, 수정 및 저장할 수 있습니다.
 
-### [Java용 Aspose.Cells 마스터하기: Java 애플리케이션에서 Excel 통합 문서 작업 자동화](./aspose-cells-java-excel-workbooks/)
+### [Java용 Aspose.Cells를 사용하여 Excel 통합 문서 작업 자동화](./aspose-cells-java-excel-workbooks/)
 Aspose.Cells for Java를 사용하여 Excel 통합 문서 생성, 관리 및 서식 지정을 자동화하는 방법을 알아보세요. 이 가이드에서는 환경 설정부터 통합 문서의 효율적인 저장까지 모든 것을 다룹니다.
 
 ### [Aspose.Cells를 사용하여 Excel 워크시트를 HTML로 내보내기](./aspose-cells-java-export-excel-html/)
@@ -376,7 +376,7 @@ Aspose.Cells for Java를 사용하여 Excel 워크시트를 PNG 이미지로 원
 ### [Aspose.Cells Java를 사용하여 Excel에서 보안 PDF 생성: 포괄적인 가이드](./generate-secure-pdfs-excel-aspose-cells-java/)
 Aspose.Cells for Java를 사용하여 Excel 파일에서 보안 PDF를 생성하는 방법을 알아보세요. 이 가이드는 비밀번호, 권한 설정 및 성능 최적화 방법을 다룹니다.
 
-### [Aspose.Cells를 사용하여 Java로 PDF 북마크를 만드는 방법: 포괄적인 가이드](./guide-create-pdf-bookmarks-java-aspose-cells/)
+### [Aspose.Cells를 사용하여 Java에서 PDF 북마크를 만드는 방법: 포괄적인 가이드](./guide-create-pdf-bookmarks-java-aspose-cells/)
 Aspose.Cells for Java를 사용하여 PDF 북마크를 만들고 관리하는 방법을 알아보세요. 이 가이드는 통합 문서 로드, 북마크 구성, PDF로 내보내기에 대해 다룹니다.
 
 ### [Aspose.Cells를 사용하여 Java에서 통합 문서 데이터 가져오기 가이드: 모범 사례 및 기술](./java-aspose-cells-workbook-data-import-guide/)
@@ -505,6 +505,9 @@ Aspose.Cells for Java를 사용하여 Java에서 Excel 워크북을 만들고 �
 
 ### [프로그램 방식으로 XLSB 워크북 만들기 – 전체 Java 가이드](./create-xlsb-workbook-programmatically-full-java-guide/)
 Aspose.Cells for Java를 사용하여 프로그램 방식으로 XLSB 워크북을 생성하고 저장하는 방법을 단계별로 안내합니다.
+
+### [Java에서 XLSB 워크북 만들기 – 단계별 가이드](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+
 ### [Java로 엑셀 파일 생성, 사용자 정의 속성 추가 및 XLSB로 저장](./java-create-excel-file-add-custom-property-and-save-as-xlsb/)
 Aspose.Cells for Java를 사용하여 엑셀 파일을 만들고, 사용자 정의 속성을 추가한 뒤 XLSB 형식으로 저장하는 방법을 알아보세요.
 ### [Java용 Aspose.Cells를 사용하여 사용자 지정 속성을 Excel에 추가하는 방법 – 완전 가이드](./how-to-add-custom-property-in-excel-using-java-complete-guid/)

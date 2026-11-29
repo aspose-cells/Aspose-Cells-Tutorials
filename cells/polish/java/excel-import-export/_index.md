@@ -59,6 +59,8 @@ Dowiedz się, jak eksportować dane Excela do JSON za pomocą Aspose.Cells dla J
 Dowiedz się, jak przekształcić pliki JSON w arkusze XLSX przy użyciu Aspose.Cells for Java w tym szczegółowym przewodniku krok po kroku.
 ### [Eksport JSON do Excela w Javie – Kompletny przewodnik krok po kroku](./export-json-to-excel-with-java-complete-step-by-step-guide/)
 Dowiedz się, jak przekształcić pliki JSON w Excel przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
+### [Jak wyeksportować Excel do TXT przy użyciu Javy i Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+Dowiedz się, jak wyeksportować dane z Excela do pliku txt przy użyciu Aspose.Cells w Javie.
 ### [Walidacja danych importu Excela](./excel-import-data-validation/)
 Dowiedz się, jak wdrożyć walidację importu danych Excela przy użyciu Aspose.Cells for Java dzięki temu kompleksowemu przewodnikowi krok po kroku. Zapewnij dokładność danych i popraw wrażenia użytkownika. 
 ### [Eksportuj Excela do HTML Java](./export-excel-to-html-java/)
@@ -75,6 +77,8 @@ Dowiedz się, jak przy użyciu Aspose.Cells for Java utworzyć plik PDF ze skoro
 Dowiedz się, jak konwertować pliki XLSX do PPTX i eksportować edytowalne kształty przy użyciu Aspose.Cells for Java.
 ### [Jak wyeksportować Excel do PPTX z edytowalnymi kształtami](./how-to-export-excel-to-pptx-with-editable-shapes/)
 Dowiedz się, jak wyeksportować plik Excel do PPTX z edytowalnymi kształtami przy użyciu Aspose.Cells for Java.
+### [Konwersja xlsx do pptx przy użyciu Aspose.Cells – kompletny przewodnik Java](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+Dowiedz się, jak przekształcić pliki xlsx w prezentacje pptx w Javie przy użyciu Aspose.Cells, krok po kroku z kodem źródłowym.
 ### [Osadzanie czcionek HTML – Excel do HTML z pełnym osadzaniem czcionek](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
 Dowiedz się, jak konwertować pliki Excel do HTML z pełnym osadzeniem czcionek, zapewniając identyczny wygląd dokumentu w przeglądarce.
 ### [Jak osadzić czcionki przy zapisywaniu Excela jako HTML – kompletny przewodnik](./how-to-embed-fonts-when-saving-excel-as-html-complete-guide/)
@@ -107,143 +111,6 @@ Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.
 Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
 ### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
 Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-
 ### [Jak wyeksportować Excel do SVG przy użyciu Aspose.Cells w Javie](./how-to-export-excel-to-svg-using-aspose-cells-in-java/)
 Dowiedz się, jak wyeksportować dane z Excela do SVG w Javie przy użyciu Aspose.Cells. Przewodnik krok po kroku z kodem.
 

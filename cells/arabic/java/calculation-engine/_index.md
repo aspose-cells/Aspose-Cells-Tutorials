@@ -76,6 +76,9 @@ weight: 22
 ### [فرض حساب كامل وتحميل دفتر عمل Excel ديناميكياً](./force-full-calculation-and-load-excel-workbook-dynamically/)
 دروس توضح كيفية إجبار محرك الحساب على تنفيذ حساب كامل وتحميل المصنف ديناميكياً في Java
 
+### [كيفية استخدام Aspose.Cells لحساب الصيغ في Java](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+دروس شفرة لحساب الصيغ باستخدام Aspose.Cells للـ Java
+
 ## موارد إضافية
 - [توثيق Aspose.Cells للـ Java](https://docs.aspose.com/cells/java/)
 - [مرجع API لـ Aspose.Cells للـ Java](https://reference.aspose.com/cells/java/)

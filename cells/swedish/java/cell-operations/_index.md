@@ -87,6 +87,10 @@ En kodhandledning för Aspose.Words Java
 ### [Tolka japanskt era-datum från Excel i Java – Fullständig guide](./parse-japanese-era-date-from-excel-in-java-full-guide/)
 Lär dig hur du läser och konverterar japanska era-datum i Excel-filer med Aspose.Cells för Java.
 
+### [Hur man skapar Excel-arbetsbok och skriver datum till cell med Aspose.Cells i Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+
+Lär dig hur du skapar en Excel-arbetsbok och skriver ett datum till en cell med Aspose.Cells för Java.
+
 ## Ytterligare resurser
 
 - [Aspose.Cells för Java-dokumentation](https://docs.aspose.com/cells/java/)

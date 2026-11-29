@@ -75,6 +75,9 @@ Aspose.Words Java 的程式碼教學
 ### [強制完整計算並動態載入 Excel 活頁簿](./force-full-calculation-and-load-excel-workbook-dynamically/)
 示範如何強制完整計算並動態載入 Excel 活頁簿。
 
+### [如何在 Java 中使用 Aspose.Cells 計算公式](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+示範如何在 Java 中使用 Aspose.Cells 計算 Excel 公式。
+
 ## 其他資源
 - [Aspose.Cells for Java 文件](https://docs.aspose.com/cells/java/)
 - [Aspose.Cells for Java API 參考](https://reference.aspose.com/cells/java/)

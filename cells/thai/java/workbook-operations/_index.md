@@ -259,7 +259,7 @@
 เรียนรู้วิธีจัดการและแปลงไฟล์ Excel เป็น CSV อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ Java รวมถึงการตัดแถวและคอลัมน์ที่ว่างเปล่า
 
 ### [การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells Java: สร้างและแก้ไขเวิร์กบุ๊กได้อย่างง่ายดาย](./excel-automation-aspose-cells-java-create-modify-workbooks/)
-เรียนรู้วิธีสร้างงานอัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ Java บทช่วยสอนนี้ครอบคลุมถึงการสร้าง การแก้ไข และการบันทึกสมุดงานอย่างง่ายดาย
+เรียนรู้วิธีสร้างงานอัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ Java บทช่วยสอนนี้ครอบคลุมถึงการสร้าง การแก้ไข และบันทึกสมุดงานอย่างง่ายดาย
 
 ### [การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells: การสร้างและจัดการเวิร์กบุ๊กทันทีใน Java](./excel-automation-aspose-cells-java-instant-workbook-creation/)
 เรียนรู้วิธีการทำงานอัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ Java สร้าง แก้ไข และบันทึกเวิร์กบุ๊กอย่างมีประสิทธิภาพพร้อมปรับปรุงเวิร์กโฟลว์ของคุณ
@@ -470,6 +470,9 @@
 ### [สร้างสมุดงาน XLSB อย่างอัตโนมัติ – คู่มือเต็มสำหรับ Java](./create-xlsb-workbook-programmatically-full-java-guide/)
 เรียนรู้วิธีสร้างไฟล์ XLSB ด้วยโค้ด Java อย่างละเอียดด้วย Aspose.Cells
 
+### [วิธีสร้าง XLSB workbook in Java – step‑by‑step guide](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
+เรียนรู้วิธีสร้างสมุดงาน XLSB ใน Java อย่างละเอียดด้วย Aspose.Cells ตามขั้นตอนที่ชัดเจน
+
 ### [วิธีป้องกันการส่งออกแผ่นงานที่ซ่อนอยู่ใน Aspose.Cells Java: คู่มือฉบับสมบูรณ์](./prevent-export-hidden-worksheets-aspose-cells-java/)
 เรียนรู้วิธีการกำหนดค่า Aspose.Cells สำหรับ Java เพื่อข้ามเวิร์กชีตที่ซ่อนอยู่ในระหว่างการส่งออก เพื่อให้แน่ใจว่าข้อมูลที่ส่งออกออกมาสะอาดและชัดเจน
 
@@ -508,7 +511,7 @@
 เรียนรู้วิธีบันทึกเวิร์กบุ๊กเป็นไฟล์และคัดลอกช่วงข้อมูลใน Excel ด้วย Aspose.Cells สำหรับ Java
 
 ### [วิธีเพิ่มคุณสมบัติที่กำหนดเองใน Excel (Java) – ดึงค่าและบันทึกเป็น XLSB](./how-to-add-custom-property-in-excel-java-retrieve-value-save/)
-เรียนรู้วิธีเพิ่มคุณสมบัติที่กำหนดเองในไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java ดึงค่าและบันทึกเป็นไฟล์ XLSB
+เรียนรู้วิธีเพิ่มคุณสมบัติที่กำหนดในไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java ดึงค่าและบันทึกเป็นไฟล์ XLSB
 ### [บันทึกสมุดงานใหม่ใน Java – คำแนะนำการคัดลอกช่วงระหว่างสมุดงาน](./save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 
 ### [วิธีคัดลอกเซลล์ระหว่างสมุดงาน Excel ใน Java](./how-to-copy-cells-between-excel-workbooks-in-java/)

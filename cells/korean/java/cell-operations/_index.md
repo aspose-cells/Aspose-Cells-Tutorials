@@ -83,9 +83,8 @@ Aspose.Words Java용 코드 튜토리얼
 Aspose.Cells for Java를 사용하여 셀 값을 문자열로 변환하고 내보내는 방법을 단계별로 안내합니다.
 
 ### [Java Excel에서 셀의 날짜 및 시간 가져오기 – 완전 가이드](./get-datetime-from-cell-in-java-excel-complete-guide/)
-Aspose.Cells for Java를 사용하여 Excel 셀에서 날짜와 시간을 추출하는 방법을 단계별로 안내합니다.
 
-Aspose.Words Java용 코드 튜토리얼
+### [Aspose.Cells를 사용하여 Excel 워크북을 만들고 셀에 날짜 쓰기](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
 
 ## 추가 리소스
 

@@ -60,6 +60,9 @@ Aspose.Cells for Java का उपयोग करके वर्कबुक 
 ### [Java में Aspose.Cells के साथ फ़ॉर्मूला गणना को मजबूर करने का तरीका](./how-to-force-formula-calculation-in-java-with-aspose-cells/)
 Aspose.Cells के साथ फ़ॉर्मूला गणना को मजबूर करने का कोड उदाहरण
 
+### [Java में Aspose.Cells का उपयोग करके फ़ॉर्मूले की गणना कैसे करें](./how-to-use-aspose-cells-to-calculate-formulas-in-java/)
+Aspose.Cells के साथ फ़ॉर्मूला गणना करने का विस्तृत गाइड
+
 ### [Aspose.Cells Java का उपयोग करके Excel गणनाओं को अनुकूलित करें: प्रभावी वर्कबुक प्रोसेसिंग के लिए कैल्कुलेशन चेन में महारत](./optimize-excel-aspose-cells-java-calculation-chains/)
 कैल्कुलेशन चेन को लागू करके, फ़ॉर्मूले को कुशलता से गणना करके, और सेल मानों को अपडेट करके Aspose.Cells for Java के साथ Excel प्रदर्शन को बढ़ाना सीखें।
 

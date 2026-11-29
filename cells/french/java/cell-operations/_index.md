@@ -85,6 +85,9 @@ Un tutoriel de code pour Aspose.Words Java
 ### [Définir la largeur de colonne dans Excel avec Aspose.Cells Java](./set-column-width-excel-aspose-cells-java/)
 Un tutoriel de code pour Aspose.Words Java
 
+### [Comment créer un classeur Excel et écrire une date dans une cellule avec Aspose.Cells en Java](./how-to-create-excel-workbook-and-write-date-to-cell-using-as/)
+Apprenez à créer un classeur Excel et à y écrire une date avec Aspose.Cells en Java.
+
 ## Ressources supplémentaires
 
 - [Documentation Aspose.Cells pour Java](https://docs.aspose.com/cells/java/)
