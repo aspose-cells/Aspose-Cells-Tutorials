@@ -100,6 +100,9 @@ Aspose.Cells for Java 可讓您自動化資料透視表操作並將其無縫整�
 ### [如何在 Java 中使用 Aspose.Cells 複製資料透視表](./how-to-copy-pivot-table-in-java-with-aspose-cells/)
 說明如何在 Java 中使用 Aspose.Cells 複製資料透視表，以便快速重用和自動化報表。
 
+### [如何在 Java 中使用 Aspose.Cells 複製資料透視表](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+說明如何在 Java 中使用 Aspose.Cells 複製資料透視表，以便快速重用和自動化報表。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

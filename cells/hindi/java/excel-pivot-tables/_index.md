@@ -96,6 +96,9 @@ Aspose.Cells for Java का उपयोग करके विभिन्न 
 ### [जावा में Excel शीट को डुप्लिकेट करें और पिवट टेबल्स को बरकरार रखें](./how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/)
 जावा में Excel शीट को डुप्लिकेट करते समय पिवट टेबल्स को सुरक्षित रखने की पूरी प्रक्रिया सीखें।
 
+### [Aspose.Cells Java का उपयोग करके पिवट टेबल्स को डुप्लिकेट कैसे करें](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Aspose.Cells for Java के साथ पिवट टेबल्स को डुप्लिकेट करने की पूरी प्रक्रिया सीखें।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

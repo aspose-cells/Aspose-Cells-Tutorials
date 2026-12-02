@@ -93,6 +93,8 @@ Lär dig hur du kopierar pivottabeller mellan Excel-arbetsböcker med Aspose.Cel
 Lär dig hur du kopierar en pivottabell till en ny arbetsbok i Java med Aspose.Cells.
 ### [Hur man kopierar en pivottabell i Java med Aspose.Cells](./how-to-copy-pivot-table-in-java-with-aspose-cells/)
 Lär dig hur du kopierar en pivottabell i Java med Aspose.Cells.
+### [Hur man duplicerar pivottabeller med Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Lär dig hur du duplicerar pivottabeller i Java med Aspose.Cells.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

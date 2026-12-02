@@ -91,6 +91,9 @@ Aprenda a duplicar uma planilha do Excel mantendo as tabelas dinâmicas intactas
 ### [Como duplicar Tabela Dinâmica em Java usando Aspose.Cells](./how-to-duplicate-pivot-in-java-using-aspose-cells/)
 Aprenda a duplicar uma Tabela Dinâmica no Aspose.Cells para Java, preservando formatação e facilitando a reutilização.
 
+### [Como duplicar tabelas dinâmicas usando Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Aprenda a duplicar tabelas dinâmicas no Aspose.Cells para Java, preservando formatação e dados.
+
 ### [Como copiar intervalo e preservar uma tabela dinâmica em Java](./how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 Aprenda a copiar um intervalo mantendo a integridade da tabela dinâmica usando Aspose.Cells para Java.
 

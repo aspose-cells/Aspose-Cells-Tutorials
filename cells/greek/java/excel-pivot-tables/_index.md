@@ -93,6 +93,9 @@
 ### [Πώς να αντιγράψετε έναν Συγκεντρωτικό Πίνακα σε Java με Aspose.Cells](./how-to-copy-pivot-table-in-java-with-aspose-cells/)
 Μάθετε πώς να αντιγράψετε έναν Συγκεντρωτικό Πίνακα σε Java χρησιμοποιώντας Aspose.Cells.
 
+### [Πώς να αντιγράψετε συγκεντρωτικούς πίνακες χρησιμοποιώντας Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Μάθετε πώς να αντιγράψετε συγκεντρωτικούς πίνακες σε Java με Aspose.Cells, βήμα‑βήμα οδηγίες και παραδείγματα κώδικα.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
