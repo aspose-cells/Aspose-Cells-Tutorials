@@ -92,6 +92,8 @@ Aspose.Cells for Java kullanarak bir pivot tabloyu bir çalışma sayfasından d
 Aspose.Cells for Java kullanarak bir pivot tabloyu yeni bir çalışma kitabına nasıl kopyalayacağınızı öğrenin.
 ### [Java’da Aspose.Cells ile Pivot Tablosunu Kopyalama](./how-to-copy-pivot-table-in-java-with-aspose-cells/)
 Aspose.Cells for Java kullanarak bir pivot tabloyu kopyalamayı adım adım öğrenin.
+### [Aspose.Cells Java ile Pivot Tabloları Kopyalama](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Aspose.Cells for Java kullanarak pivot tabloları nasıl kopyalayacağınızı adım adım öğrenin.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

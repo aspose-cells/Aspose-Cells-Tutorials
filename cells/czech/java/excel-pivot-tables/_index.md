@@ -56,6 +56,8 @@ Naučte se, jak přenést kontingenční tabulky z jednoho sešitu Excel do druh
 Naučte se, jak v Javě duplikovat list v Excelu a zachovat funkčnost kontingenčních tabulek.
 ### [Jak zkopírovat kontingenční tabulku do nového sešitu v Javě](./how-to-copy-pivot-table-to-a-new-workbook-in-java/)
 Naučte se, jak pomocí Aspose.Cells v Javě zkopírovat kontingenční tabulku do nového sešitu.
+### [Jak duplikovat kontingenční tabulky pomocí Aspose.Cells pro Javu](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Naučte se, jak v Javě duplikovat kontingenční tabulky pomocí Aspose.Cells a zachovat jejich funkčnost.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

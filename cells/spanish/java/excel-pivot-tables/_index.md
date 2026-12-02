@@ -48,7 +48,7 @@ Aprenda a personalizar los estilos de tablas dinámicas en Aspose.Cells para la 
 Aprenda a copiar una tabla dinámica en Java, conservar su formato y exportarla a una presentación PPTX con Aspose.Cells.
 ### [Cómo copiar una tabla dinámica en Java – Guía completa de Aspose.Cells](./how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 Aprenda a copiar tablas dinámicas en Java con Aspose.Cells, con ejemplos de código y mejores prácticas para gestionar sus datos.
-### [Cómo copiar una tabla dinámica en Java con Aspose.Cells – guía paso a paso](./how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
+### [Cómo copiar una tabla dinámica en Java con Aspose.Cells – guía paso a paso](./how-to-copy-pivot-table-in-java-with-aspose-cel/)
 Aprenda a copiar una tabla dinámica en Java usando Aspose.Cells con una guía paso a paso.
 ### [Cómo copiar una tabla dinámica en Java con Aspose.Cells](./how-to-copy-pivot-table-in-java-with-aspose-cells/)
 Aprenda a copiar una tabla dinámica en Java usando Aspose.Cells, conservando su formato y exportándola a PPTX.
@@ -72,6 +72,8 @@ Aprenda a duplicar una hoja y mantener sus tablas dinámicas con Aspose.Cells pa
 Aprenda a duplicar una hoja de cálculo de Excel manteniendo sus tablas dinámicas intactas con Aspose.Cells para Java.
 ### [Cómo duplicar una tabla dinámica en Java usando Aspose.Cells](./how-to-duplicate-pivot-in-java-using-aspose-cells/)
 Aprenda a duplicar una tabla dinámica en Java con Aspose.Cells, conservando su formato y datos.
+### [Cómo duplicar tablas dinámicas usando Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Aprenda a duplicar tablas dinámicas en Java con Aspose.Cells, conservando su formato y datos.
 ### [Cómo copiar un rango y preservar una tabla dinámica en Java](./how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 Aprenda a copiar rangos manteniendo la tabla dinámica intacta con Aspose.Cells para Java.
 ### [Cómo duplicar tablas dinámicas en Excel con Java – guía paso a paso](./how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/)

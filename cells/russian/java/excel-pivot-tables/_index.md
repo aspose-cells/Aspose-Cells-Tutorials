@@ -102,6 +102,9 @@ Aspose.Cells для Java позволяет вам автоматизирова�
 ### [Как скопировать сводную таблицу в Java с помощью Aspose.Cells](./how-to-copy-pivot-table-in-java-with-aspose-cells/)
 Узнайте, как скопировать сводную таблицу в Java с помощью Aspose.Cells, сохранив её свойства и форматирование.
 
+### [Как дублировать сводные таблицы с использованием Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Узнайте, как дублировать сводные таблицы в Excel с помощью Aspose.Cells для Java, следуя пошаговым инструкциям.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

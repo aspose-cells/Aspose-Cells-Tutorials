@@ -104,6 +104,15 @@ Aspose.Cells for Java を使用して、Excel ブック間でピボットテー�
 ### [JavaでExcelシートを複製し、ピボットテーブルを保持する方法](./how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/)
 Aspose.Cells for Java を使用して、Excel シートをコピーし、ピボットテーブルと書式をそのまま保持する手順を解説します。
 
+### [Javaでピボットテーブルを複製する方法](./how-to-duplicate-pivot-in-java-using-aspose-cells/)
+Aspose.Cells for Java を使用して、ピボットテーブルを複製し、データと書式を保持する方法を学びます。
+
+### [Aspose.Cells Java を使用してピボットテーブルを複製する方法](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Aspose.Cells for Java を使い、ピボットテーブルを複製してデータと書式を保持する手順を学びます。
+
+### [Javaでピボットテーブルをコピーする方法 – 完全 Aspose.Cells ガイド](./how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+Aspose.Cells for Java を使用して、ピボットテーブルをコピーする手順とベストプラクティスを学びます。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

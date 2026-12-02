@@ -100,8 +100,11 @@ Learn how to duplicate a Pivot Table in Java using Aspose.Cells, preserving form
 ### [How to copy range and preserve a pivot table in Java](./how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 Learn how to copy a range while preserving its Pivot Table in Java using Aspose.Cells.
 
-### [How to duplicate pivot tables in Excel with Java – step‑by‑step guide](./how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/)
+### [How to duplicate pivot tables in Excel with Java – step‑by‑step guide](./how-to-duplicate-pivot-tables-in-excel-with-java-step‑ste/)
 Learn how to duplicate pivot tables in Excel using Java and Aspose.Cells with a detailed step‑by‑step guide.
+
+### [How to duplicate pivot tables using Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Learn how to duplicate pivot tables using Aspose.Cells for Java, preserving formatting and data efficiently.
 
 ### [Create New Workbook and Copy Pivot Table in Java – Full Step‑by‑Step Guide](./create-new-workbook-and-copy-pivot-table-in-java-full-step-b/)
 Learn how to create a new workbook and copy a pivot table using Aspose.Cells for Java in a full step‑by‑step guide.

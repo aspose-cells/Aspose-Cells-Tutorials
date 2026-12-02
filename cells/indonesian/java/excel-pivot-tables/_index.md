@@ -71,6 +71,8 @@ Pelajari cara menyalin Tabel Pivot di Aspose.Cells untuk Java secara mudah.
 Pelajari cara menyalin rentang sel sambil menjaga integritas Tabel Pivot menggunakan Aspose.Cells untuk Java.
 ### [Cara menggandakan tabel pivot di Excel dengan Java – panduan langkah demi langkah](./how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/)
 Pelajari cara menggandakan tabel pivot di Excel menggunakan Aspose.Cells untuk Java dengan panduan lengkap langkah demi langkah.
+### [Cara menggandakan tabel pivot menggunakan Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Pelajari cara menggandakan tabel pivot di Excel menggunakan Aspose.Cells untuk Java dengan contoh kode lengkap.
 ### [Gambar Tabel Pivot Excel: Ekspor ke PNG dengan Java](./excel-pivot-table-image-export-to-png-with-java/)
 ### [Buat Workbook Baru dan Salin Tabel Pivot di Java – Panduan Langkah‑per‑Langkah Lengkap](./create-new-workbook-and-copy-pivot-table-in-java-full-step-b/)
 Pelajari cara membuat workbook baru dan menyalin tabel pivot menggunakan Aspose.Cells untuk Java dalam panduan langkah demi langkah.

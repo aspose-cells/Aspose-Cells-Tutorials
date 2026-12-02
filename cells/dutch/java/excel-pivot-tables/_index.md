@@ -90,6 +90,8 @@ Leer hoe u een draaitabel kopieert met Aspose.Cells voor Java.
 ### [Hoe draaitabellen tussen Excel-werkboeken te kopiëren in Java](./how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 ### [Kopieer draaitabel in Java – Stapsgewijze handleiding met Aspose.Cells](./how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
 Leer hoe u een bestaande draaitabel kunt dupliceren met Aspose.Cells voor Java, stap voor stap met voorbeeldcode.
+### [Hoe draaitabellen dupliceren met Aspose.Cells voor Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+Leer hoe u draaitabellen kunt dupliceren met Aspose.Cells voor Java, inclusief voorbeeldcode.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
