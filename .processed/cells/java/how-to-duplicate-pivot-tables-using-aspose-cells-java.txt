@@ -1,0 +1,7 @@
+Title: How to duplicate pivot tables using Aspose.Cells Java
+Slug: how-to-duplicate-pivot-tables-using-aspose-cells-java
+Category: excel-pivot-tables
+ProcessedDate: 2026-12-02T09:17:48.818326
+SourceRepo: AI Search API
+Keywords: how to duplicate pivot, how to copy rows, copy rows excel workbook, copy rows with pivot, aspose.cells copy rows
+PRNumber: 219
