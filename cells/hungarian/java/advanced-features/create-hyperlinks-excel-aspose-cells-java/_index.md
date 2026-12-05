@@ -1,16 +1,23 @@
 ---
-date: '2026-05-23'
-description: Ismerje meg, hogyan adhat hozzá hiperhivatkozást Excelhez az Aspose.Cells
-  for Java segítségével. Ez az útmutató bemutatja a beállítást, a kódrészleteket és
-  a legjobb gyakorlatokat a hiperhivatkozás Excel cellához való hozzáadásához.
+date: '2026-12-05'
+description: Tanulja meg, hogyan adjon hozzá hyperlink Excel-t az Aspose.Cells for
+  Java használatával. Ez a lépésről‑lépésre útmutató megmutatja, hogyan adjon hozzá
+  hyperlink Excel-t, állítsa be a könyvtárat, és mentse a munkafüzetet.
 keywords:
 - how to add hyperlink excel
 - add hyperlink to excel cell
+- generate excel with hyperlinks
 - Aspose.Cells for Java tutorial
-- automate Excel with Java
+lastmod: '2026-12-05'
+og_description: Hogyan adjon hozzá hyperlink excel az Aspose.Cells for Java használatával.
+  Tanulja meg a gyors beállítást, a kódlépéseket, és a legjobb gyakorlatokat az Excel
+  hyperlinkekkel való generálásához.
+og_image_alt: Guide showing how to add hyperlink excel using Aspose.Cells for Java
+og_title: Hogyan adjon hozzá hyperlink excel az Aspose.Cells for Java használatával
+  – lépésről‑lépésre útmutató
 schemas:
 - author: Aspose
-  dateModified: '2026-05-23'
+  dateModified: '2026-12-05'
   description: Learn how to add hyperlink Excel using Aspose.Cells for Java. This
     tutorial shows setup, code snippets, and best practices for adding hyperlink to
     Excel cell.
@@ -49,51 +56,50 @@ schemas:
   - answer: Use `workbook.save("output.xlsx")` with the desired format.
     question: How do I save the workbook?
   type: FAQPage
-title: Hogyan adjunk hozzá hiperhivatkozást Excelhez az Aspose.Cells for Java használatával
-  – Lépésről‑lépésre útmutató
+tags:
+- add hyperlink excel
+- Aspose.Cells for Java
+- generate excel with hyperlinks
+title: Hogyan adjon hozzá hyperlink Excel-t az Aspose.Cells for Java használatával
+  – lépésről‑lépésre útmutató
 url: /hu/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hogyan adjon hozzá hiperhivatkozást Excelhez az Aspose.Cells for Java használatával – Lépésről‑lépésre útmutató
+# Hogyan adjunk hozzá hiperhivatkozást Excelhez az Aspose.Cells for Java használatával – lépésről‑lépésre útmutató
 
 ## Bevezetés
 
-Ha **add hyperlink Excel** fájlokat szeretne automatikusan egy Java alkalmazásból, jó helyen jár. Akár pénzügyi műszerfalakat generál, akár interaktív jelentéseket hoz létre, vagy adat‑vezérelt portált épít, a kattintható hivatkozások beágyazása időt takarít meg a felhasználóknak és javítja a navigációt. Ebben az útmutatóban végigvezetjük a Aspose.Cells for Java telepítésén, egy munkafüzet létrehozásán, egy hiperhivatkozás beszúrásán és az eredmény mentésén – mindezt világos, termék‑kész kóddal.
+Ha szeretnéd megtanulni, hogyan **adjunk hozzá hiperhivatkozást Excelhez** egy Java alkalmazásból, jó helyen jársz. Akár pénzügyi műszerfalakat, interaktív jelentéseket vagy adat‑vezérelt portált építesz, a kattintható hivatkozások beágyazása lehetővé teszi a felhasználók számára, hogy közvetlenül a kapcsolódó erőforrásokra ugorjanak. Ebben az útmutatóban végigvezetünk az Aspose.Cells for Java telepítésén, egy munkafüzet létrehozásán, egy hiperhivatkozás beszúrásán és az eredmény mentésén—produkcióra kész kóddal.
 
 ## Gyors válaszok
-- **Milyen könyvtár szükséges?** Aspose.Cells for Java (available via Maven or Gradle).  
-- **Hozzáadhatok URL-t egy Excel cellához?** Yes – call `worksheet.getHyperlinks().add("A1", "https://example.com")`.  
-- **Szükségem van licencre?** A free trial works for evaluation; a license is required for production without watermarks.  
-- **Mely Java verzió támogatott?** JDK 8 or later (up to JDK 21).  
-- **Hogyan mentem a munkafüzetet?** Use `workbook.save("output.xlsx")` with the desired format.
+- **Milyen könyvtár szükséges?** Aspose.Cells for Java (elérhető Maven vagy Gradle segítségével).  
+- **Hozzáadhatok URL-t egy Excel cellához?** Igen – hívd a `worksheet.getHyperlinks().add("A1", "https://example.com")` metódust.  
+- **Szükségem van licencre?** Egy ingyenes próba a kiértékeléshez működik; licenc szükséges a vízjel nélküli termeléshez.  
+- **Mely Java verzió támogatott?** JDK 8 vagy újabb (akár JDK 21-ig).  
+- **Hogyan mentem a munkafüzetet?** Használd a `workbook.save("output.xlsx")` metódust a kívánt formátummal.
 
-## Hogyan adjon hozzá hiperhivatkozást egy Excel cellához az Aspose.Cells for Java használatával?
+## Hogyan adjunk hozzá hiperhivatkozást Excelhez az Aspose.Cells for Java használatával?
 
-Töltsön be vagy hozzon létre egy munkafüzetet, szerezze meg a cél munkalapot, és hívja meg a `add` metódust a `HyperlinkCollection`-ön, hogy egy URL-t kötődjön egy cellacímhez – ez egyetlen kódsorban befejezi a hiperhivatkozást. A művelet működik XLS, XLSX, CSV, ODS és további formátumok esetén, és Microsoft Office telepítése nélkül fut.
+Tölts be vagy hozz létre egy munkafüzetet, szerezd meg a cél munkalapot, és hívd meg a `add` metódust a `HyperlinkCollection`-ön, hogy egy URL-t egy cellacímhez kötve—ez egyetlen kódsorban befejezi a hiperhivatkozást. A művelet működik XLS, XLSX, CSV, ODS és további formátumok esetén, és Microsoft Office telepítése nélkül fut.
 
 ## Mi az a „hiperhivatkozások létrehozása Excelben”?
 
-A hiperhivatkozások létrehozása Excelben azt jelenti, hogy programozottan kattintható linkeket szúrunk be cellákba, hogy a felhasználók közvetlenül a weboldalakra, más munkalapokra vagy külső fájlokra ugorhassanak a táblázatból. Ez a technika dinamikus navigációt tesz lehetővé, javítja a felhasználói élményt, és lehetővé teszi a fejlesztők számára, hogy interaktív jelentéseket építsenek, amelyek a kapcsolódó adatforrásokra vagy külső erőforrásokra mutatnak.
+A hiperhivatkozások létrehozása Excelben azt jelenti, hogy programozottan szúrunk be kattintható linkeket a cellákba, így a felhasználók közvetlenül a táblázatból ugrhatnak weboldalakra, más munkalapokra vagy külső fájlokra. Ez a technika dinamikus navigációt tesz lehetővé, javítja a felhasználói élményt, és lehetővé teszi a fejlesztők számára, hogy interaktív jelentéseket építsenek, amelyek az olvasókat kapcsolódó adatforrásokhoz vagy külső erőforrásokhoz irányítják.
 
 ## Miért adjunk hozzá hiperhivatkozást Excelhez az Aspose.Cells for Java használatával?
 
-- **Full control** over cell formatting and link targets.  
-- **Automate Excel with Java** without needing Microsoft Office on the server.  
-- **Supports 50+ input and output formats** (XLS, XLSX, CSV, ODS, PDF, HTML, etc.).  
-- **Processes workbooks with 10,000+ rows in under 2 seconds** on typical server hardware, delivering high‑performance for large datasets.
+A hiperhivatkozások hozzáadása az Aspose.Cells segítségével teljes programozási kontrollt biztosít, miközben megszünteti a Microsoft Office szükségességét a szerveren. A könyvtár gyorsan feldolgozza a nagy munkafüzeteket, és széles körű fájlformátum támogatást nyújt, így ideális vállalati szintű automatizáláshoz. Emellett zökkenőmentesen integrálódik a meglévő Java alkalmazásokkal.
 
 ## Előfeltételek
 
-- **Java Development Kit (JDK):** JDK 8 or newer.  
-- **IDE:** IntelliJ IDEA, Eclipse, or any Java‑compatible editor.  
-- **Aspose.Cells for Java:** Add the library via Maven or Gradle (see below).  
+- **Java Development Kit (JDK):** JDK 8 vagy újabb.  
+- **IDE:** IntelliJ IDEA, Eclipse vagy bármely Java‑kompatibilis szerkesztő.  
+- **Aspose.Cells for Java:** Add hozzá a könyvtárat Maven vagy Gradle segítségével (lásd alább).
 
 ### Szükséges könyvtárak és függőségek
 
@@ -114,32 +120,30 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```  
 
 ### Licenc beszerzése
-Aspose.Cells for Java offers a free trial, which you can download from the [Aspose website](https://releases.aspose.com/cells/java/). For production use, consider purchasing a license or obtaining a temporary one to explore full features.
+Az Aspose.Cells for Java ingyenes próbaverziót kínál, amelyet letölthetsz a [Aspose weboldalról](https://releases.aspose.com/cells/java/). Termelési használathoz fontold meg egy licenc megvásárlását vagy egy ideiglenes licenc beszerzését a teljes funkciók kipróbálásához. Ideiglenes licencet kérhetsz a [Aspose weboldalról](https://purchase.aspose.com/temporary-license/).
 
 ## Az Aspose.Cells for Java beállítása
 
-1. **Install Dependencies:** Ensure the Maven/Gradle entry above is added to your project.  
-2. **Import Classes:**  
+1. **Függőségek telepítése:** Győződj meg róla, hogy a fenti Maven/Gradle bejegyzés hozzá van adva a projektedhez.  
+2. **Import classes:**  
 
 ```java
    import com.aspose.cells.Workbook;
    ```  
 
-3. **Create a Workbook Instance:**  
+3. **Create a workbook instance:**  
 
-The `Workbook` class represents an entire Excel file in memory.  
+`Workbook` osztály egy teljes Excel fájlt reprezentál a memóriában.  
 
 ```java
    String dataDir = "YOUR_DATA_DIRECTORY"; // Define your directory path here
    Workbook workbook = new Workbook();
    ```  
 
-The `Workbook` class is Aspose.Cells' core object that represents an entire spreadsheet file in memory.
+## Megvalósítási útmutató
 
-## Implementációs útmutató
-
-### 1. lépés: A munkafüzet inicializálása
-Creating a new workbook gives you a clean canvas for adding data and hyperlinks.
+### 1. lépés: a munkafüzet inicializálása
+Új munkafüzet létrehozása tiszta vásznat biztosít az adatok és hiperhivatkozások hozzáadásához.
 
 ```java
 import com.aspose.cells.Workbook;
@@ -150,10 +154,10 @@ String dataDir = "YOUR_DATA_DIRECTORY"; // Define your directory path here
 Workbook workbook = new Workbook();
 ```  
 
-### 2. lépés: Munkalap és hiperhivatkozás-gyűjtemények lekérése
-To **add hyperlink to Excel**, you need to work with the worksheet’s `HyperlinkCollection`.  
+### 2. lépés: munkalap és hiperhivatkozás-gyűjtemények lekérése
+A **hiperhivatkozás Excelhez való hozzáadásához** a munkalap `HyperlinkCollection`-jével kell dolgoznod.
 
-The `HyperlinkCollection` class manages all hyperlinks within a worksheet.  
+`HyperlinkCollection` kezeli a munkalapon belüli összes hiperhivatkozás objektumot.
 
 ```java
 import com.aspose.cells.Workbook;
@@ -170,7 +174,7 @@ HyperlinkCollection hyperlinks = sheet.getHyperlinks();
 ```  
 
 ### 3. lépés: URL és cella pozíció előkészítése
-Here we define the URL you want to embed and the cell coordinates. This is the part where you **add hyperlink to Excel cell**.
+Itt definiáljuk a beágyazni kívánt URL-t és a cella koordinátákat. Ez az a rész, ahol **hiperhivatkozást adsz hozzá egy Excel cellához**.
 
 ```java
 // Assume hyperlinks collection is obtained from previous steps
@@ -180,15 +184,15 @@ double totalColumns = 1;
 String url = "http://www.aspose.com";
 ```  
 
-### 4. lépés: A hiperhivatkozás hozzáadása
-Use the `add` method to insert the link into cell **A1** (you can change the address as needed).
+### 4. lépés: a hiperhivatkozás hozzáadása
+Használd a `add` metódust a link beillesztéséhez az **A1** cellába (a címet szükség szerint módosíthatod).
 
 ```java
 hyperlinks.add("A1", totalColumns, row, column, url);
 ```  
 
-### 5. lépés: A munkafüzet mentése
-Finally, **save Excel workbook java** style to persist your changes.
+### 5. lépés: a munkafüzet mentése
+Végül, **mentse el az Excel munkafüzetet Java‑stílusban**, hogy a változtatások megmaradjanak.
 
 ```java
 String outDir = "YOUR_OUTPUT_DIRECTORY"; // Define output directory path here
@@ -199,50 +203,47 @@ workbook.save(outDir + "/AddingLinkToURL_out.xls");
 ```  
 
 ## Gyakori problémák és megoldások
-- **Hyperlink not clickable:** Ensure the cell address (`"A1"`) matches an existing cell and that the URL is well‑formed (include `http://` or `https://`).  
-- **Large files cause memory pressure:** Close workbooks when done (`workbook.dispose()`) and consider streaming APIs for massive datasets.  
-- **License not applied:** Verify that the license file is loaded before any Aspose.Cells calls; otherwise the trial watermark appears.
+- **A hiperhivatkozás nem kattintható:** Győződj meg róla, hogy a cellacím (`"A1"`) létező cellára mutat, és az URL helyesen van formázva (tartalmazza a `http://` vagy `https://`).  
+- **Nagy fájlok memória nyomást okoznak:** Zárd be a munkafüzeteket a használat után (`workbook.dispose()`) és fontold meg a streaming API-k használatát nagy adathalmazokhoz.  
+- **A licenc nincs alkalmazva:** Ellenőrizd, hogy a licencfájl betöltésre került-e bármely Aspose.Cells hívás előtt; ellenkező esetben a próba vízjel jelenik meg.
 
-## Gyakran feltett kérdések
+## Gyakran ismételt kérdések
 
-**Q1: How do I obtain a temporary license for Aspose.Cells?**  
-A1: You can request a temporary license from the [Aspose website](https://purchase.aspose.com/temporary-license/). This allows full access to features during your evaluation period.
+**Q1: Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+A1: Ideiglenes licencet kérhetsz a [Aspose weboldalról](https://purchase.aspose.com/temporary-license/). Ez teljes hozzáférést biztosít a funkciókhoz az értékelési időszak alatt.
 
-**Q2: Can Aspose.Cells handle large Excel files efficiently?**  
-A2: Yes, with proper memory management and by using streaming options, Aspose.Cells can process workbooks containing 10,000+ rows in under 2 seconds on standard server hardware.
+**Q2: Kezelni tudja az Aspose.Cells a nagy Excel fájlokat hatékonyan?**  
+A2: Igen, megfelelő memória-kezeléssel és streaming opciók használatával az Aspose.Cells képes 10 000+ soros munkafüzeteket feldolgozni 2 másodpercnél kevesebb idő alatt standard szerver hardveren.
 
-**Q3: What file formats are supported for saving?**  
-A3: Aspose.Cells supports XLS, XLSX, CSV, ODS, PDF, HTML, and many other formats—over 50 in total. See the full list in the documentation.
+**Q3: Milyen fájlformátumok támogatottak a mentéshez?**  
+A3: Az Aspose.Cells támogatja az XLS, XLSX, CSV, ODS, PDF, HTML és számos egyéb formátumot—összesen több mint 50-et. A teljes listát a dokumentációban találod.
 
-**Q4: Are there any limitations when using the library with Java?**  
-A4: The library requires JDK 8+ and a valid license for production. Ensure all Aspose.Cells JAR files are on the classpath.
+**Q4: Vannak korlátozások a könyvtár Java-val való használatakor?**  
+A4: A könyvtár JDK 8+ és egy érvényes licenc szükséges a termeléshez. Győződj meg róla, hogy minden Aspose.Cells JAR fájl a classpath‑on van.
 
-**Q5: How can I troubleshoot issues when adding hyperlinks?**  
-A5: Verify that the cell reference and URL are correct. If problems persist, consult the community on the [Aspose's support forum](https://forum.aspose.com/c/cells/9).
+**Q5: Hogyan háríthatom el a problémákat a hiperhivatkozások hozzáadása során?**  
+A5: Ellenőrizd, hogy a cellahivatkozás és az URL helyes-e. Ha a problémák továbbra is fennállnak, fordulj a közösséghez a [Aspose támogatási fórumán](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrások
-- **Documentation:** [Aspose's documentation](https://reference.aspose.com/cells/java/)  
-- **API Reference:** [Aspose's documentation](https://reference.aspose.com/cells/java/)  
-- **Aspose.Cells for Java Documentation:** [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/)  
-- **Download:** [Aspose.Cells Releases](https://releases.aspose.com/cells/java/)  
-- **Purchase License:** [Buy Aspose.Cells for Java](https://purchase.aspose.com/aspose-cells-for-java)
+- **Dokumentáció:** [Aspose dokumentációja](https://reference.aspose.com/cells/java/)  
+- **API referencia:** [Aspose dokumentációja](https://reference.aspose.com/cells/java/)  
+- **Dokumentáció:** [Aspose.Cells for Java dokumentáció](https://reference.aspose.com/cells/java/)  
+- **Letöltés:** [Aspose.Cells kiadások](https://releases.aspose.com/cells/java/)  
+- **Licenc vásárlása:** [Vásárolj Aspose.Cells for Java-t](https://purchase.aspose.com/aspose-cells-for-java)
 
----
-
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Cells for Java 25.3  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Utolsó frissítés:** 2026-12-05  
+**Tesztelve:** Aspose.Cells for Java 25.3  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [How to Add Hyperlink to Images in Excel Using Aspose.Cells for Java](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
+- [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: Lépésről‑lépésre útmutató](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java használatával: Lépésről‑lépésre útmutató](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Hogyan adjunk hozzá hiperhivatkozást képekhez Excelben az Aspose.Cells for Java használatával](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
