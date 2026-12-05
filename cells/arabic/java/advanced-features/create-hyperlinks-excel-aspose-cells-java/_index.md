@@ -1,16 +1,21 @@
 ---
-date: '2026-05-23'
-description: تعلم كيفية إضافة ارتباط تشعبي في Excel باستخدام Aspose.Cells for Java.
-  يوضح هذا الدليل الإعداد، مقتطفات الشيفرة، وأفضل الممارسات لإضافة ارتباط تشعبي إلى
-  خلية Excel.
+date: '2026-12-05'
+description: تعلم كيفية إضافة hyperlink في Excel باستخدام Aspose.Cells for Java. يوضح
+  لك هذا الدليل خطوة بخطوة كيفية إضافة hyperlink في Excel، إعداد المكتبة، وحفظ المصنف.
 keywords:
 - how to add hyperlink excel
 - add hyperlink to excel cell
+- generate excel with hyperlinks
 - Aspose.Cells for Java tutorial
-- automate Excel with Java
+lastmod: '2026-12-05'
+og_description: كيفية إضافة hyperlink في Excel باستخدام Aspose.Cells for Java. تعلم
+  الإعداد السريع، خطوات الكود، وأفضل الممارسات لإنشاء Excel مع hyperlinks.
+og_image_alt: Guide showing how to add hyperlink excel using Aspose.Cells for Java
+og_title: كيفية إضافة hyperlink في Excel باستخدام Aspose.Cells for Java – دليل خطوة
+  بخطوة
 schemas:
 - author: Aspose
-  dateModified: '2026-05-23'
+  dateModified: '2026-12-05'
   description: Learn how to add hyperlink Excel using Aspose.Cells for Java. This
     tutorial shows setup, code snippets, and best practices for adding hyperlink to
     Excel cell.
@@ -49,51 +54,49 @@ schemas:
   - answer: Use `workbook.save("output.xlsx")` with the desired format.
     question: How do I save the workbook?
   type: FAQPage
-title: كيفية إضافة ارتباط تشعبي في Excel باستخدام Aspose.Cells for Java – دليل خطوة
-  بخطوة
+tags:
+- add hyperlink excel
+- Aspose.Cells for Java
+- generate excel with hyperlinks
+title: كيفية إضافة hyperlink في Excel باستخدام Aspose.Cells for Java – دليل خطوة بخطوة
 url: /ar/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# كيفية إضافة ارتباط تشعبي إلى Excel باستخدام Aspose.Cells للغة Java – دليل خطوة بخطوة
+# كيفية إضافة ارتباط تشعبي Excel باستخدام Aspose.Cells for Java – دليل خطوة بخطوة
 
-## مقدمة
+## المقدمة
 
-إذا كنت تحتاج إلى **add hyperlink Excel** ملفات تلقائيًا من تطبيق Java، فقد وجدت المكان المناسب. سواء كنت تُنشئ لوحات مالية، أو تقارير تفاعلية، أو بناء بوابة مدفوعة بالبيانات، فإن تضمين الروابط القابلة للنقر يوفر الوقت للمستخدمين ويحسن التنقل. في هذا الدليل سنستعرض تثبيت Aspose.Cells للغة Java، إنشاء دفتر عمل، إدراج ارتباط تشعبي، وحفظ النتيجة — كل ذلك باستخدام كود واضح وجاهز للإنتاج.
+إذا كنت تريد تعلم **كيفية إضافة ارتباط تشعبي Excel** من تطبيق Java، فقد وصلت إلى المكان الصحيح. سواء كنت تبني لوحات تحكم مالية، تقارير تفاعلية، أو بوابة مدفوعة بالبيانات، فإن تضمين الروابط القابلة للنقر يسمح للمستخدمين بالانتقال مباشرة إلى الموارد ذات الصلة. في هذا الدليل سنستعرض تثبيت Aspose.Cells for Java، إنشاء مصنف، إدراج ارتباط تشعبي، وحفظ النتيجة—باستخدام كود جاهز للإنتاج.
 
 ## إجابات سريعة
-- **ما المكتبة المطلوبة؟** Aspose.Cells for Java (available via Maven or Gradle).  
-- **هل يمكنني إضافة URL إلى خلية Excel؟** Yes – call `worksheet.getHyperlinks().add("A1", "https://example.com")`.  
-- **هل أحتاج إلى ترخيص؟** A free trial works for evaluation; a license is required for production without watermarks.  
-- **ما نسخة Java المدعومة؟** JDK 8 or later (up to JDK 21).  
-- **كيف أحفظ دفتر العمل؟** Use `workbook.save("output.xlsx")` with the desired format.
+- **ما المكتبة المطلوبة؟** Aspose.Cells for Java (متاحة عبر Maven أو Gradle).  
+- **هل يمكنني إضافة URL إلى خلية Excel؟** نعم – استدعِ `worksheet.getHyperlinks().add("A1", "https://example.com")`.  
+- **هل أحتاج إلى ترخيص؟** النسخة التجريبية المجانية تكفي للتقييم؛ الترخيص مطلوب للإنتاج بدون علامات مائية.  
+- **ما إصدار Java المدعوم؟** JDK 8 أو أحدث (حتى JDK 21).  
+- **كيف أحفظ المصنف؟** استخدم `workbook.save("output.xlsx")` بالصيغ المطلوبة.
 
-## كيفية إضافة ارتباط تشعبي إلى خلية Excel باستخدام Aspose.Cells للغة Java؟
+## كيفية إضافة ارتباط تشعبي Excel باستخدام Aspose.Cells for Java؟
 
-قم بتحميل أو إنشاء دفتر عمل، احصل على ورقة العمل المستهدفة، واستدعِ طريقة `add` على كائن `HyperlinkCollection` لربط URL بعنوان خلية — هذا يكمل إنشاء الارتباط في سطر واحد من الكود. العملية تعمل مع XLS، XLSX، CSV، ODS وغيرها، وتعمل دون الحاجة إلى تثبيت Microsoft Office.
+حمّل أو أنشئ مصنفًا، احصل على ورقة العمل المستهدفة، واستدعِ طريقة `add` على `HyperlinkCollection` الخاصة بها لربط URL بعنوان خلية—هذا يكمل إنشاء الارتباط التشعبي في سطر كود واحد. العملية تعمل مع XLS، XLSX، CSV، ODS وغيرها، وتعمل دون الحاجة إلى تثبيت Microsoft Office.
 
-## ما هو “إنشاء روابط تشعبية في Excel”؟
+## ما هو “إنشاء ارتباطات تشعبية في Excel”؟
 
-إنشاء روابط تشعبية في Excel يعني إدراج روابط قابلة للنقر في الخلايا برمجيًا بحيث يمكن للمستخدمين الانتقال إلى صفحات ويب أو أوراق عمل أخرى أو ملفات خارجية مباشرة من جدول البيانات. هذه التقنية تمكّن من التنقل الديناميكي، تحسن تجربة المستخدم، وتسمح للمطورين بإنشاء تقارير تفاعلية توجه القارئ إلى مصادر بيانات ذات صلة أو موارد خارجية.
+إنشاء ارتباطات تشعبية في Excel يعني إدراج روابط قابلة للنقر في الخلايا برمجيًا بحيث يمكن للمستخدمين الانتقال إلى صفحات ويب، أوراق عمل أخرى، أو ملفات خارجية مباشرة من الجدول. هذه التقنية تمكّن من التنقل الديناميكي، تحسين تجربة المستخدم، وتسمح للمطورين ببناء تقارير تفاعلية توجه القارئ إلى مصادر بيانات أو موارد خارجية ذات صلة.
 
-## لماذا إضافة ارتباط تشعبي إلى Excel باستخدام Aspose.Cells للغة Java؟
+## لماذا نضيف ارتباطًا تشعبيًا إلى Excel باستخدام Aspose.Cells for Java؟
 
-- **تحكم كامل** في تنسيق الخلية ووجهات الروابط.  
-- **أتمتة Excel باستخدام Java** دون الحاجة إلى Microsoft Office على الخادم.  
-- **يدعم أكثر من 50 تنسيق إدخال وإخراج** (XLS، XLSX، CSV، ODS، PDF، HTML، إلخ).  
-- **يعالج دفاتر العمل التي تحتوي على أكثر من 10,000 صف في أقل من ثانيتين** على عتاد الخادم المعتاد، مما يوفر أداءً عاليًا لمجموعات البيانات الكبيرة.
+إضافة الارتباطات باستخدام Aspose.Cells يمنحك تحكمًا برمجيًا كاملاً مع إلغاء الحاجة إلى Microsoft Office على الخادم. المكتبة تعالج المصنفات الكبيرة بسرعة وتدعم مجموعة واسعة من صيغ الملفات، مما يجعلها مثالية لأتمتة على مستوى المؤسسات. كما أنها تتكامل بسلاسة مع تطبيقات Java الحالية.
 
 ## المتطلبات المسبقة
 
-- **Java Development Kit (JDK):** JDK 8 أو أحدث.  
-- **IDE:** IntelliJ IDEA، Eclipse، أو أي محرر متوافق مع Java.  
-- **Aspose.Cells للغة Java:** أضف المكتبة عبر Maven أو Gradle (انظر أدناه).  
+- **مجموعة تطوير Java (JDK):** JDK 8 أو أحدث.  
+- **بيئة التطوير المتكاملة (IDE):** IntelliJ IDEA، Eclipse، أو أي محرر متوافق مع Java.  
+- **Aspose.Cells for Java:** أضف المكتبة عبر Maven أو Gradle (انظر أدناه).
 
 ### المكتبات والاعتمادات المطلوبة
 
@@ -114,9 +117,9 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```  
 
 ### الحصول على الترخيص
-Aspose.Cells for Java offers a free trial, which you can download from the [Aspose website](https://releases.aspose.com/cells/java/). For production use, consider purchasing a license or obtaining a temporary one to explore full features.
+Aspose.Cells for Java تقدم نسخة تجريبية مجانية، يمكنك تنزيلها من [موقع Aspose](https://releases.aspose.com/cells/java/). للاستخدام الإنتاجي، يُنصح بشراء ترخيص أو الحصول على ترخيص مؤقت لاستكشاف جميع الميزات. يمكنك طلب ترخيص مؤقت من [موقع Aspose](https://purchase.aspose.com/temporary-license/).
 
-## إعداد Aspose.Cells للغة Java
+## إعداد Aspose.Cells for Java
 
 1. **تثبيت الاعتمادات:** تأكد من إضافة إدخال Maven/Gradle أعلاه إلى مشروعك.  
 2. **استيراد الفئات:**  
@@ -125,21 +128,19 @@ Aspose.Cells for Java offers a free trial, which you can download from the [Aspo
    import com.aspose.cells.Workbook;
    ```  
 
-3. **إنشاء نسخة من Workbook:**  
+3. **إنشاء كائن مصنف:**  
 
-تمثل فئة `Workbook` ملف Excel كامل في الذاكرة.  
+فئة `Workbook` تمثل ملف Excel كامل في الذاكرة.  
 
 ```java
    String dataDir = "YOUR_DATA_DIRECTORY"; // Define your directory path here
    Workbook workbook = new Workbook();
    ```  
 
-فئة `Workbook` هي الكائن الأساسي في Aspose.Cells الذي يمثل ملف جدول بيانات كامل في الذاكرة.
-
 ## دليل التنفيذ
 
-### الخطوة 1: تهيئة Workbook
-إنشاء دفتر عمل جديد يمنحك مساحة نظيفة لإضافة البيانات والروابط التشعبية.
+### الخطوة 1: تهيئة المصنف
+إنشاء مصنف جديد يمنحك مساحة عمل نظيفة لإضافة البيانات والارتباطات التشعبية.
 
 ```java
 import com.aspose.cells.Workbook;
@@ -150,10 +151,10 @@ String dataDir = "YOUR_DATA_DIRECTORY"; // Define your directory path here
 Workbook workbook = new Workbook();
 ```  
 
-### الخطوة 2: الحصول على ورقة العمل ومجموعات الروابط التشعبية
-لـ **add hyperlink to Excel**، تحتاج إلى العمل مع `HyperlinkCollection` الخاصة بورقة العمل.  
+### الخطوة 2: الحصول على ورقة العمل ومجموعات الارتباطات التشعبية
+لـ **إضافة ارتباط تشعبي إلى Excel**، تحتاج إلى التعامل مع `HyperlinkCollection` الخاصة بورقة العمل.  
 
-فئة `HyperlinkCollection` تدير جميع الروابط التشعبية داخل ورقة العمل.  
+`HyperlinkCollection` تدير جميع كائنات الارتباط التشعبي داخل ورقة العمل.  
 
 ```java
 import com.aspose.cells.Workbook;
@@ -170,7 +171,7 @@ HyperlinkCollection hyperlinks = sheet.getHyperlinks();
 ```  
 
 ### الخطوة 3: إعداد URL وموقع الخلية
-هنا نحدد URL الذي تريد تضمينه وإحداثيات الخلية. هذا هو الجزء الذي تقوم فيه بـ **add hyperlink to Excel cell**.
+هنا نحدد الـ URL الذي تريد تضمينه وإحداثيات الخلية. هذا هو الجزء الذي تقوم فيه بـ **إضافة ارتباط تشعبي إلى خلية Excel**.
 
 ```java
 // Assume hyperlinks collection is obtained from previous steps
@@ -187,8 +188,8 @@ String url = "http://www.aspose.com";
 hyperlinks.add("A1", totalColumns, row, column, url);
 ```  
 
-### الخطوة 5: حفظ Workbook
-أخيرًا، **save Excel workbook java** style لحفظ التغييرات.
+### الخطوة 5: حفظ المصنف
+أخيرًا، **احفظ مصنف Excel باستخدام Java** لتثبيت التغييرات.
 
 ```java
 String outDir = "YOUR_OUTPUT_DIRECTORY"; // Define output directory path here
@@ -199,50 +200,47 @@ workbook.save(outDir + "/AddingLinkToURL_out.xls");
 ```  
 
 ## المشكلات الشائعة والحلول
-- **الارتباط غير قابل للنقر:** تأكد من أن عنوان الخلية (`"A1"`) يتطابق مع خلية موجودة وأن URL مُشكل بشكل صحيح (يشمل `http://` أو `https://`).  
-- **الملفات الكبيرة تسبب ضغطًا على الذاكرة:** أغلق دفاتر العمل عند الانتهاء (`workbook.dispose()`) وفكر في استخدام واجهات برمجة التطبيقات المتدفقة للمجموعات الضخمة من البيانات.  
-- **الترخيص غير مفعّل:** تحقق من تحميل ملف الترخيص قبل أي استدعاءات Aspose.Cells؛ وإلا سيظهر علامة مائية تجريبية.
+- **الارتباط التشعبي غير قابل للنقر:** تأكد من أن عنوان الخلية (`"A1"`) موجود وأن الـ URL مُشكل بشكل صحيح (تضمين `http://` أو `https://`).  
+- **الملفات الكبيرة تُسبب ضغطًا على الذاكرة:** أغلق المصنفات عند الانتهاء (`workbook.dispose()`) وفكّر في استخدام واجهات البث للبيانات الضخمة.  
+- **الترخيص غير مُطبق:** تحقق من تحميل ملف الترخيص قبل أي استدعاء لـ Aspose.Cells؛ وإلا ستظهر العلامة المائية التجريبية.
 
 ## الأسئلة المتكررة
 
-**س1: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟**  
+**س1: كيف أحصل على ترخيص مؤقت لـ Aspose.Cells؟**  
 ج1: يمكنك طلب ترخيص مؤقت من [موقع Aspose](https://purchase.aspose.com/temporary-license/). يتيح لك ذلك الوصول الكامل إلى الميزات خلال فترة التقييم.
 
 **س2: هل يمكن لـ Aspose.Cells معالجة ملفات Excel الكبيرة بكفاءة؟**  
-ج2: نعم، مع إدارة الذاكرة المناسبة واستخدام خيارات البث، يمكن لـ Aspose.Cells معالجة دفاتر عمل تحتوي على أكثر من 10,000 صف في أقل من ثانيتين على عتاد الخادم القياسي.
+ج2: نعم، مع إدارة الذاكرة المناسبة واستخدام خيارات البث، يمكن لـ Aspose.Cells معالجة مصنفات تحتوي على أكثر من 10,000 صف في أقل من ثانيتين على خوادم قياسية.
 
-**س3: ما هي تنسيقات الملفات المدعومة للحفظ؟**  
-ج3: يدعم Aspose.Cells تنسيقات XLS، XLSX، CSV، ODS، PDF، HTML، والعديد من التنسيقات الأخرى—أكثر من 50 تنسيقًا إجمالاً. راجع القائمة الكاملة في الوثائق.
+**س3: ما صيغ الملفات المدعومة للحفظ؟**  
+ج3: تدعم Aspose.Cells صيغ XLS، XLSX، CSV، ODS، PDF، HTML، والعديد غيرها—أكثر من 50 صيغة إجمالًا. راجع القائمة الكاملة في الوثائق.
 
 **س4: هل هناك أي قيود عند استخدام المكتبة مع Java؟**  
-ج4: تتطلب المكتبة JDK 8+ وترخيصًا صالحًا للإنتاج. تأكد من أن جميع ملفات JAR الخاصة بـ Aspose.Cells موجودة في مسار الفئة (classpath).
+ج4: المكتبة تتطلب JDK 8+ وترخيصًا صالحًا للإنتاج. تأكد من وجود جميع ملفات JAR الخاصة بـ Aspose.Cells في مسار الـ classpath.
 
-**س5: كيف يمكنني استكشاف الأخطاء عند إضافة الروابط التشعبية؟**  
-ج5: تحقق من صحة مرجع الخلية وURL. إذا استمرت المشكلات، استشر المجتمع على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
+**س5: كيف يمكنني استكشاف الأخطاء عند إضافة ارتباطات تشعبية؟**  
+ج5: تحقق من صحة مرجع الخلية والـ URL. إذا استمرت المشكلة، استعن بالمجتمع عبر [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 
 ## الموارد
-- **التوثيق:** [توثيق Aspose](https://reference.aspose.com/cells/java/)  
-- **مرجع API:** [توثيق Aspose](https://reference.aspose.com/cells/java/)  
-- **توثيق Aspose.Cells للغة Java:** [توثيق Aspose.Cells للغة Java](https://reference.aspose.com/cells/java/)  
-- **تحميل:** [إصدارات Aspose.Cells](https://releases.aspose.com/cells/java/)  
-- **شراء الترخيص:** [شراء Aspose.Cells للغة Java](https://purchase.aspose.com/aspose-cells-for-java)
+- **الوثائق:** [وثائق Aspose](https://reference.aspose.com/cells/java/)  
+- **مرجع API:** [وثائق Aspose](https://reference.aspose.com/cells/java/)  
+- **الوثائق:** [وثائق Aspose.Cells for Java](https://reference.aspose.com/cells/java/)  
+- **التنزيل:** [إصدارات Aspose.Cells](https://releases.aspose.com/cells/java/)  
+- **شراء الترخيص:** [شراء Aspose.Cells for Java](https://purchase.aspose.com/aspose-cells-for-java)
 
----
-
-**آخر تحديث:** 2026-05-23  
-**تم الاختبار مع:** Aspose.Cells للغة Java 25.3  
+**آخر تحديث:** 2026-12-05  
+**تم الاختبار مع:** Aspose.Cells for Java 25.3  
 **المؤلف:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## دروس ذات صلة
 
-- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells للغة Java: دليل خطوة بخطوة](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [كيفية إضافة ارتباط تشعبي إلى الصور في Excel باستخدام Aspose.Cells للغة Java](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
+- [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [كيفية إضافة ارتباط تشعبي إلى الصور في Excel باستخدام Aspose.Cells for Java](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

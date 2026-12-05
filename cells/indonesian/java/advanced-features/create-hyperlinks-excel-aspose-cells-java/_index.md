@@ -1,16 +1,23 @@
 ---
-date: '2026-05-23'
-description: Pelajari cara menambahkan hyperlink di Excel menggunakan Aspose.Cells
-  untuk Java. Tutorial ini menunjukkan cara menyiapkan, potongan kode, dan praktik
-  terbaik untuk menambahkan hyperlink ke sel Excel.
+date: '2026-12-05'
+description: Pelajari cara menambahkan hyperlink Excel menggunakan Aspose.Cells for
+  Java. Panduan langkah demi langkah ini menunjukkan cara menambahkan hyperlink Excel,
+  menyiapkan pustaka, dan menyimpan workbook.
 keywords:
 - how to add hyperlink excel
 - add hyperlink to excel cell
+- generate excel with hyperlinks
 - Aspose.Cells for Java tutorial
-- automate Excel with Java
+lastmod: '2026-12-05'
+og_description: Cara menambahkan hyperlink Excel menggunakan Aspose.Cells for Java.
+  Pelajari penyiapan cepat, langkah kode, dan praktik terbaik untuk menghasilkan Excel
+  dengan hyperlink.
+og_image_alt: Guide showing how to add hyperlink excel using Aspose.Cells for Java
+og_title: Cara menambahkan hyperlink Excel menggunakan Aspose.Cells for Java – Panduan
+  Langkah demi Langkah
 schemas:
 - author: Aspose
-  dateModified: '2026-05-23'
+  dateModified: '2026-12-05'
   description: Learn how to add hyperlink Excel using Aspose.Cells for Java. This
     tutorial shows setup, code snippets, and best practices for adding hyperlink to
     Excel cell.
@@ -49,55 +56,52 @@ schemas:
   - answer: Use `workbook.save("output.xlsx")` with the desired format.
     question: How do I save the workbook?
   type: FAQPage
-title: Cara Menambahkan Hyperlink di Excel Menggunakan Aspose.Cells untuk Java – Panduan
-  Langkah‑Demi‑Langkah
+tags:
+- add hyperlink excel
+- Aspose.Cells for Java
+- generate excel with hyperlinks
+title: Cara menambahkan hyperlink Excel menggunakan Aspose.Cells for Java – panduan
+  langkah demi langkah
 url: /id/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Cara Menambahkan Hyperlink Excel Menggunakan Aspose.Cells untuk Java – Panduan Langkah‑ demi‑Langkah
+# Cara menambahkan hyperlink Excel menggunakan Aspose.Cells untuk Java – panduan langkah demi langkah
 
 ## Pendahuluan
 
-Jika Anda perlu **menambahkan hyperlink Excel** secara otomatis dari aplikasi Java, Anda berada di tempat yang tepat. Baik Anda membuat dasbor keuangan, membuat laporan interaktif, atau membangun portal berbasis data, menyematkan tautan yang dapat diklik menghemat waktu pengguna dan meningkatkan navigasi. Dalam panduan ini kami akan menjelaskan cara menginstal Aspose.Cells untuk Java, membuat workbook, menyisipkan hyperlink, dan menyimpan hasilnya—semua dengan kode yang jelas dan siap produksi.
+Jika Anda ingin belajar **cara menambahkan hyperlink excel** dari aplikasi Java, Anda berada di tempat yang tepat. Baik Anda membangun dasbor keuangan, laporan interaktif, atau portal berbasis data, menyematkan tautan yang dapat diklik memungkinkan pengguna melompat langsung ke sumber terkait. Dalam panduan ini kami akan membahas cara menginstal Aspose.Cells untuk Java, membuat workbook, menyisipkan hyperlink, dan menyimpan hasilnya—menggunakan kode siap produksi.
 
 ## Jawaban Cepat
-- **Perpustakaan apa yang dibutuhkan?** Aspose.Cells for Java (tersedia melalui Maven atau Gradle).  
+- **Perpustakaan apa yang dibutuhkan?** Aspose.Cells for Java (tersedia via Maven atau Gradle).  
 - **Bisakah saya menambahkan URL ke sel Excel?** Ya – panggil `worksheet.getHyperlinks().add("A1", "https://example.com")`.  
 - **Apakah saya memerlukan lisensi?** Versi percobaan gratis dapat digunakan untuk evaluasi; lisensi diperlukan untuk produksi tanpa watermark.  
 - **Versi Java mana yang didukung?** JDK 8 atau lebih baru (hingga JDK 21).  
 - **Bagaimana cara menyimpan workbook?** Gunakan `workbook.save("output.xlsx")` dengan format yang diinginkan.
 
-## Cara menambahkan hyperlink ke sel Excel menggunakan Aspose.Cells untuk Java?
+## Cara menambahkan hyperlink excel menggunakan Aspose.Cells untuk Java?
 
-Muat atau buat sebuah workbook, dapatkan worksheet target, dan panggil metode `add` pada `HyperlinkCollection`-nya untuk mengaitkan URL ke alamat sel—ini menyelesaikan pembuatan hyperlink dalam satu baris kode. Operasi ini bekerja untuk XLS, XLSX, CSV, ODS, dan lainnya, serta dapat dijalankan tanpa Microsoft Office terpasang.
+Muat atau buat sebuah workbook, dapatkan worksheet target, dan panggil metode `add` pada `HyperlinkCollection`-nya untuk mengaitkan URL ke alamat sel—ini menyelesaikan hyperlink dalam satu baris kode. Operasi ini bekerja untuk XLS, XLSX, CSV, ODS, dan lainnya, serta berjalan tanpa perlu menginstal Microsoft Office.
 
 ## Apa itu “membuat hyperlink di Excel”?
 
-Membuat hyperlink di Excel berarti secara programatis menyisipkan tautan yang dapat diklik ke dalam sel sehingga pengguna dapat melompat ke halaman web, worksheet lain, atau file eksternal langsung dari spreadsheet. Teknik ini memungkinkan navigasi dinamis, meningkatkan pengalaman pengguna, dan memungkinkan pengembang membangun laporan interaktif yang mengarahkan pembaca ke sumber data terkait atau sumber daya eksternal.
+Membuat hyperlink di Excel berarti secara programatis menyisipkan tautan yang dapat diklik ke dalam sel sehingga pengguna dapat melompat ke halaman web, worksheet lain, atau file eksternal langsung dari spreadsheet. Teknik ini memungkinkan navigasi dinamis, meningkatkan pengalaman pengguna, dan memungkinkan pengembang membuat laporan interaktif yang mengarahkan pembaca ke sumber data terkait atau sumber eksternal.
 
 ## Mengapa menambahkan hyperlink ke Excel menggunakan Aspose.Cells untuk Java?
 
-Menambahkan hyperlink dengan Aspose.Cells memberi Anda kontrol programatik penuh atas target tautan dan pemformatan sel sekaligus menghilangkan kebutuhan akan Microsoft Office di server. Perpustakaan ini memproses workbook besar dengan cepat dan mendukung berbagai format file, menjadikannya ideal untuk otomasi tingkat perusahaan.
-
-- **Kontrol penuh** atas pemformatan sel dan target tautan.  
-- **Otomatisasi Excel dengan Java** tanpa memerlukan Microsoft Office di server.  
-- **Mendukung lebih dari 50 format input dan output** (XLS, XLSX, CSV, ODS, PDF, HTML, dll.).  
-- **Memproses workbook dengan lebih dari 10.000 baris dalam kurang dari 2 detik** pada perangkat keras server standar, memberikan kinerja tinggi untuk dataset besar.
+Menambahkan hyperlink dengan Aspose.Cells memberi Anda kontrol programatik penuh sekaligus menghilangkan kebutuhan akan Microsoft Office di server. Perpustakaan ini memproses workbook besar dengan cepat dan mendukung berbagai format file, menjadikannya ideal untuk otomasi tingkat perusahaan. Ia juga terintegrasi mulus dengan aplikasi Java yang sudah ada.
 
 ## Prasyarat
 
 - **Java Development Kit (JDK):** JDK 8 atau lebih baru.  
-- **IDE:** IntelliJ IDEA, Eclipse, atau editor Java apa pun yang kompatibel.  
-- **Aspose.Cells untuk Java:** Tambahkan perpustakaan melalui Maven atau Gradle (lihat di bawah).  
+- **IDE:** IntelliJ IDEA, Eclipse, atau editor Java‑compatible apa pun.  
+- **Aspose.Cells for Java:** Tambahkan perpustakaan via Maven atau Gradle (lihat di bawah).
 
-### Perpustakaan dan Dependensi yang Diperlukan
+### Perpustakaan dan dependensi yang diperlukan
 
 **Maven**  
 
@@ -115,19 +119,19 @@ Menambahkan hyperlink dengan Aspose.Cells memberi Anda kontrol programatik penuh
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```  
 
-### Akuisisi Lisensi
-Aspose.Cells untuk Java menawarkan versi percobaan gratis, yang dapat Anda unduh dari [situs Aspose](https://releases.aspose.com/cells/java/). Untuk penggunaan produksi, pertimbangkan membeli lisensi atau memperoleh lisensi sementara untuk menjelajahi semua fitur.
+### Perolehan Lisensi
+Aspose.Cells for Java menawarkan percobaan gratis, yang dapat Anda unduh dari [Aspose website](https://releases.aspose.com/cells/java/). Untuk penggunaan produksi, pertimbangkan membeli lisensi atau memperoleh lisensi sementara untuk mengeksplorasi semua fitur. Anda dapat meminta lisensi sementara dari [Aspose website](https://purchase.aspose.com/temporary-license/).
 
 ## Menyiapkan Aspose.Cells untuk Java
 
-1. **Instal Dependensi:** Pastikan entri Maven/Gradle di atas ditambahkan ke proyek Anda.  
-2. **Impor Kelas:**  
+1. **Install dependencies:** Pastikan entri Maven/Gradle di atas ditambahkan ke proyek Anda.  
+2. **Import classes:**  
 
 ```java
    import com.aspose.cells.Workbook;
    ```  
 
-3. **Buat Instance Workbook:**  
+3. **Create a workbook instance:**  
 
 Kelas `Workbook` mewakili seluruh file Excel dalam memori.  
 
@@ -136,11 +140,9 @@ Kelas `Workbook` mewakili seluruh file Excel dalam memori.
    Workbook workbook = new Workbook();
    ```  
 
-Kelas `Workbook` adalah objek inti Aspose.Cells yang mewakili seluruh file spreadsheet dalam memori.
-
 ## Panduan Implementasi
 
-### Langkah 1: Inisialisasi Workbook
+### Langkah 1: inisialisasi workbook
 Membuat workbook baru memberi Anda kanvas bersih untuk menambahkan data dan hyperlink.
 
 ```java
@@ -152,10 +154,10 @@ String dataDir = "YOUR_DATA_DIRECTORY"; // Define your directory path here
 Workbook workbook = new Workbook();
 ```  
 
-### Langkah 2: Dapatkan Worksheet dan Koleksi Hyperlink
-Untuk **menambahkan hyperlink ke Excel**, Anda perlu bekerja dengan `HyperlinkCollection` worksheet.  
+### Langkah 2: dapatkan worksheet dan koleksi hyperlink
+Untuk **menambahkan hyperlink ke Excel**, Anda perlu bekerja dengan `HyperlinkCollection` milik worksheet.  
 
-Kelas `HyperlinkCollection` mengelola semua hyperlink dalam sebuah worksheet.  
+`HyperlinkCollection` mengelola semua objek hyperlink dalam sebuah worksheet.
 
 ```java
 import com.aspose.cells.Workbook;
@@ -171,7 +173,7 @@ Worksheet sheet = worksheets.get(0);
 HyperlinkCollection hyperlinks = sheet.getHyperlinks();
 ```  
 
-### Langkah 3: Siapkan URL dan Posisi Sel
+### Langkah 3: siapkan URL dan posisi sel
 Di sini kami mendefinisikan URL yang ingin Anda sematkan dan koordinat sel. Ini adalah bagian di mana Anda **menambahkan hyperlink ke sel Excel**.
 
 ```java
@@ -182,15 +184,15 @@ double totalColumns = 1;
 String url = "http://www.aspose.com";
 ```  
 
-### Langkah 4: Tambahkan Hyperlink
+### Langkah 4: tambahkan hyperlink
 Gunakan metode `add` untuk menyisipkan tautan ke sel **A1** (Anda dapat mengubah alamat sesuai kebutuhan).
 
 ```java
 hyperlinks.add("A1", totalColumns, row, column, url);
 ```  
 
-### Langkah 5: Simpan Workbook
-Akhirnya, **simpan workbook Excel dengan Java** untuk mempertahankan perubahan Anda.
+### Langkah 5: simpan workbook
+Akhirnya, **simpan workbook Excel java** untuk menyimpan perubahan Anda.
 
 ```java
 String outDir = "YOUR_OUTPUT_DIRECTORY"; // Define output directory path here
@@ -200,18 +202,18 @@ String outDir = "YOUR_OUTPUT_DIRECTORY"; // Define output directory path here
 workbook.save(outDir + "/AddingLinkToURL_out.xls");
 ```  
 
-## Masalah Umum dan Solusinya
+## Masalah umum dan solusi
 - **Hyperlink tidak dapat diklik:** Pastikan alamat sel (`"A1"`) cocok dengan sel yang ada dan URL terbentuk dengan baik (sertakan `http://` atau `https://`).  
 - **File besar menyebabkan tekanan memori:** Tutup workbook setelah selesai (`workbook.dispose()`) dan pertimbangkan API streaming untuk dataset yang sangat besar.  
-- **Lisensi tidak diterapkan:** Pastikan file lisensi dimuat sebelum pemanggilan Aspose.Cells apa pun; jika tidak, watermark percobaan akan muncul.
+- **Lisensi tidak diterapkan:** Verifikasi bahwa file lisensi dimuat sebelum pemanggilan Aspose.Cells apa pun; jika tidak, watermark percobaan akan muncul.
 
-## Pertanyaan yang Sering Diajukan
+## Pertanyaan yang sering diajukan
 
 **Q1: Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Cells?**  
-A1: Anda dapat meminta lisensi sementara dari [situs Aspose](https://purchase.aspose.com/temporary-license/). Ini memungkinkan akses penuh ke fitur selama periode evaluasi Anda.
+A1: Anda dapat meminta lisensi sementara dari [Aspose website](https://purchase.aspose.com/temporary-license/). Ini memungkinkan akses penuh ke fitur selama periode evaluasi Anda.
 
-**Q2: Apakah Aspose.Cells dapat menangani file Excel besar secara efisien?**  
-A2: Ya, dengan manajemen memori yang tepat dan menggunakan opsi streaming, Aspose.Cells dapat memproses workbook yang berisi lebih dari 10.000 baris dalam kurang dari 2 detik pada perangkat keras server standar.
+**Q2: Bisakah Aspose.Cells menangani file Excel besar secara efisien?**  
+A2: Ya, dengan manajemen memori yang tepat dan menggunakan opsi streaming, Aspose.Cells dapat memproses workbook yang berisi lebih dari 10.000 baris dalam waktu kurang dari 2 detik pada perangkat keras server standar.
 
 **Q3: Format file apa yang didukung untuk penyimpanan?**  
 A3: Aspose.Cells mendukung XLS, XLSX, CSV, ODS, PDF, HTML, dan banyak format lainnya—lebih dari 50 secara total. Lihat daftar lengkapnya di dokumentasi.
@@ -219,23 +221,21 @@ A3: Aspose.Cells mendukung XLS, XLSX, CSV, ODS, PDF, HTML, dan banyak format lai
 **Q4: Apakah ada batasan saat menggunakan perpustakaan ini dengan Java?**  
 A4: Perpustakaan ini memerlukan JDK 8+ dan lisensi yang valid untuk produksi. Pastikan semua file JAR Aspose.Cells berada di classpath.
 
-**Q5: Bagaimana cara mengatasi masalah saat menambahkan hyperlink?**  
-A5: Verifikasi bahwa referensi sel dan URL sudah benar. Jika masalah tetap ada, konsultasikan dengan komunitas di [forum dukungan Aspose](https://forum.aspose.com/c/cells/9).
+**Q5: Bagaimana cara memecahkan masalah saat menambahkan hyperlink?**  
+A5: Verifikasi bahwa referensi sel dan URL sudah benar. Jika masalah tetap berlanjut, konsultasikan dengan komunitas di [forum dukungan Aspose](https://forum.aspose.com/c/cells/9).
 
 ## Sumber Daya
-- **Dokumentasi:** [Dokumentasi Aspose](https://reference.aspose.com/cells/java/)  
-- **Referensi API:** [Dokumentasi Aspose](https://reference.aspose.com/cells/java/)  
-- **Dokumentasi Aspose.Cells untuk Java:** [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)  
-- **Unduh:** [Rilis Aspose.Cells](https://releases.aspose.com/cells/java/)  
-- **Beli Lisensi:** [Beli Aspose.Cells untuk Java](https://purchase.aspose.com/aspose-cells-for-java)
+- **Documentation:** [Dokumentasi Aspose](https://reference.aspose.com/cells/java/)  
+- **API reference:** [Referensi API Aspose](https://reference.aspose.com/cells/java/)  
+- **Documentation:** [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)  
+- **Download:** [Rilis Aspose.Cells](https://releases.aspose.com/cells/java/)  
+- **Purchase license:** [Beli Aspose.Cells untuk Java](https://purchase.aspose.com/aspose-cells-for-java)
 
----
-
-**Terakhir Diperbarui:** 2026-05-23  
-**Diuji Dengan:** Aspose.Cells untuk Java 25.3  
+**Terakhir Diperbarui:** 2026-12-05  
+**Diuji Dengan:** Aspose.Cells for Java 25.3  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
+
 
 ## Tutorial Terkait
 
@@ -243,9 +243,9 @@ A5: Verifikasi bahwa referensi sel dan URL sudah benar. Jika masalah tetap ada, 
 - [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑ demi‑Langkah](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Cara Menambahkan Hyperlink ke Gambar di Excel Menggunakan Aspose.Cells untuk Java](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
