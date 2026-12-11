@@ -1,24 +1,31 @@
 ---
-date: '2026-05-18'
+date: '2026-12-11'
 description: Ismerje meg, hogyan lehet URL-t kinyerni az Excelből az Aspose.Cells
-  for Java használatával, Excel fájlokat betölteni, és weblekérdezési kapcsolatokat
-  elérni az Excel adatimport automatizálásához.
+  for Java segítségével, Excel-fájlt betölteni Java-ban, és adatkapcsolatokhoz hozzáférni
+  az adatimport automatizálásához.
 keywords:
-- extract url from excel
-- aspose cells java
-- java excel streaming
+- how to extract url from excel
 - load excel file java
-- automate excel data import
+- access excel data connections
+- extract external link excel
+- read excel web query
+lastmod: '2026-12-11'
+og_description: Ismerje meg, hogyan lehet URL-t kinyerni az Excelből az Aspose.Cells
+  for Java segítségével, Excel-fájlt betölteni Java-ban, és adatkapcsolatokhoz hozzáférni
+  az adatimport automatizálásához.
+og_image_alt: Guide showing how to extract URL from Excel workbooks with Aspose.Cells
+  for Java
+og_title: Hogyan lehet URL-t kinyerni az Excelből az Aspose.Cells for Java használatával
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
+  dateModified: '2026-12-11'
   description: Learn how to extract URL from Excel using Aspose.Cells for Java, load
     Excel files, and access web query connections to automate Excel data import.
-  headline: Extract URL from Excel with Aspose.Cells for Java – Load Data Connections
+  headline: How to extract URL from Excel using Aspose.Cells for Java
   type: TechArticle
-- description: Learn how to extract URL from Excel using Aspose.Cells for Java, load
-    Excel files, and access web query connections to automate Excel data import.
-  name: Extract URL from Excel with Aspose.Cells for Java – Load Data Connections
+- description: Step-by-step guide to load Excel files, retrieve data connections,
+    and extract URLs with Aspose.Cells for Java.
+  name: How to extract URL from Excel using Aspose.Cells for Java
   steps:
   - name: '**Install the Library** – use the Maven or Gradle snippet above.'
     text: '**Install the Library** – use the Maven or Gradle snippet above.'
@@ -55,10 +62,10 @@ schemas:
   type: HowTo
 - questions:
   - answer: It’s a library for managing Excel files programmatically, providing features
-      like reading, writing, and manipulating spreadsheet data without Microsoft Excel.
+      like reading, writing, and manipulating spreadsheet data without Microsoft Excel.
     question: What is Aspose.Cells for Java used for?
-  - answer: Visit the [free trial](https://releases.aspose.com/cells/java/) page to
-      download a temporary license and start exploring its capabilities.
+  - answer: Visit the [Aspose.Cells for Java free trial download](https://releases.aspose.com/cells/java/)
+      page to download a temporary license and start exploring its capabilities.
     question: How do I obtain a free trial of Aspose.Cells?
   - answer: Yes, it integrates smoothly with Maven, Gradle, Spring, and other Java
       build tools.
@@ -70,44 +77,51 @@ schemas:
       of the workbook after processing.
     question: How do I optimize Aspose.Cells performance for large files?
   type: FAQPage
-title: URL kinyerése az Excelből az Aspose.Cells for Java segítségével – Adatkapcsolatok
-  betöltése
+tags:
+- Aspose.Cells
+- Java Excel automation
+- data connections
+- URL extraction
+title: Hogyan lehet URL-t kinyerni az Excelből az Aspose.Cells for Java használatával
 url: /hu/java/advanced-features/aspose-cells-java-excel-data-connections/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Excel URL-címének kinyerése Aspose.Cells for Java segítségével – Adatkapcsolatok betöltése
+# Hogyan lehet URL-t kinyerni az Excelből az Aspose.Cells for Java használatával
+
+## Hogyan lehet URL-t kinyerni az Excelből az Aspose.Cells for Java használatával
+
+Load the workbook with `new Workbook("path/to/file.xlsx")`, call `getDataConnections()`, locate the `WebQueryConnection` instance, and read its `getUrl()` value. This two‑step pattern gives you the exact external link that Excel stored for a web query, letting you reuse or validate the source without opening the file in Excel.
 
 ## Bevezetés
 
-Ha programozott módon **Excel URL-címét kell kinyerni** munkafüzetekből, az Aspose.Cells for Java egy tiszta, szerver‑oldali API-t biztosít, amely Microsoft Excel telepítése nélkül működik. Ebben az oktatóanyagban végigvezetjük az Excel fájl betöltését, adatkapcsolatainak felsorolását, a `WebQueryConnection` objektumok azonosítását, és a beágyazott URL-ek kinyerését, hogy automatizálhassa az adatimport folyamatokat.
+If you need to **extract URL from Excel** workbooks programmatically, Aspose.Cells for Java gives you a clean, server‑side API that works without Microsoft Excel installed. In this tutorial we’ll walk through loading an Excel file, enumerating its data connections, identifying `WebQueryConnection` objects, and pulling out the embedded URLs so you can automate data import pipelines.
 
-**Amit megtanul**
-- Hogyan **java load excel file** használatával töltsön be Excel fájlt az Aspose.Cells for Java‑val.  
-- Hogyan szerezze meg a **excel data connections**‑t egy munkafüzetből.  
-- Hogyan észlelje a `WebQueryConnection` típusokat, és kinyerje azok URL-jeit a további feldolgozáshoz.
+**Mit fogsz megtanulni**
+- Hogyan **java load excel file** használva az Aspose.Cells for Java.
+- Hogyan lehet **excel data connections** lekérni egy munkafüzetből.
+- Hogyan lehet `WebQueryConnection` típusokat felismerni és URL-jeiket kinyerni a további feldolgozáshoz.
 
-Mielőtt elkezdené, győződjön meg arról, hogy a fejlesztői környezete megfelel az alább felsorolt előfeltételeknek.
+Mielőtt elkezdenéd, győződj meg róla, hogy a fejlesztői környezeted megfelel az alább felsorolt előfeltételeknek.
 
 ## Gyors válaszok
-- **Mit jelent a „Excel URL-címének kinyerése”?** Azt jelenti, hogy elolvassa a web‑lekérdezés URL-jét, amely egy Excel munkafüzetben tárolódik, hogy programozottan újra felhasználhassa a forrást.  
-- **Melyik könyvtárat használjam?** Az Aspose.Cells for Java egy dedikált API‑t biztosít ehhez a feladathoz.  
-- **Szükségem van licencre?** Egy ingyenes próba verzió fejlesztéshez elegendő; a termeléshez kereskedelmi licenc szükséges.  
-- **Betölthetek nagy munkafüzeteket?** Igen – használjon streaming opciókat, és mindig szabadítsa fel a munkafüzetet a feldolgozás után.  
+- **Mit jelent az “extract URL from Excel”?** Azt jelenti, hogy beolvassuk a web‑lekérdezés kapcsolat URL-jét, amely egy Excel munkafüzetben van tárolva, így programozottan újra felhasználhatod a forrást.
+- **Melyik könyvtárat használjam?** Az Aspose.Cells for Java egy dedikált API-t biztosít ehhez a feladathoz.
+- **Szükségem van licencre?** Egy ingyenes próba a fejlesztéshez működik; egy kereskedelmi licenc szükséges a termelési környezethez.
+- **Betölthetek nagy munkafüzeteket?** Igen – használj streaming opciókat, és mindig szabadítsd fel a munkafüzetet a feldolgozás után.
 - **Melyik Java verzió támogatott?** A JDK 8 vagy újabb teljes mértékben támogatott.
 
 ## Előfeltételek
 
-A hatékony követéshez győződjön meg arról, hogy rendelkezik:
+Az útmutató hatékony követéséhez győződj meg róla, hogy rendelkezel a következőkkel:
 
 ### Szükséges könyvtárak
-Az Aspose.Cells for Java‑ra lesz szüksége. Maven vagy Gradle segítségével is beilleszthető, ahogy alább látható:
+
+Szükséged lesz az Aspose.Cells for Java-ra. Maven vagy Gradle segítségével lehet felvenni, ahogy alább látható:
 
 **Maven**  
 ```xml
@@ -124,20 +138,23 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```  
 
 ### Környezet beállítása
-Győződjön meg arról, hogy a Java Development Kit (JDK) telepítve van, előnyösen JDK 8 vagy újabb.
+
+Győződj meg róla, hogy telepítve van a Java Development Kit (JDK), lehetőleg JDK 8 vagy újabb.
 
 ### Tudás előfeltételek
-Alapvető Java programozási ismeretek és a Maven vagy Gradle függőségek kezelése hasznos lesz.
+
+Alapvető Java programozási ismeretek és a Maven vagy Gradle függőségek kezelésének tudása hasznos lesz.
 
 ## Az Aspose.Cells for Java beállítása
 
-Miután a környezet készen áll, kövesse ezeket a lépéseket az Aspose.Cells beállításához:
+A környezet készen áll, kövesd az alábbi lépéseket az Aspose.Cells beállításához:
 
-1. **Könyvtár telepítése** – használja a fenti Maven vagy Gradle kódrészletet.  
+1. **Install the Library** – használd a fenti Maven vagy Gradle kódrészletet.  
 2. **Licenc beszerzése** –  
-   - Szerezzen be egy [free trial](https://releases.aspose.com/cells/java/) verziót a funkciók kipróbálásához.  
-   - Fontolja meg a licenc megvásárlását a termelési használathoz a [purchase page](https://purchase.aspose.com/buy) oldalon.  
-3. **Inicializálás és beállítás** – Hozzon létre egy `Workbook` példányt a Excel fájl útvonalának megadásával. A `Workbook` az a fő osztály, amely egy Excel fájlt reprezentál a memóriában.
+   - Szerezd be az [Aspose.Cells for Java free trial download](https://releases.aspose.com/cells/java/) linket a funkciók kipróbálásához.  
+   - Fontold meg egy licenc vásárlását a termelési használathoz a [Aspose.Cells for Java license purchase page](https://purchase.aspose.com/buy) oldalon.  
+3. **Initialization and Setup** – Hozz létre egy `Workbook` példányt a Excel fájl útvonalának megadásával. A `Workbook` az elsődleges osztály, amely egy Excel fájlt reprezentál a memóriában.  
+   `Workbook` egy Excel fájlt reprezentál a memóriában, és biztosítja az API-t a tartalmával való munkához.  
 
 ```java
 import com.aspose.cells.Workbook;
@@ -145,148 +162,142 @@ import com.aspose.cells.Workbook;
 String dataDir = "YOUR_DATA_DIRECTORY";
 String inputPath = dataDir + "WebQuerySample.xlsx";
 Workbook workbook = new Workbook(inputPath);
-```  
+```
 
 Ez a kódrészlet betölti a megadott Excel fájlt egy `Workbook` objektumba, lehetővé téve a további műveleteket.
 
-## Mi az a „Excel URL-címének kinyerése”?
+## Mi az “extract URL from Excel”?
 
-Az Excel URL-címének kinyerése azt jelenti, hogy elolvassa a web‑lekérdezés URL-jét, amelyet az Excel belsőleg tárol, amikor egy munkafüzet külső webforráshoz van kapcsolva. Az URL ezután felhasználható friss adatok lekérésére, a forrás ellenőrzésére vagy ugyanannak a feednek a beillesztésére más rendszerekbe.
+Az URL Excelből való kinyerése azt jelenti, hogy beolvassuk a web‑lekérdezés kapcsolat URL-jét, amelyet az Excel belsőleg tárol, amikor egy munkafüzet külső webforráshoz van kapcsolva. Ennek az URL-nek a kinyerésével friss adatokat kérhetsz le, ellenőrizheted a forrást, vagy integrálhatod ugyanazt a feedet más rendszerekbe manuális másolás‑beillesztés nélkül.
 
-## Miért használja az Aspose.Cells for Java‑t az Excel adatkapcsolatok betöltéséhez?
+## Miért használjuk az Aspose.Cells for Java-t Excel adatkapcsolatok betöltéséhez?
 
-Az Excel adatkapcsolatok betöltése azonnal megtörténik Microsoft Excel nélkül a szerveren. Az Aspose.Cells **több mint 50 bemeneti és kimeneti formátumot** támogat, **több száz oldalas munkafüzeteket** dolgoz fel streaminggel, és egy **single‑line API**‑t biztosít a kapcsolat részleteinek lekéréséhez, ezzel órákat takarít meg a kézi elemzéssel.
+Az Aspose.Cells for Java lehetővé teszi, hogy az Excel adatkapcsolatokat azonnal betöltsd Microsoft Excel szerveroldali telepítése nélkül. Támogat **több mint 50 bemeneti és kimeneti formátumot**, képes **több száz oldalas munkafüzeteket** streaminggel feldolgozni, és egy **egysoros API**-t kínál a kapcsolati részletek lekéréséhez, órákat takarítva meg a manuális elemzéstől, miközben alacsony memóriahasználatot biztosít.
 
-## Megvalósítási útmutató
+## Implementációs útmutató
 
-Tördeljük le a megvalósítást logikai szakaszokra a funkciók alapján.
+Törjük le a megvalósítást logikai szakaszokra a funkciók alapján.
 
-### Funkció: Munkafüzet olvasása
+### Funkció: munkafüzet olvasása
 
 #### Áttekintés
-Az Excel munkafüzet betöltése az első lépés. Ez a funkció bemutatja, hogyan inicializálja és töltse be az Excel fájlt az Aspose.Cells for Java‑val.
+Az Excel munkafüzet betöltése az első lépés. Ez a funkció bemutatja, hogyan inicializálj és tölts be egy Excel fájlt az Aspose.Cells for Java használatával.
 
 #### Lépések
-1. **Osztályok importálása** – győződjön meg arról, hogy a szükséges osztályok importálva vannak.  
+1. **Import Classes** – győződj meg róla, hogy a szükséges osztályok importálva vannak.  
    ```java
    import com.aspose.cells.Workbook;
    ```  
-2. **Fájl útvonal megadása** – állítsa be az Excel fájl útvonalát.  
-3. **Munkafüzet betöltése** – hozzon létre egy új `Workbook` példányt a bemeneti fájl útvonalával.
+2. **Specify File Path** – állítsd be az Excel fájl útvonalát.  
+3. **Load Workbook** – hozz létre egy új `Workbook` példányt a bemeneti fájl útvonalával.
 
-A `Workbook` osztály az Aspose.Cells felső szintű objektuma, amely egyetlen Excel fájlt reprezentál a memóriában. Miután példányosítva, lekérdezheti annak tulajdonságait, munkalapjait és adatkapcsolatait.
+A `Workbook` osztály az Aspose.Cells legfelső szintű objektuma, amely egyetlen Excel fájlt reprezentál a memóriában. Miután példányosítva van, lekérdezheted a tulajdonságait, munkalapjait és adatkapcsolatait.
 
-### Funkció: Adatkapcsolatok elérése
+### Funkció: adatkapcsolatok elérése
 
 #### Áttekintés
-Az adatkapcsolatok elérése kulcsfontosságú, amikor külső adatforrásokkal dolgozunk, amelyek egy Excel fájlban vannak definiálva.
+Az adatkapcsolatok elérése kulcsfontosságú, amikor egy Excel fájlban lévő külső adatforrásokkal dolgozunk.
 
 #### Lépések
-1. **Osztályok importálása** –  
+1. **Import Classes** –  
    ```java
    import com.aspose.cells.ExternalConnection;
    ```  
-2. **Kapcsolatok lekérése** – használja a `getDataConnections()` metódust az összes munkafüzetkapcsolat eléréséhez.  
-   A `DataConnection` egy külső adatforrást reprezentál, amely a munkafüzethez van kapcsolva.  
-3. **Egy adott kapcsolat elérése** – szerezze be a kívánt kapcsolatot index alapján vagy iteráljon rajtuk.
+2. **Retrieve Connections** – használd a `getDataConnections()` metódust az összes munkafüzetkapcsolat eléréséhez.  
+   `getDataConnections()` egy gyűjteményt ad vissza a munkafüzetben definiált `DataConnection` objektumokról.  
+   `DataConnection` egy külső adatforrást reprezentál, amely a munkafüzethez van kapcsolva.  
+3. **Access a Specific Connection** – szerezd meg a kívánt kapcsolatot index alapján vagy iterálj rajtuk.
 
-A `DataConnection` gyűjtemény tartalmazza a munkafüzetben definiált minden külső hivatkozást, beleértve az ODBC, OLEDB és web‑lekérdezés kapcsolatokat.
+A `DataConnection` gyűjtemény tartalmazza a munkafüzetben definiált minden külső hivatkozást, beleértve az ODBC, OLEDB és weblekérdezés kapcsolatok.
 
-Példa:  
+Example:  
 ```java
 ExternalConnection connection = workbook.getDataConnections().get(0);
 ```  
 
-### Funkció: Web lekérdezés kapcsolat kezelése
+### Funkció: web lekérdezés kapcsolat kezelése
 
 #### Áttekintés
-Ez a funkció bemutatja, hogyan azonosítsa és kezelje a web‑lekérdezés kapcsolatokat, lehetővé téve a külső adatforrások, például URL-ek elérését.
+Ez a funkció bemutatja, hogyan azonosítsuk és dolgozzunk a web lekérdezés kapcsolatokal, lehetővé téve a külső adatforrások, például URL-ek elérését.
 
 #### Lépések
-1. **Kapcsolat típusának ellenőrzése** – határozza meg, hogy a kapcsolat egy `WebQueryConnection` példány-e.  
-   A `WebQueryConnection` a `DataConnection` alosztálya, amely a web‑lekérdezés URL‑jét tárolja.  
-2. **Átkonvertálás és URL kinyerése** – a típus megerősítése után konvertálja a kapcsolatot, és hívja a `getUrl()` metódust a hivatkozás lekéréséhez.
+1. **Check Connection Type** – határozd meg, hogy a kapcsolat egy `WebQueryConnection` példány-e.  
+   `WebQueryConnection` a `DataConnection` alosztálya, amely a weblekérdezés URL-jét tárolja.  
+2. **Cast and Extract URL** – a típus megerősítése után cast-olod a kapcsolatot és meghívod a `getUrl()`-t a hivatkozás lekéréséhez.  
+   `getUrl()` visszaadja a weblekérdezés kapcsolat URL-karakterláncát.
 
-A `WebQueryConnection`‑ra **cast**‑olva meghívhatja a `getUrl()`‑t, és **extract URL from Excel**‑t végezhet a további feldolgozáshoz.
+A `WebQueryConnection`-re cast-olva meghívhatod a `getUrl()`-t és **extract URL from Excel** a további feldolgozáshoz.
 
 ## Gyakorlati alkalmazások
 
-Néhány valós példaforgató a funkciók használatára:
+Íme néhány valós példája ezeknek a funkcióknak:
 
-1. **Pénzügyi jelentések automatizálása** – Töltsön be pénzügyi táblázatokat, csatlakozzon élő piaci adatfolyamokhoz web‑lekérdezésekkel, és frissítse a jelentéseket automatikusan.  
-2. **Adatintegráció** – Zökkenőmentesen integrálja az Excel adatokat Java alkalmazásokba a adatkapcsolatok URL‑jeinek elérésével.  
-3. **Készletkezelő rendszerek** – Használjon web‑lekérdezés kapcsolatokat a valós idejű készletszintek adatbázisból vagy API‑ból történő lekérésére.
+1. **Automating financial reports** – Tölts be pénzügyi táblázatokat, csatlakozz élő piaci feedekhez weblekérdezésekkel, és frissítsd a jelentéseket automatikusan.
+2. **Data integration** – Zökkenőmentesen integráld az Excel adatokat Java alkalmazásokkal az adatkapcsolatok URL-jeinek elérésével.
+3. **Inventory management systems** – Használd a web lekérdezés kapcsolatokat valós idejű készletszintek lekérésére adatbázisból vagy API-ból.
 
 ## Teljesítmény szempontok
 
-Az Aspose.Cells Java‑val való munka során:
+Az Aspose.Cells Java-ban való használatakor:
 
-- **Erőforrás-használat optimalizálása** – mindig zárja be a munkafüzeteket a feldolgozás után, hogy felszabadítsa az erőforrásokat:  
+- **Optimize resource usage** – mindig zárd be a munkafüzeteket a feldolgozás után, hogy felszabadítsd az erőforrásokat:  
   ```java
   workbook.dispose();
   ```  
-- **Memória hatékony kezelése** – használjon streaming technikákat nagy fájlok esetén a memória túlterhelésének elkerülése érdekében.  
-- **Legjobb gyakorlatok** – rendszeresen frissítse a könyvtár verzióját a teljesítményjavulások és hibajavítások érdekében.
+- **Manage memory efficiently** – használj streaming technikákat nagy fájlokhoz, hogy megakadályozd a memória túlterhelését.
+- **Best practices** – rendszeresen frissítsd a könyvtár verzióját, hogy profitálj a teljesítményjavulásokból és hibajavításokból.
 
 ## Gyakori problémák és megoldások
 
 | Probléma | Ok | Megoldás |
 |----------|----|----------|
-| `NullPointerException` a `getUrl()` hívásakor | A kapcsolat nem `WebQueryConnection` típusú | Ellenőrizze a kapcsolat típusát `instanceof` használatával, mielőtt átkonvertálná. |
-| A munkafüzet betöltése sikertelen | Helytelen fájl útvonal vagy nem támogatott formátum | Győződjön meg arról, hogy az útvonal helyes, és a fájl támogatott Excel formátumú (XLSX, XLSM). |
-| Magas memóriahasználat nagy fájlok esetén | A teljes munkafüzet betöltése a memóriába | Használja a `LoadOptions`‑t a `setMemorySetting` beállítással streaminghez, és mindig hívja a `dispose()`‑t. |
+| `NullPointerException` a `getUrl()` hívásakor | A kapcsolat nem `WebQueryConnection` típusú | Ellenőrizd a kapcsolat típusát `instanceof` segítségével a castolás előtt. |
+| A munkafüzet betöltése sikertelen | Helytelen fájlútvonal vagy nem támogatott formátum | Győződj meg róla, hogy az útvonal helyes és a fájl támogatott Excel formátumú (XLSX, XLSM). |
+| Magas memóriahasználat nagy fájlok esetén | A teljes munkafüzet betöltése a memóriába | `LoadOptions` használata `setMemorySetting`-kel streaminghez, és mindig hívd a `dispose()`-t. |
 
 ## Gyakran feltett kérdések
 
-**K: Mire használható az Aspose.Cells for Java?**  
-V: Ez egy könyvtár Excel fájlok programozott kezelésére, amely olyan funkciókat biztosít, mint a beolvasás, írás és a táblázati adatok manipulálása Microsoft Excel nélkül.
+**Q: Mire használható az Aspose.Cells for Java?**  
+A: Ez egy könyvtár az Excel fájlok programozott kezelésére, olyan funkciókat biztosítva, mint a beolvasás, írás és a táblázati adatok manipulálása Microsoft Excel nélkül.
 
-**K: Hogyan szerezhetek ingyenes próba verziót az Aspose.Cells‑ből?**  
-V: Látogassa meg a [free trial](https://releases.aspose.com/cells/java/) oldalt, hogy letölthesse az ideiglenes licencet és elkezdhesse a funkciók felfedezését.
+**Q: Hogyan szerezhetek ingyenes próbaidőszakot az Aspose.Cells-hez?**  
+A: Látogasd meg a [Aspose.Cells for Java free trial download](https://releases.aspose.com/cells/java/) oldalt, hogy letölts egy ideiglenes licencet és elkezdhesd felfedezni a képességeit.
 
-**K: Használhatom az Aspose.Cells‑t más Java keretrendszerekkel?**  
-V: Igen, zökkenőmentesen integrálható Maven, Gradle, Spring és más Java build eszközökkel.
+**Q: Használhatom az Aspose.Cells-et más Java keretrendszerekkel?**  
+A: Igen, zökkenőmentesen integrálható Maven, Gradle, Spring és más Java build eszközökkel.
 
-**K: Mik azok az adatkapcsolatok az Excelben?**  
-V: Az adatkapcsolatok lehetővé teszik, hogy az Excel külső forrásokhoz (adatbázisok, webszolgáltatások stb.) kapcsolódjon, és automatikusan frissítse az adatokat.
+**Q: Mik azok az adatkapcsolatok az Excelben?**  
+A: Az adatkapcsolatok lehetővé teszik az Excel számára, hogy külső forrásokhoz (adatbázisok, webszolgáltatások stb.) kapcsolódjon, és automatikusan frissítse az adatokat.
 
-**K: Hogyan optimalizálhatom az Aspose.Cells teljesítményét nagy fájlok esetén?**  
-V: Használjon streaming módszereket, állítson be megfelelő memória opciókat, és mindig szabadítsa fel a munkafüzetet a feldolgozás után.
+**Q: Hogyan optimalizálhatom az Aspose.Cells teljesítményét nagy fájlok esetén?**  
+A: Használj streaming módszereket, állíts be megfelelő memória beállításokat, és mindig szabadítsd fel a munkafüzetet a feldolgozás után.
 
-## Összegzés
+## Következtetés
 
-Most már megtanulta, hogyan **extract URL from Excel** munkafüzetekből és hogyan érheti el az adatkapcsolatokat az Aspose.Cells for Java‑val. Ez a képesség egyszerűsíti az adatfeldolgozási feladatokat, fokozza az automatizálást, és lehetővé teszi a zökkenőmentes integrációt külső rendszerekkel. További információkért tekintse meg az [Aspose dokumentációt](https://reference.aspose.com/cells/java/), vagy kísérletezzen további Aspose.Cells funkciókkal.
+Most már elsajátítottad, hogyan **extract URL from Excel** munkafüzetekből és hogyan érheted el az adatkapcsolatokat az Aspose.Cells for Java használatával. Ez a képesség egyszerűsíti az adatfeldolgozási feladatokat, fokozza az automatizálást, és lehetővé teszi a zökkenőmentes integrációt külső rendszerekkel. További információkért tekintsd meg az [Aspose.Cells for Java API reference](https://reference.aspose.com/cells/java/) oldalt vagy kísérletezz további Aspose.Cells funkciókkal.
 
-Készen áll, hogy új készségeit a gyakorlatban alkalmazza? Kezdje el ezeket a technikákat projektjeiben még ma!
+Készen állsz, hogy új képességeidet a gyakorlatba ültessd? Kezdd el ma alkalmazni ezeket a technikákat a projektjeidben!
 
 ## Erőforrások
 - **Dokumentáció**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
-- **Letöltés**: [Get the Latest Release](https://releases.aspose.com/cells/java/)
-- **Vásárlás**: [Buy a License](https://purchase.aspose.com/buy)
-- **Ingyenes próba**: [Start Your Free Trial](https://releases.aspose.com/cells/java/)
-- **Ideiglenes licenc**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
-- **Támogatás**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
+- **Letöltés**: [Aspose.Cells for Java latest release download](https://releases.aspose.com/cells/java/)
+- **Vásárlás**: [Aspose.Cells for Java license purchase](https://purchase.aspose.com/buy)
+- **Licenc vásárlási oldal**: [Aspose.Cells for Java license purchase page](https://purchase.aspose.com/buy)
+- **Ingyenes próba**: [Aspose.Cells for Java free trial](https://releases.aspose.com/cells/java/)
+- **Ideiglenes licenc**: [Aspose.Cells for Java temporary license request](https://purchase.aspose.com/temporary-license/)
+- **Támogatás**: [Aspose.Cells Java community forum](https://forum.aspose.com/c/cells/9)
 
 ---
 
-**Utoljára frissítve:** 2026-05-18  
-**Tesztelt verzió:** Aspose.Cells for Java 25.12  
+**Utoljára frissítve:** 2026-12-11  
+**Tesztelve a következővel:** Aspose.Cells for Java 25.12  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
+## Kapcsolódó útmutatók
 
-## Kapcsolódó oktatóanyagok
-
-- [Aspose Cells Maven Dependency – Manage Excel Data Connections with Aspose.Cells in Java](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-- [Excel Automation: Load Workbooks and Query Tables Using Aspose.Cells Java for Efficient Data Management](/cells/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/)
-- [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/java/import-export/aspose-cells-java-excel-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
+- [Aspose Cells Maven függőség – Excel adatkapcsolatok kezelése Aspose.Cells segítségével Java-ban](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
+- [Excel automatizálás: Munkafüzetek betöltése és lekérdező táblák használata Aspose.Cells Java-val a hatékony adatkezeléshez](/cells/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/)
+- [Aspose.Cells Java: Excel munkafüzetkapcsolatok elsajátítása adatintegráció és elemzés céljából](/cells/java/import-export/aspose-cells-java-excel-connections/)
 
 ```java
    import com.aspose.cells.WebQueryConnection;
@@ -296,3 +307,10 @@ Készen áll, hogy új készségeit a gyakorlatban alkalmazza? Kezdje el ezeket 
        // Access the URL with webQuery.getUrl()
    }
    ```
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
