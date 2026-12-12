@@ -1,24 +1,31 @@
 ---
-date: '2026-05-18'
-description: Zjistěte, jak extrahovat URL z Excelu pomocí Aspose.Cells for Java, načíst
-  soubory Excel a přistupovat k webovým dotazovým připojením pro automatizaci importu
-  dat z Excelu.
+date: '2026-12-11'
+description: Naučte se, jak extrahovat URL z Excelu pomocí Aspose.Cells for Java,
+  načíst soubor Excel v Javě a přistupovat k datovým připojením pro automatizaci importu
+  dat.
 keywords:
-- extract url from excel
-- aspose cells java
-- java excel streaming
+- how to extract url from excel
 - load excel file java
-- automate excel data import
+- access excel data connections
+- extract external link excel
+- read excel web query
+lastmod: '2026-12-11'
+og_description: Naučte se, jak extrahovat URL z Excelu pomocí Aspose.Cells for Java,
+  načíst soubor Excel v Javě a přistupovat k datovým připojením pro automatizaci importu
+  dat.
+og_image_alt: Guide showing how to extract URL from Excel workbooks with Aspose.Cells
+  for Java
+og_title: Jak extrahovat URL z Excelu pomocí Aspose.Cells for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
+  dateModified: '2026-12-11'
   description: Learn how to extract URL from Excel using Aspose.Cells for Java, load
     Excel files, and access web query connections to automate Excel data import.
-  headline: Extract URL from Excel with Aspose.Cells for Java – Load Data Connections
+  headline: How to extract URL from Excel using Aspose.Cells for Java
   type: TechArticle
-- description: Learn how to extract URL from Excel using Aspose.Cells for Java, load
-    Excel files, and access web query connections to automate Excel data import.
-  name: Extract URL from Excel with Aspose.Cells for Java – Load Data Connections
+- description: Step-by-step guide to load Excel files, retrieve data connections,
+    and extract URLs with Aspose.Cells for Java.
+  name: How to extract URL from Excel using Aspose.Cells for Java
   steps:
   - name: '**Install the Library** – use the Maven or Gradle snippet above.'
     text: '**Install the Library** – use the Maven or Gradle snippet above.'
@@ -55,10 +62,10 @@ schemas:
   type: HowTo
 - questions:
   - answer: It’s a library for managing Excel files programmatically, providing features
-      like reading, writing, and manipulating spreadsheet data without Microsoft Excel.
+      like reading, writing, and manipulating spreadsheet data without Microsoft Excel.
     question: What is Aspose.Cells for Java used for?
-  - answer: Visit the [free trial](https://releases.aspose.com/cells/java/) page to
-      download a temporary license and start exploring its capabilities.
+  - answer: Visit the [Aspose.Cells for Java free trial download](https://releases.aspose.com/cells/java/)
+      page to download a temporary license and start exploring its capabilities.
     question: How do I obtain a free trial of Aspose.Cells?
   - answer: Yes, it integrates smoothly with Maven, Gradle, Spring, and other Java
       build tools.
@@ -70,40 +77,47 @@ schemas:
       of the workbook after processing.
     question: How do I optimize Aspose.Cells performance for large files?
   type: FAQPage
-title: Extrahovat URL z Excelu s Aspose.Cells for Java – Načíst datová připojení
+tags:
+- Aspose.Cells
+- Java Excel automation
+- data connections
+- URL extraction
+title: Jak extrahovat URL z Excelu pomocí Aspose.Cells for Java
 url: /cs/java/advanced-features/aspose-cells-java-excel-data-connections/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Extrahovat URL z Excelu pomocí Aspose.Cells pro Java – Načtení datových připojení
+# Jak extrahovat URL z Excelu pomocí Aspose.Cells pro Java
+
+## Jak extrahovat URL z Excelu pomocí Aspose.Cells pro Java
+
+Načtěte sešit pomocí `new Workbook("path/to/file.xlsx")`, zavolejte `getDataConnections()`, najděte instanci `WebQueryConnection` a přečtěte její hodnotu `getUrl()`. Tento dvoustupňový vzor vám poskytne přesný externí odkaz, který Excel uložil pro webový dotaz, což vám umožní znovu použít nebo ověřit zdroj, aniž byste soubor otevírali v Excelu.
 
 ## Úvod
 
 Pokud potřebujete **extrahovat URL z Excelu** programově, Aspose.Cells pro Java vám poskytuje čisté server‑side API, které funguje bez nainstalovaného Microsoft Excelu. V tomto tutoriálu vás provedeme načtením souboru Excel, výčtem jeho datových připojení, identifikací objektů `WebQueryConnection` a získáním vložených URL, abyste mohli automatizovat pipeline pro import dat.
 
 **Co se naučíte**
-- Jak **java načíst excel soubor** pomocí Aspose.Cells pro Java.  
-- Jak získat **excel datová připojení** z sešitu.  
+- Jak **načíst excel soubor v Javě** pomocí Aspose.Cells pro Java.  
+- Jak získat **datová připojení Excelu** ze sešitu.  
 - Jak detekovat typy `WebQueryConnection` a extrahovat jejich URL pro následné zpracování.
 
-Před zahájením se ujistěte, že vaše vývojové prostředí splňuje níže uvedené předpoklady.
+Než začnete, ujistěte se, že vaše vývojové prostředí splňuje níže uvedené předpoklady.
 
 ## Rychlé odpovědi
-- **Co znamená “extrahovat URL z Excelu”?** Znamená to čtení URL web‑dotazového připojení uloženého uvnitř sešitu Excel, aby bylo možné zdroj programově znovu použít.  
-- **Kterou knihovnu mám použít?** Aspose.Cells pro Java poskytuje dedikované API pro tento úkol.  
+- **Co znamená “extrahovat URL z Excelu”?** Znamená to čtení URL webového dotazu uložené v sešitu Excel, abyste mohli zdroj programově znovu použít.  
+- **Kterou knihovnu mám použít?** Aspose.Cells pro Java poskytuje speciální API pro tento úkol.  
 - **Potřebuji licenci?** Bezplatná zkušební verze funguje pro vývoj; pro produkční nasazení je vyžadována komerční licence.  
-- **Mohu načíst velké sešity?** Ano – použijte možnosti streamování a vždy po zpracování uvolněte sešit.  
+- **Mohu načíst velké sešity?** Ano—použijte možnosti streamování a vždy po zpracování uvolněte sešit.  
 - **Jaká verze Javy je podporována?** JDK 8 nebo vyšší je plně podporována.
 
 ## Předpoklady
 
-Pro efektivní sledování tohoto tutoriálu se ujistěte, že máte:
+Aby byl tento tutoriál efektivní, ujistěte se, že máte:
 
 ### Požadované knihovny
 Budete potřebovat Aspose.Cells pro Java. Lze jej zahrnout pomocí Maven nebo Gradle, jak je uvedeno níže:
@@ -123,7 +137,7 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```  
 
 ### Nastavení prostředí
-Ujistěte se, že máte nainstalovaný Java Development Kit (JDK), nejlépe JDK 8 nebo vyšší.
+Ujistěte se, že máte nainstalovaný Java Development Kit (JDK), ideálně JDK 8 nebo vyšší.
 
 ### Předpoklady znalostí
 Základní pochopení programování v Javě a práce se závislostmi v Maven nebo Gradle bude užitečné.
@@ -132,11 +146,12 @@ Základní pochopení programování v Javě a práce se závislostmi v Maven ne
 
 S připraveným prostředím postupujte podle těchto kroků pro nastavení Aspose.Cells:
 
-1. **Install the Library** – použijte výše uvedený Maven nebo Gradle úryvek.  
-2. **License Acquisition** –  
-   - Získejte [free trial](https://releases.aspose.com/cells/java/) pro prozkoumání funkcí.  
-   - Zvažte zakoupení licence pro produkční použití prostřednictvím [purchase page](https://purchase.aspose.com/buy).  
-3. **Initialization and Setup** – Vytvořte instanci `Workbook` zadáním cesty k vašemu Excel souboru. `Workbook` je hlavní třída, která představuje Excel soubor v paměti.
+1. **Instalace knihovny** – použijte výše uvedený úryvek Maven nebo Gradle.  
+2. **Získání licence** –  
+   - Získejte [Aspose.Cells for Java free trial download](https://releases.aspose.com/cells/java/) pro vyzkoušení funkcí.  
+   - Zvažte zakoupení licence pro produkční použití prostřednictvím [Aspose.Cells for Java license purchase page](https://purchase.aspose.com/buy).  
+3. **Inicializace a nastavení** – Vytvořte instanci `Workbook` zadáním cesty k vašemu souboru Excel. `Workbook` je hlavní třída, která představuje soubor Excel v paměti.  
+   `Workbook` představuje soubor Excel v paměti a poskytuje API pro práci s jeho obsahem.  
 
 ```java
 import com.aspose.cells.Workbook;
@@ -146,65 +161,67 @@ String inputPath = dataDir + "WebQuerySample.xlsx";
 Workbook workbook = new Workbook(inputPath);
 ```  
 
-Tento úryvek kódu načte zadaný Excel soubor do objektu `Workbook`, což umožňuje další operace.
+Tento úryvek kódu načte zadaný soubor Excel do objektu `Workbook`, což umožňuje další operace.
 
 ## Co je “extrahovat URL z Excelu”?
 
-Extrahování URL z Excelu znamená čtení URL web‑dotazového připojení, které Excel interně ukládá, když je sešit propojen s externím webovým zdrojem. URL pak může být použita k načtení čerstvých dat, ověření zdroje nebo integraci stejného kanálu do jiných systémů.
+Extrahování URL z Excelu znamená čtení URL webového dotazu, kterou Excel interně ukládá, když je sešit propojen s externím webovým zdrojem. Získáním této URL můžete načíst čerstvá data, ověřit zdroj nebo integrovat stejný kanál do jiných systémů bez ručního kopírování.
 
-## Proč použít Aspose.Cells pro Java k načtení datových připojení v Excelu?
+## Proč použít Aspose.Cells pro Java k načtení datových připojení Excelu?
 
-Načtěte datová připojení v Excelu okamžitě bez potřeby Microsoft Excel na serveru. Aspose.Cells podporuje **více než 50 vstupních a výstupních formátů**, zpracovává **sešity s více než stovkou listů** pomocí streamování a poskytuje **jednořádkové API** pro získání detailů připojení, čímž šetří hodiny ručního parsování, efektivně.
+Aspose.Cells pro Java vám umožní načíst datová připojení Excelu okamžitě, aniž byste na serveru potřebovali Microsoft Excel. Podporuje **více než 50 vstupních a výstupních formátů**, může zpracovávat **sešity s mnoha stovkami listů** pomocí streamování a nabízí **jednořádkové API** pro získání podrobností o připojeních, čímž šetří hodiny ručního parsování a udržuje nízkou spotřebu paměti.
 
 ## Průvodce implementací
 
 Rozdělíme implementaci do logických sekcí podle funkcí.
 
-### Funkce: Čtení sešitu
+### Funkce: čtení sešitu
 
 #### Přehled
-Načtení sešitu Excel je prvním krokem. Tato funkce ukazuje, jak inicializovat a načíst Excel soubor pomocí Aspose.Cells pro Java.
+Načtení sešitu Excel je první krok. Tato funkce ukazuje, jak inicializovat a načíst soubor Excel pomocí Aspose.Cells pro Java.
 
 #### Kroky
 1. **Import Classes** – zajistěte, aby byly importovány potřebné třídy.  
    ```java
    import com.aspose.cells.Workbook;
    ```  
-2. **Specify File Path** – nastavte cestu k vašemu Excel souboru.  
+2. **Specify File Path** – nastavte cestu k vašemu souboru Excel.  
 3. **Load Workbook** – vytvořte novou instanci `Workbook` s cestou vstupního souboru.
 
-Třída `Workbook` je hlavní objekt Aspose.Cells, který představuje jeden Excel soubor v paměti. Po vytvoření můžete dotazovat jeho vlastnosti, listy a datová připojení.
+Třída `Workbook` je hlavní objekt Aspose.Cells, který představuje jeden soubor Excel v paměti. Po vytvoření můžete dotazovat jeho vlastnosti, listy a datová připojení.
 
-### Funkce: Přístup k datovým připojením
+### Funkce: přístup k datovým připojením
 
 #### Přehled
-Přístup k datovým připojením je klíčový při práci s externími zdroji dat propojenými v Excel souboru.
+Přístup k datovým připojením je klíčový při práci s externími zdroji dat propojenými v souboru Excel.
 
 #### Kroky
 1. **Import Classes** –  
    ```java
    import com.aspose.cells.ExternalConnection;
    ```  
-2. **Retrieve Connections** – použijte metodu `getDataConnections()` pro získání všech připojení sešitu.  
-   `DataConnection` představuje externí datový zdroj propojený se sešitem.  
+2. **Retrieve Connections** – použijte metodu `getDataConnections()` k získání všech připojení sešitu.  
+   `getDataConnections()` vrací kolekci objektů `DataConnection` definovaných v sešitu.  
+   `DataConnection` představuje externí zdroj dat propojený se sešitem.  
 3. **Access a Specific Connection** – získejte požadované připojení podle indexu nebo jej iterujte.
 
-Kolekce `DataConnection` obsahuje každé externí propojení definované v sešitu, včetně ODBC, OLEDB a webových dotazových připojení.
+Kolekce `DataConnection` obsahuje každé externí připojení definované v sešitu, včetně ODBC, OLEDB a webových dotazů.
 
 Příklad:  
 ```java
 ExternalConnection connection = workbook.getDataConnections().get(0);
 ```  
 
-### Funkce: Zpracování webového dotazového připojení
+### Funkce: zpracování webového dotazu
 
 #### Přehled
-Tato funkce vysvětluje, jak identifikovat a pracovat s webovými dotazovými připojeními, což umožňuje přístup k externím zdrojům dat, jako jsou URL.
+Tato funkce vysvětluje, jak identifikovat a pracovat s webovými dotazy, což umožňuje přístup k externím zdrojům jako jsou URL.
 
 #### Kroky
 1. **Check Connection Type** – zjistěte, zda je připojení instancí `WebQueryConnection`.  
    `WebQueryConnection` je podtřída `DataConnection`, která ukládá URL webového dotazu.  
-2. **Cast and Extract URL** – po potvrzení typu přetypujte připojení a zavolejte `getUrl()` pro získání odkazu.
+2. **Cast and Extract URL** – po potvrzení typu přetypujte připojení a zavolejte `getUrl()` pro získání odkazu.  
+   `getUrl()` vrací řetězec URL webového dotazu.
 
 Přetypováním na `WebQueryConnection` můžete zavolat `getUrl()` a **extrahovat URL z Excelu** pro další zpracování.
 
@@ -212,80 +229,72 @@ Přetypováním na `WebQueryConnection` můžete zavolat `getUrl()` a **extrahov
 
 Zde jsou některé reálné případy použití těchto funkcí:
 
-1. **Automatizace finančních reportů** – Načtěte finanční tabulky, připojte se k živým tržním kanálům pomocí webových dotazů a aktualizujte reporty automaticky.  
-2. **Integrace dat** – Bezproblémově integrujte Excel data s Java aplikacemi přístupem k URL z datových připojení.  
-3. **Systémy řízení zásob** – Použijte webové dotazové připojení k získání reálných úrovní zásob z databáze nebo API.
+1. **Automatizace finančních reportů** – Načtěte finanční tabulky, připojte se k živým tržním kanálům pomocí webových dotazů a automaticky aktualizujte reporty.  
+2. **Integrace dat** – Bezproblémově integrujte data z Excelu do Java aplikací tím, že získáte URL z datových připojení.  
+3. **Systémy řízení zásob** – Použijte webové dotazy k načtení aktuálních úrovní zásob z databáze nebo API v reálném čase.
 
 ## Úvahy o výkonu
 
 Při práci s Aspose.Cells v Javě:
 
-- **Optimize Resource Usage** – vždy po zpracování uzavřete sešity, aby se uvolnily prostředky:  
+- **Optimalizace využití zdrojů** – vždy po zpracování uzavřete sešity, aby se uvolnily zdroje:  
   ```java
   workbook.dispose();
   ```  
-- **Manage Memory Efficiently** – použijte techniky streamování pro velké soubory, aby nedošlo k přetížení paměti.  
-- **Best Practices** – pravidelně aktualizujte verzi knihovny, abyste získali výkonnostní vylepšení a opravy chyb.
+- **Efektivní správa paměti** – použijte techniky streamování pro velké soubory, aby nedošlo k přetížení paměti.  
+- **Nejlepší postupy** – pravidelně aktualizujte verzi knihovny, abyste získali výkonnostní vylepšení a opravy chyb.
 
 ## Časté problémy a řešení
 
 | Problém | Příčina | Řešení |
-|---------|---------|--------|
+|-------|-------|----------|
 | `NullPointerException` při volání `getUrl()` | Připojení není `WebQueryConnection` | Ověřte typ připojení pomocí `instanceof` před přetypováním. |
-| Selšit sešit se nenačte | Nesprávná cesta k souboru nebo nepodporovaný formát | Ujistěte se, že cesta je správná a soubor je ve podporovaném formátu Excel (XLSX, XLSM). |
-| Vysoké využití paměti u velkých souborů | Načítání celého sešitu do paměti | Použijte `LoadOptions` s `setMemorySetting` pro streamování a vždy volajte `dispose()`. |
+| Selhání načtení sešitu | Nesprávná cesta k souboru nebo nepodporovaný formát | Ujistěte se, že cesta je správná a soubor je podporovaný formát Excelu (XLSX, XLSM). |
+| Vysoké využití paměti u velkých souborů | Načítání celého sešitu do paměti | Použijte `LoadOptions` s `setMemorySetting` pro streamování a vždy zavolejte `dispose()`. |
 
 ## Často kladené otázky
 
-**Q: K čemu se používá Aspose.Cells pro Java?**  
-A: Jedná se o knihovnu pro programové řízení Excel souborů, poskytující funkce jako čtení, zápis a manipulaci s tabulkovými daty bez Microsoft Excel.
+**Q: Co je Aspose.Cells pro Java používáno?**  
+A: Je to knihovna pro programovou správu souborů Excel, poskytující funkce jako čtení, zápis a manipulaci s tabulkovými daty bez Microsoft Excelu.
 
 **Q: Jak získám bezplatnou zkušební verzi Aspose.Cells?**  
-A: Navštivte stránku [free trial](https://releases.aspose.com/cells/java/) a stáhněte dočasnou licenci pro vyzkoušení funkcí.
+A: Navštivte stránku [Aspose.Cells for Java free trial download](https://releases.aspose.com/cells/java/) a stáhněte si dočasnou licenci pro vyzkoušení funkcí.
 
 **Q: Mohu použít Aspose.Cells s jinými Java frameworky?**  
-A: Ano, integruje se hladce s Maven, Gradle, Spring a dalšími Java nástroji.
+A: Ano, integruje se hladce s Maven, Gradle, Spring a dalšími nástroji pro vývoj v Javě.
 
 **Q: Co jsou datová připojení v Excelu?**  
 A: Datová připojení umožňují Excelu propojit se s externími zdroji (databáze, webové služby atd.) a automaticky obnovovat data.
 
-**Q: Jak optimalizovat výkon Aspose.Cells pro velké soubory?**  
+**Q: Jak optimalizuji výkon Aspose.Cells pro velké soubory?**  
 A: Používejte metody streamování, nastavte vhodné paměťové možnosti a vždy po zpracování uvolněte sešit.
 
 ## Závěr
 
-Nyní ovládáte **extrahování URL z Excelu** a přístup k datovým připojením pomocí Aspose.Cells pro Java. Tato schopnost zjednodušuje úlohy zpracování dat, zvyšuje automatizaci a umožňuje bezproblémovou integraci s externími systémy. Prozkoumejte více v [Aspose documentation](https://reference.aspose.com/cells/java/) nebo experimentujte s dalšími funkcemi Aspose.Cells.
+Nyní ovládáte, jak **extrahovat URL z Excelu** a přistupovat k datovým připojením pomocí Aspose.Cells pro Java. Tato schopnost zjednodušuje úlohy zpracování dat, zvyšuje automatizaci a umožňuje bezproblémovou integraci s externími systémy. Prozkoumejte více v [Aspose.Cells for Java API reference](https://reference.aspose.com/cells/java/) nebo vyzkoušejte další funkce Aspose.Cells.
 
-Jste připraveni použít své nové dovednosti? Začněte implementovat tyto techniky ve svých projektech ještě dnes!
+Jste připraveni využít své nové dovednosti? Začněte implementovat tyto techniky ve svých projektech ještě dnes!
 
 ## Zdroje
-- **Documentation**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
-- **Download**: [Get the Latest Release](https://releases.aspose.com/cells/java/)
-- **Purchase**: [Buy a License](https://purchase.aspose.com/buy)
-- **Free Trial**: [Start Your Free Trial](https://releases.aspose.com/cells/java/)
-- **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
-- **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
+- **Dokumentace**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
+- **Stáhnout**: [Aspose.Cells for Java latest release download](https://releases.aspose.com/cells/java/)
+- **Koupit**: [Aspose.Cells for Java license purchase](https://purchase.aspose.com/buy)
+- **Stránka nákupu licence**: [Aspose.Cells for Java license purchase page](https://purchase.aspose.com/buy)
+- **Bezplatná zkušební verze**: [Aspose.Cells for Java free trial](https://releases.aspose.com/cells/java/)
+- **Dočasná licence**: [Aspose.Cells for Java temporary license request](https://purchase.aspose.com/temporary-license/)
+- **Podpora**: [Aspose.Cells Java community forum](https://forum.aspose.com/c/cells/9)
 
 ---
 
-**Poslední aktualizace:** 2026-05-18  
+**Poslední aktualizace:** 2026-12-11  
 **Testováno s:** Aspose.Cells for Java 25.12  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
-- [Aspose Cells Maven Dependency – Manage Excel Data Connections with Aspose.Cells in Java](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-- [Excel Automation: Load Workbooks and Query Tables Using Aspose.Cells Java for Efficient Data Management](/cells/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/)
-- [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/java/import-export/aspose-cells-java-excel-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
+- [Aspose Cells Maven závislost – Správa datových připojení Excelu pomocí Aspose.Cells v Javě](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
+- [Excel Automatizace: Načítání sešitů a dotazovacích tabulek pomocí Aspose.Cells Java pro efektivní správu dat](/cells/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/)
+- [Aspose.Cells Java: Ovládání připojení sešitu Excel pro integraci a analýzu dat](/cells/java/import-export/aspose-cells-java-excel-connections/)
 
 ```java
    import com.aspose.cells.WebQueryConnection;
@@ -295,3 +304,10 @@ Jste připraveni použít své nové dovednosti? Začněte implementovat tyto te
        // Access the URL with webQuery.getUrl()
    }
    ```
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

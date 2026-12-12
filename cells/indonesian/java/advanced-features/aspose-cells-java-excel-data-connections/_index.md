@@ -1,24 +1,31 @@
 ---
-date: '2026-05-18'
+date: '2026-12-11'
 description: Pelajari cara mengekstrak URL dari Excel menggunakan Aspose.Cells for
-  Java, memuat file Excel, dan mengakses koneksi kueri web untuk mengotomatiskan impor
-  data Excel.
+  Java, memuat file Excel Java, dan mengakses koneksi data untuk mengotomatiskan impor
+  data.
 keywords:
-- extract url from excel
-- aspose cells java
-- java excel streaming
+- how to extract url from excel
 - load excel file java
-- automate excel data import
+- access excel data connections
+- extract external link excel
+- read excel web query
+lastmod: '2026-12-11'
+og_description: Pelajari cara mengekstrak URL dari Excel menggunakan Aspose.Cells
+  for Java, memuat file Excel Java, dan mengakses koneksi data untuk mengotomatiskan
+  impor data.
+og_image_alt: Guide showing how to extract URL from Excel workbooks with Aspose.Cells
+  for Java
+og_title: Cara mengekstrak URL dari Excel menggunakan Aspose.Cells for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
+  dateModified: '2026-12-11'
   description: Learn how to extract URL from Excel using Aspose.Cells for Java, load
     Excel files, and access web query connections to automate Excel data import.
-  headline: Extract URL from Excel with Aspose.Cells for Java – Load Data Connections
+  headline: How to extract URL from Excel using Aspose.Cells for Java
   type: TechArticle
-- description: Learn how to extract URL from Excel using Aspose.Cells for Java, load
-    Excel files, and access web query connections to automate Excel data import.
-  name: Extract URL from Excel with Aspose.Cells for Java – Load Data Connections
+- description: Step-by-step guide to load Excel files, retrieve data connections,
+    and extract URLs with Aspose.Cells for Java.
+  name: How to extract URL from Excel using Aspose.Cells for Java
   steps:
   - name: '**Install the Library** – use the Maven or Gradle snippet above.'
     text: '**Install the Library** – use the Maven or Gradle snippet above.'
@@ -55,10 +62,10 @@ schemas:
   type: HowTo
 - questions:
   - answer: It’s a library for managing Excel files programmatically, providing features
-      like reading, writing, and manipulating spreadsheet data without Microsoft Excel.
+      like reading, writing, and manipulating spreadsheet data without Microsoft Excel.
     question: What is Aspose.Cells for Java used for?
-  - answer: Visit the [free trial](https://releases.aspose.com/cells/java/) page to
-      download a temporary license and start exploring its capabilities.
+  - answer: Visit the [Aspose.Cells for Java free trial download](https://releases.aspose.com/cells/java/)
+      page to download a temporary license and start exploring its capabilities.
     question: How do I obtain a free trial of Aspose.Cells?
   - answer: Yes, it integrates smoothly with Maven, Gradle, Spring, and other Java
       build tools.
@@ -70,43 +77,50 @@ schemas:
       of the workbook after processing.
     question: How do I optimize Aspose.Cells performance for large files?
   type: FAQPage
-title: Ekstrak URL dari Excel dengan Aspose.Cells for Java – Muat Koneksi Data
+tags:
+- Aspose.Cells
+- Java Excel automation
+- data connections
+- URL extraction
+title: Cara mengekstrak URL dari Excel menggunakan Aspose.Cells for Java
 url: /id/java/advanced-features/aspose-cells-java-excel-data-connections/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Ekstrak URL dari Excel dengan Aspose.Cells untuk Java – Memuat Koneksi Data
+# Cara mengekstrak URL dari Excel menggunakan Aspose.Cells untuk Java
+
+## Cara mengekstrak URL dari Excel menggunakan Aspose.Cells untuk Java
+
+Muat workbook dengan `new Workbook("path/to/file.xlsx")`, panggil `getDataConnections()`, temukan instance `WebQueryConnection`, dan baca nilai `getUrl()`‑nya. Pola dua langkah ini memberi Anda tautan eksternal yang tepat yang disimpan Excel untuk kueri web, memungkinkan Anda menggunakan kembali atau memvalidasi sumber tanpa membuka file di Excel.
 
 ## Pendahuluan
 
-Jika Anda perlu **ekstrak URL dari Excel** workbook secara programatis, Aspose.Cells untuk Java memberikan API bersih sisi‑server yang berfungsi tanpa harus menginstal Microsoft Excel. Dalam tutorial ini kami akan membahas cara memuat file Excel, menelusuri koneksi data, mengidentifikasi objek `WebQueryConnection`, dan mengambil URL yang tertanam sehingga Anda dapat mengotomatisasi pipeline impor data.
+Jika Anda perlu **mengekstrak URL dari Excel** secara programatis, Aspose.Cells untuk Java menyediakan API bersih sisi‑server yang berfungsi tanpa Microsoft Excel terpasang. Pada tutorial ini kami akan memandu Anda memuat file Excel, menelusuri data connections‑nya, mengidentifikasi objek `WebQueryConnection`, dan mengambil URL yang tertanam sehingga Anda dapat mengotomatisasi alur impor data.
 
 **Apa yang akan Anda pelajari**
 - Cara **java load excel file** menggunakan Aspose.Cells untuk Java.  
 - Cara mengambil **excel data connections** dari sebuah workbook.  
-- Cara mendeteksi tipe `WebQueryConnection` dan mengekstrak URL‑nya untuk pemrosesan selanjutnya.
+- Cara mendeteksi tipe `WebQueryConnection` dan mengekstrak URL‑nya untuk pemrosesan lanjutan.
 
-Sebelum Anda memulai, pastikan lingkungan pengembangan Anda memenuhi prasyarat yang tercantum di bawah ini.
+Sebelum memulai, pastikan lingkungan pengembangan Anda memenuhi prasyarat yang tercantum di bawah ini.
 
 ## Jawaban Cepat
-- **Apa arti “ekstrak URL dari Excel”?** Itu berarti membaca URL koneksi web‑query yang disimpan di dalam sebuah workbook Excel sehingga Anda dapat menggunakan sumber tersebut secara programatis.  
+- **Apa arti “mengekstrak URL dari Excel”?** Artinya membaca URL koneksi kueri web yang disimpan di dalam workbook Excel sehingga Anda dapat menggunakan kembali sumber tersebut secara programatis.  
 - **Perpustakaan mana yang harus saya gunakan?** Aspose.Cells untuk Java menyediakan API khusus untuk tugas ini.  
 - **Apakah saya memerlukan lisensi?** Versi percobaan gratis dapat digunakan untuk pengembangan; lisensi komersial diperlukan untuk penerapan produksi.  
-- **Bisakah saya memuat workbook besar?** Ya—gunakan opsi streaming dan selalu tutup workbook setelah diproses.  
-- **Versi Java mana yang didukung?** JDK 8 atau yang lebih tinggi sepenuhnya didukung.
+- **Dapatkah saya memuat workbook besar?** Ya—gunakan opsi streaming dan selalu tutup workbook setelah diproses.  
+- **Versi Java mana yang didukung?** JDK 8 atau lebih tinggi didukung sepenuhnya.
 
 ## Prasyarat
 
-Untuk mengikuti tutorial ini secara efektif, pastikan Anda memiliki:
+Agar dapat mengikuti tutorial ini dengan efektif, pastikan Anda memiliki:
 
 ### Perpustakaan yang Diperlukan
-Anda memerlukan Aspose.Cells untuk Java. Ini dapat disertakan melalui Maven atau Gradle seperti yang ditunjukkan di bawah:
+Anda memerlukan Aspose.Cells untuk Java. Perpustakaan ini dapat dimasukkan melalui Maven atau Gradle seperti contoh di bawah:
 
 **Maven**  
 ```xml
@@ -122,21 +136,22 @@ Anda memerlukan Aspose.Cells untuk Java. Ini dapat disertakan melalui Maven atau
 compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 ```  
 
-### Pengaturan Lingkungan
-Pastikan Anda memiliki Java Development Kit (JDK) terinstal, sebaiknya JDK 8 atau yang lebih tinggi.
+### Penyiapan Lingkungan
+Pastikan Java Development Kit (JDK) terpasang, sebaiknya JDK 8 atau lebih tinggi.
 
 ### Prasyarat Pengetahuan
-Pemahaman dasar tentang pemrograman Java dan penanganan dependensi di Maven atau Gradle akan sangat membantu.
+Pemahaman dasar tentang pemrograman Java dan pengelolaan dependensi di Maven atau Gradle akan sangat membantu.
 
 ## Menyiapkan Aspose.Cells untuk Java
 
-Dengan lingkungan Anda siap, ikuti langkah‑langkah berikut untuk menyiapkan Aspose.Cells:
+Setelah lingkungan siap, ikuti langkah‑langkah berikut untuk menyiapkan Aspose.Cells:
 
-1. **Instal Perpustakaan** – gunakan potongan kode Maven atau Gradle di atas.  
+1. **Instalasi Perpustakaan** – gunakan cuplikan Maven atau Gradle di atas.  
 2. **Perolehan Lisensi** –  
-   - Dapatkan [free trial](https://releases.aspose.com/cells/java/) untuk menjelajahi fitur.  
-   - Pertimbangkan membeli lisensi untuk penggunaan produksi melalui [purchase page](https://purchase.aspose.com/buy).  
-3. **Inisialisasi dan Pengaturan** – Buat instance `Workbook` dengan menentukan path file Excel Anda. `Workbook` adalah kelas utama yang merepresentasikan file Excel dalam memori.
+   - Dapatkan [Unduhan percobaan gratis Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/) untuk menjelajahi fitur.  
+   - Pertimbangkan membeli lisensi untuk penggunaan produksi melalui [halaman pembelian lisensi Aspose.Cells untuk Java](https://purchase.aspose.com/buy).  
+3. **Inisialisasi dan Penyiapan** – Buat instance `Workbook` dengan menentukan path file Excel Anda. `Workbook` adalah kelas utama yang merepresentasikan file Excel dalam memori.  
+   `Workbook` merepresentasikan file Excel dalam memori dan menyediakan API untuk bekerja dengan isinya.  
 
 ```java
 import com.aspose.cells.Workbook;
@@ -146,146 +161,140 @@ String inputPath = dataDir + "WebQuerySample.xlsx";
 Workbook workbook = new Workbook(inputPath);
 ```  
 
-Potongan kode ini memuat file Excel yang ditentukan ke dalam objek `Workbook`, memungkinkan operasi selanjutnya.
+Cuplikan kode ini memuat file Excel yang ditentukan ke dalam objek `Workbook`, memungkinkan operasi selanjutnya.
 
-## Apa itu “ekstrak URL dari Excel”?
+## Apa itu “mengekstrak URL dari Excel”?
 
-Mengekstrak URL dari Excel berarti membaca URL koneksi web‑query yang disimpan secara internal oleh Excel ketika sebuah workbook terhubung ke sumber web eksternal. URL tersebut kemudian dapat digunakan untuk mengambil data terbaru, memvalidasi sumber, atau mengintegrasikan feed yang sama ke dalam sistem lain.
+Tindakan mengekstrak URL dari Excel berarti membaca URL koneksi kueri web yang disimpan Excel secara internal ketika sebuah workbook terhubung ke sumber web eksternal. Dengan mengambil URL ini Anda dapat mengambil data terbaru, memvalidasi sumber, atau mengintegrasikan feed yang sama ke sistem lain tanpa menyalin‑tempel secara manual.
 
-## Mengapa Menggunakan Aspose.Cells untuk Java untuk Memuat Koneksi Data Excel?
+## Mengapa menggunakan Aspose.Cells untuk Java untuk memuat data connections Excel?
 
-Muat koneksi data Excel secara instan tanpa memerlukan Microsoft Excel di server. Aspose.Cells mendukung **lebih dari 50 format input dan output**, memproses **workbook ratusan halaman** menggunakan streaming, dan menyediakan **API satu baris** untuk mengambil detail koneksi, menghemat waktu Anda berjam‑jam parsing manual, secara efisien.
+Aspose.Cells untuk Java memungkinkan Anda memuat data connections Excel secara instan tanpa memerlukan Microsoft Excel di server. Ia mendukung **lebih dari 50 format input dan output**, dapat memproses **buku kerja ratusan halaman** menggunakan streaming, dan menawarkan **API satu baris** untuk mengambil detail koneksi, menghemat waktu parsing manual sekaligus menjaga penggunaan memori tetap rendah.
 
 ## Panduan Implementasi
 
-Mari kita uraikan implementasi menjadi bagian‑bagian logis berdasarkan fitur.
+Mari kita uraikan implementasi menjadi beberapa bagian logis berdasarkan fitur.
 
-### Fitur: Membaca Workbook
+### Fitur: membaca workbook
 
-#### Gambaran Umum
+#### Ikhtisar
 Memuat workbook Excel adalah langkah pertama. Fitur ini menunjukkan cara menginisialisasi dan memuat file Excel menggunakan Aspose.Cells untuk Java.
 
-#### Langkah-langkah
-1. **Import Classes** – pastikan kelas yang diperlukan di‑import.  
+#### Langkah‑langkah
+1. **Impor Kelas** – pastikan kelas yang diperlukan diimpor.  
    ```java
    import com.aspose.cells.Workbook;
    ```  
-2. **Specify File Path** – tetapkan path ke file Excel Anda.  
-3. **Load Workbook** – buat instance `Workbook` baru dengan path file input.
+2. **Tentukan Path File** – setel path ke file Excel Anda.  
+3. **Muat Workbook** – buat instance `Workbook` baru dengan path file input.
 
-Kelas `Workbook` adalah objek tingkat‑atas Aspose.Cells yang merepresentasikan satu file Excel dalam memori. Setelah diinstansiasi, Anda dapat menanyakan properti, lembar kerja, dan koneksi data.
+Kelas `Workbook` adalah objek tingkat‑atas Aspose.Cells yang merepresentasikan satu file Excel dalam memori. Setelah diinstansiasi, Anda dapat menanyakan properti, lembar kerja, dan data connections‑nya.
 
-### Fitur: Mengakses Koneksi Data
+### Fitur: mengakses data connections
 
-#### Gambaran Umum
-Mengakses koneksi data sangat penting saat berurusan dengan sumber data eksternal yang terhubung dalam file Excel.
+#### Ikhtisar
+Mengakses data connections sangat penting ketika berurusan dengan sumber data eksternal yang terhubung dalam file Excel.
 
-#### Langkah-langkah
-1. **Import Classes** –  
+#### Langkah‑langkah
+1. **Impor Kelas** –  
    ```java
    import com.aspose.cells.ExternalConnection;
    ```  
-2. **Retrieve Connections** – gunakan metode `getDataConnections()` untuk mengakses semua koneksi workbook.  
-   `DataConnection` mewakili sumber data eksternal yang terhubung ke workbook.  
-3. **Access a Specific Connection** – dapatkan koneksi yang diinginkan dengan indeks atau iterasi.
+2. **Ambil Connections** – gunakan metode `getDataConnections()` untuk mengakses semua koneksi workbook.  
+   `getDataConnections()` mengembalikan koleksi objek `DataConnection` yang didefinisikan dalam workbook.  
+   `DataConnection` merepresentasikan sumber data eksternal yang terhubung ke workbook.  
+3. **Akses Connection Tertentu** – dapatkan koneksi yang diinginkan berdasarkan indeks atau iterasi.
 
-Koleksi `DataConnection` menyimpan setiap tautan eksternal yang didefinisikan dalam workbook, termasuk koneksi ODBC, OLEDB, dan web query.
+Koleksi `DataConnection` berisi setiap tautan eksternal yang didefinisikan dalam workbook, termasuk koneksi ODBC, OLEDB, dan web query.
 
 Contoh:  
 ```java
 ExternalConnection connection = workbook.getDataConnections().get(0);
 ```  
 
-### Fitur: Menangani Web Query Connection
+### Fitur: menangani web query connection
 
-#### Gambaran Umum
-Fitur ini menjelaskan cara mengidentifikasi dan bekerja dengan koneksi web query, memungkinkan akses ke sumber data eksternal seperti URL.
+#### Ikhtisar
+Fitur ini menjelaskan cara mengidentifikasi dan bekerja dengan web query connections, memungkinkan akses ke sumber data eksternal seperti URL.
 
-#### Langkah-langkah
-1. **Check Connection Type** – tentukan apakah koneksi merupakan instance dari `WebQueryConnection`.  
-   `WebQueryConnection` adalah subclass dari `DataConnection` yang menyimpan URL web query.  
-2. **Cast and Extract URL** – setelah memastikan tipe, cast koneksi dan panggil `getUrl()` untuk mengambil tautan.
+#### Langkah‑langkah
+1. **Periksa Tipe Connection** – tentukan apakah connection merupakan instance dari `WebQueryConnection`.  
+   `WebQueryConnection` adalah subclass dari `DataConnection` yang menyimpan URL kueri web.  
+2. **Casting dan Ekstrak URL** – setelah memastikan tipe, lakukan casting pada connection dan panggil `getUrl()` untuk mengambil tautan.  
+   `getUrl()` mengembalikan string URL dari web query connection.
 
-Dengan melakukan cast ke `WebQueryConnection`, Anda dapat memanggil `getUrl()` dan **ekstrak URL dari Excel** untuk pemrosesan lebih lanjut.
+Dengan melakukan casting ke `WebQueryConnection`, Anda dapat memanggil `getUrl()` dan **mengekstrak URL dari Excel** untuk pemrosesan lebih lanjut.
 
 ## Aplikasi Praktis
 
 Berikut beberapa contoh penggunaan dunia nyata untuk fitur‑fitur ini:
 
-1. **Mengotomatisasi Laporan Keuangan** – Muat spreadsheet keuangan, hubungkan ke feed pasar langsung menggunakan web query, dan perbarui laporan secara otomatis.  
-2. **Integrasi Data** – Integrasikan data Excel dengan aplikasi Java secara mulus dengan mengakses URL dari koneksi data.  
-3. **Sistem Manajemen Inventaris** – Gunakan koneksi web query untuk mengambil tingkat inventaris real‑time dari basis data atau API.
+1. **Mengotomatisasi laporan keuangan** – Muat spreadsheet keuangan, hubungkan ke feed pasar langsung menggunakan web query, dan perbarui laporan secara otomatis.  
+2. **Integrasi data** – Integrasikan data Excel dengan aplikasi Java dengan mengakses URL dari data connections.  
+3. **Sistem manajemen inventaris** – Gunakan web query connections untuk mengambil tingkat inventaris real‑time dari basis data atau API.
 
 ## Pertimbangan Kinerja
 
 Saat bekerja dengan Aspose.Cells di Java:
 
-- **Optimalkan Penggunaan Sumber Daya** – selalu tutup workbook setelah diproses untuk membebaskan sumber daya:  
+- **Optimalkan penggunaan sumber daya** – selalu tutup workbook setelah diproses untuk membebaskan sumber daya:  
   ```java
   workbook.dispose();
   ```  
-- **Kelola Memori Secara Efisien** – gunakan teknik streaming untuk file besar agar tidak kelebihan memori.  
-- **Praktik Terbaik** – secara rutin perbarui versi perpustakaan untuk memperoleh peningkatan kinerja dan perbaikan bug.
+- **Kelola memori secara efisien** – gunakan teknik streaming untuk file besar agar tidak kehabisan memori.  
+- **Praktik terbaik** – secara rutin perbarui versi perpustakaan untuk mendapatkan peningkatan kinerja dan perbaikan bug.
 
 ## Masalah Umum dan Solusinya
 
 | Masalah | Penyebab | Solusi |
 |-------|-------|----------|
-| `NullPointerException` saat memanggil `getUrl()` | Koneksi bukan `WebQueryConnection` | Verifikasi tipe koneksi dengan `instanceof` sebelum melakukan cast. |
-| Workbook gagal dimuat | Path file tidak tepat atau format tidak didukung | Pastikan path benar dan file merupakan format Excel yang didukung (XLSX, XLSM). |
+| `NullPointerException` saat memanggil `getUrl()` | Connection bukan `WebQueryConnection` | Verifikasi tipe connection dengan `instanceof` sebelum melakukan casting. |
+| Workbook gagal dimuat | Path file salah atau format tidak didukung | Pastikan path benar dan file merupakan format Excel yang didukung (XLSX, XLSM). |
 | Penggunaan memori tinggi pada file besar | Memuat seluruh workbook ke memori | Gunakan `LoadOptions` dengan `setMemorySetting` untuk streaming, dan selalu panggil `dispose()`. |
 
 ## Pertanyaan yang Sering Diajukan
 
-**Q: Apa kegunaan Aspose.Cells untuk Java?**  
-A: Ini adalah perpustakaan untuk mengelola file Excel secara programatis, menyediakan fitur seperti membaca, menulis, dan memanipulasi data spreadsheet tanpa Microsoft Excel.
+**T: Apa kegunaan Aspose.Cells untuk Java?**  
+J: Ini adalah perpustakaan untuk mengelola file Excel secara programatis, menyediakan fitur membaca, menulis, dan memanipulasi data spreadsheet tanpa Microsoft Excel.
 
-**Q: Bagaimana cara mendapatkan percobaan gratis Aspose.Cells?**  
-A: Kunjungi halaman [free trial](https://releases.aspose.com/cells/java/) untuk mengunduh lisensi sementara dan mulai menjelajahi kemampuannya.
+**T: Bagaimana cara mendapatkan percobaan gratis Aspose.Cells?**  
+J: Kunjungi halaman [Unduhan percobaan gratis Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/) untuk mengunduh lisensi sementara dan mulai menjelajahi kemampuannya.
 
-**Q: Bisakah saya menggunakan Aspose.Cells dengan kerangka kerja Java lain?**  
-A: Ya, ia terintegrasi mulus dengan Maven, Gradle, Spring, dan alat build Java lainnya.
+**T: Dapatkah saya menggunakan Aspose.Cells dengan kerangka kerja Java lain?**  
+J: Ya, ia terintegrasi mulus dengan Maven, Gradle, Spring, dan alat build Java lainnya.
 
-**Q: Apa itu koneksi data di Excel?**  
-A: Koneksi data memungkinkan Excel terhubung ke sumber eksternal (basis data, layanan web, dll.) dan memperbarui data secara otomatis.
+**T: Apa itu data connections di Excel?**  
+J: Data connections memungkinkan Excel terhubung ke sumber eksternal (basis data, layanan web, dll.) dan memperbarui data secara otomatis.
 
-**Q: Bagaimana cara mengoptimalkan kinerja Aspose.Cells untuk file besar?**  
-A: Gunakan metode streaming, atur opsi memori yang tepat, dan selalu tutup workbook setelah diproses.
+**T: Bagaimana cara mengoptimalkan kinerja Aspose.Cells untuk file besar?**  
+J: Gunakan metode streaming, atur opsi memori yang tepat, dan selalu tutup workbook setelah selesai diproses.
 
 ## Kesimpulan
 
-Anda kini telah menguasai cara **ekstrak URL dari Excel** workbook dan mengakses koneksi data menggunakan Aspose.Cells untuk Java. Kemampuan ini menyederhanakan tugas pemrosesan data, meningkatkan otomatisasi, dan memungkinkan integrasi mulus dengan sistem eksternal. Jelajahi lebih lanjut di [Aspose documentation](https://reference.aspose.com/cells/java/) atau coba fitur tambahan Aspose.Cells.
+Anda kini telah menguasai cara **mengekstrak URL dari Excel** dan mengakses data connections menggunakan Aspose.Cells untuk Java. Kemampuan ini menyederhanakan tugas pemrosesan data, meningkatkan otomatisasi, dan memungkinkan integrasi mulus dengan sistem eksternal. Jelajahi lebih lanjut di [referensi API Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/) atau coba fitur Aspose.Cells lainnya.
 
 Siap menerapkan keterampilan baru Anda? Mulailah mengimplementasikan teknik ini dalam proyek Anda hari ini!
 
 ## Sumber Daya
-- **Documentation**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
-- **Download**: [Get the Latest Release](https://releases.aspose.com/cells/java/)
-- **Purchase**: [Buy a License](https://purchase.aspose.com/buy)
-- **Free Trial**: [Start Your Free Trial](https://releases.aspose.com/cells/java/)
-- **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
-- **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
+- **Dokumentasi**: [Dokumentasi Aspose.Cells Java](https://reference.aspose.com/cells/java/)
+- **Unduhan**: [Unduhan rilis terbaru Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/)
+- **Pembelian**: [Halaman pembelian lisensi Aspose.Cells untuk Java](https://purchase.aspose.com/buy)
+- **Halaman pembelian lisensi**: [Halaman pembelian lisensi Aspose.Cells untuk Java](https://purchase.aspose.com/buy)
+- **Percobaan gratis**: [Percobaan gratis Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/)
+- **Lisensi sementara**: [Permintaan lisensi sementara Aspose.Cells untuk Java](https://purchase.aspose.com/temporary-license/)
+- **Dukungan**: [Forum komunitas Aspose.Cells Java](https://forum.aspose.com/c/cells/9)
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Cells for Java 25.12  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-12-11  
+**Diuji Dengan:** Aspose.Cells untuk Java 25.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
-- [Aspose Cells Maven Dependency – Manage Excel Data Connections with Aspose.Cells in Java](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-- [Excel Automation: Load Workbooks and Query Tables Using Aspose.Cells Java for Efficient Data Management](/cells/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/)
-- [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/java/import-export/aspose-cells-java-excel-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
+- [Dependensi Maven Aspose Cells – Kelola Excel Data Connections dengan Aspose.Cells di Java](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
+- [Otomatisasi Excel: Muat Workbook dan Tabel Kueri Menggunakan Aspose.Cells Java untuk Manajemen Data Efisien](/cells/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/)
+- [Aspose.Cells Java: Menguasai Excel Workbook Connections untuk Integrasi dan Analisis Data](/cells/java/import-export/aspose-cells-java-excel-connections/)
 
 ```java
    import com.aspose.cells.WebQueryConnection;
@@ -295,3 +304,10 @@ Siap menerapkan keterampilan baru Anda? Mulailah mengimplementasikan teknik ini 
        // Access the URL with webQuery.getUrl()
    }
    ```
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

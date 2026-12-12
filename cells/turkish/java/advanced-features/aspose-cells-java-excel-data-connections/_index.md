@@ -1,24 +1,31 @@
 ---
-date: '2026-05-18'
-description: Aspose.Cells for Java kullanarak Excel'den URL nasıl çıkarılır, Excel
-  dosyaları nasıl yüklenir ve web sorgu bağlantılarına nasıl erişilir öğrenin; Excel
-  veri aktarımını otomatikleştirin.
+date: '2026-12-11'
+description: Aspose.Cells for Java kullanarak Excel'den URL nasıl çıkarılacağını öğrenin,
+  Java ile Excel dosyasını yükleyin ve veri bağlantılarına erişerek veri aktarımını
+  otomatikleştirin.
 keywords:
-- extract url from excel
-- aspose cells java
-- java excel streaming
+- how to extract url from excel
 - load excel file java
-- automate excel data import
+- access excel data connections
+- extract external link excel
+- read excel web query
+lastmod: '2026-12-11'
+og_description: Aspose.Cells for Java kullanarak Excel'den URL nasıl çıkarılacağını
+  öğrenin, Java ile Excel dosyasını yükleyin ve veri bağlantılarına erişerek veri
+  aktarımını otomatikleştirin.
+og_image_alt: Guide showing how to extract URL from Excel workbooks with Aspose.Cells
+  for Java
+og_title: Aspose.Cells for Java kullanarak Excel'den URL nasıl çıkarılır
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
+  dateModified: '2026-12-11'
   description: Learn how to extract URL from Excel using Aspose.Cells for Java, load
     Excel files, and access web query connections to automate Excel data import.
-  headline: Extract URL from Excel with Aspose.Cells for Java – Load Data Connections
+  headline: How to extract URL from Excel using Aspose.Cells for Java
   type: TechArticle
-- description: Learn how to extract URL from Excel using Aspose.Cells for Java, load
-    Excel files, and access web query connections to automate Excel data import.
-  name: Extract URL from Excel with Aspose.Cells for Java – Load Data Connections
+- description: Step-by-step guide to load Excel files, retrieve data connections,
+    and extract URLs with Aspose.Cells for Java.
+  name: How to extract URL from Excel using Aspose.Cells for Java
   steps:
   - name: '**Install the Library** – use the Maven or Gradle snippet above.'
     text: '**Install the Library** – use the Maven or Gradle snippet above.'
@@ -55,10 +62,10 @@ schemas:
   type: HowTo
 - questions:
   - answer: It’s a library for managing Excel files programmatically, providing features
-      like reading, writing, and manipulating spreadsheet data without Microsoft Excel.
+      like reading, writing, and manipulating spreadsheet data without Microsoft Excel.
     question: What is Aspose.Cells for Java used for?
-  - answer: Visit the [free trial](https://releases.aspose.com/cells/java/) page to
-      download a temporary license and start exploring its capabilities.
+  - answer: Visit the [Aspose.Cells for Java free trial download](https://releases.aspose.com/cells/java/)
+      page to download a temporary license and start exploring its capabilities.
     question: How do I obtain a free trial of Aspose.Cells?
   - answer: Yes, it integrates smoothly with Maven, Gradle, Spring, and other Java
       build tools.
@@ -70,34 +77,41 @@ schemas:
       of the workbook after processing.
     question: How do I optimize Aspose.Cells performance for large files?
   type: FAQPage
-title: Aspose.Cells for Java ile Excel'den URL Çıkar – Veri Bağlantılarını Yükle
+tags:
+- Aspose.Cells
+- Java Excel automation
+- data connections
+- URL extraction
+title: Aspose.Cells for Java kullanarak Excel'den URL nasıl çıkarılır
 url: /tr/java/advanced-features/aspose-cells-java-excel-data-connections/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Excel'den URL Çıkarma – Aspose.Cells for Java ile Veri Bağlantılarını Yükleme
+# Excel'den URL'yi Aspose.Cells for Java ile Nasıl Çıkarılır
+
+## Excel'den URL'yi Aspose.Cells for Java ile Nasıl Çıkarılır
+
+Çalışma kitabını `new Workbook("path/to/file.xlsx")` ile yükleyin, `getDataConnections()` metodunu çağırın, `WebQueryConnection` örneğini bulun ve `getUrl()` değerini okuyun. Bu iki adımlı desen, Excel'in bir web sorgusu için sakladığı tam dış bağlantıyı verir, böylece dosyayı Excel'de açmadan kaynağı yeniden kullanabilir veya doğrulayabilirsiniz.
 
 ## Giriş
 
-Programlı olarak **Excel'den URL çıkarma** ihtiyacınız varsa, Aspose.Cells for Java, Microsoft Excel yüklü olmadan çalışan temiz bir sunucu‑tarafı API sağlar. Bu öğreticide bir Excel dosyasını yüklemeyi, veri bağlantılarını listelemeyi, `WebQueryConnection` nesnelerini tanımlamayı ve gömülü URL'leri alarak veri içe aktarma boru hatlarını otomatikleştirmenizi göstereceğiz.
+Programlı olarak **Excel'den URL'yi çıkarma** ihtiyacınız varsa, Aspose.Cells for Java, Microsoft Excel yüklü olmadan çalışan temiz bir sunucu‑tarafı API sunar. Bu öğreticide bir Excel dosyasını yükleme, veri bağlantılarını listeleme, `WebQueryConnection` nesnelerini tanımlama ve gömülü URL'leri çıkarma adımlarını göstereceğiz, böylece veri içe aktarma hatlarını otomatikleştirebilirsiniz.
 
-**Öğrenecekleriniz**
+**Ne öğreneceksiniz**
 - Aspose.Cells for Java kullanarak **java excel dosyası yükleme** nasıl yapılır.  
-- Bir çalışma kitabından **excel veri bağlantılarını** nasıl alırsınız.  
-- `WebQueryConnection` türlerini nasıl tespit eder ve URL'lerini sonraki işlemler için nasıl çıkarırsınız.
+- Bir çalışma kitabından **excel veri bağlantılarını** nasıl alacağınızı.  
+- `WebQueryConnection` türlerini tespit etmeyi ve URL'lerini çıkarmayı nasıl yapacağınızı.
 
 Başlamadan önce, geliştirme ortamınızın aşağıda listelenen önkoşulları karşıladığından emin olun.
 
 ## Hızlı Yanıtlar
-- **“Excel'den URL çıkarma” ne anlama geliyor?** Bu, bir Excel çalışma kitabı içinde depolanan web‑sorgu bağlantısı URL'sini okuyarak kaynağı programlı olarak yeniden kullanabilmeniz anlamına gelir.  
-- **Hangi kütüphaneyi kullanmalıyım?** Aspose.Cells for Java bu görev için özel bir API sunar.  
-- **Lisans gerekli mi?** Geliştirme için ücretsiz deneme yeterlidir; üretim dağıtımları için ticari lisans gereklidir.  
+- **“Excel'den URL'yi çıkarma” ne anlama gelir?** Bu, bir Excel çalışma kitabı içinde saklanan web‑sorgu bağlantı URL'sini okuyarak kaynağı programlı olarak yeniden kullanabileceğiniz anlamına gelir.  
+- **Hangi kütüphaneyi kullanmalıyım?** Bu görev için Aspose.Cells for Java özel bir API sağlar.  
+- **Bir lisansa ihtiyacım var mı?** Geliştirme için ücretsiz deneme çalışır; üretim dağıtımları için ticari lisans gereklidir.  
 - **Büyük çalışma kitaplarını yükleyebilir miyim?** Evet—akış seçeneklerini kullanın ve işlem sonrası her zaman çalışma kitabını serbest bırakın.  
 - **Hangi Java sürümü destekleniyor?** JDK 8 veya üzeri tam olarak desteklenir.
 
@@ -106,7 +120,7 @@ Başlamadan önce, geliştirme ortamınızın aşağıda listelenen önkoşullar
 Bu öğreticiyi etkili bir şekilde takip etmek için şunlara sahip olduğunuzdan emin olun:
 
 ### Gerekli Kütüphaneler
-Aspose.Cells for Java gerekir. Aşağıda gösterildiği gibi Maven veya Gradle aracılığıyla eklenebilir:
+Aspose.Cells for Java'ı ihtiyacınız olacak. Aşağıda gösterildiği gibi Maven veya Gradle üzerinden eklenebilir:
 
 **Maven**  
 ```xml
@@ -126,17 +140,19 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 Java Development Kit (JDK) yüklü olduğundan emin olun, tercihen JDK 8 veya üzeri.
 
 ### Bilgi Önkoşulları
-Java programlaması ve Maven ya da Gradle'da bağımlılık yönetimi konusunda temel bir anlayış faydalı olacaktır.
+Java programlaması ve Maven ya da Gradle bağımlılıklarını yönetme konusunda temel bir anlayış faydalı olacaktır.
 
-## Aspose.Cells for Java'ı Kurma
+## Aspose.Cells for Java Kurulumu
 
-Ortamınız hazır olduğunda, Aspose.Cells'ı kurmak için şu adımları izleyin:
+Ortamınız hazır olduğunda, Aspose.Cells'i kurmak için şu adımları izleyin:
 
 1. **Kütüphaneyi Yükleyin** – yukarıdaki Maven veya Gradle kod parçacığını kullanın.  
 2. **Lisans Edinme** –  
-   - Özellikleri keşfetmek için bir [ücretsiz deneme](https://releases.aspose.com/cells/java/) alın.  
-   - Üretim kullanımı için bir lisans satın almayı [satın alma sayfası](https://purchase.aspose.com/buy) üzerinden değerlendirin.  
-3. **Başlatma ve Kurulum** – Excel dosyanızın yolunu belirterek bir `Workbook` örneği oluşturun. `Workbook`, bellekte bir Excel dosyasını temsil eden temel sınıftır.
+   - Özellikleri keşfetmek için bir [Aspose.Cells for Java ücretsiz deneme indirme](https://releases.aspose.com/cells/java/) alın.  
+   - Üretim kullanımı için bir lisans satın almayı [Aspose.Cells for Java lisans satın alma sayfası](https://purchase.aspose.com/buy) üzerinden düşünün.  
+3. **Başlatma ve Kurulum** – `Workbook` sınıfının bir örneğini, Excel dosyanızın yolunu belirterek oluşturun. `Workbook`, bellekte bir Excel dosyasını temsil eden birincil sınıftır.  
+
+`Workbook`, bellekte bir Excel dosyasını temsil eder ve içeriğiyle çalışmak için API sağlar.
 
 ```java
 import com.aspose.cells.Workbook;
@@ -148,22 +164,22 @@ Workbook workbook = new Workbook(inputPath);
 
 Bu kod parçacığı belirtilen Excel dosyasını bir `Workbook` nesnesine yükler, böylece sonraki işlemler mümkün olur.
 
-## “Excel'den URL Çıkarma” Nedir?
+## “Excel'den URL'yi çıkarma” nedir?
 
-Excel'den URL'yi çıkarmak, bir çalışma kitabı dış bir web kaynağına bağlandığında Excel'in dahili olarak sakladığı web‑sorgu bağlantısı URL'sini okumak demektir. Bu URL daha sonra yeni veri çekmek, kaynağı doğrulamak veya aynı beslemeyi diğer sistemlere entegre etmek için kullanılabilir.
+Excel'den URL'yi çıkarma eylemi, bir çalışma kitabı dış bir web kaynağına bağlandığında Excel'in dahili olarak sakladığı web‑sorgu bağlantı URL'sini okumak anlamına gelir. Bu URL'yi alarak yeni verileri çekebilir, kaynağı doğrulayabilir veya aynı beslemeyi manuel kopyala‑yapıştırma olmadan diğer sistemlere entegre edebilirsiniz.
 
-## Neden Aspose.Cells for Java ile Excel Veri Bağlantılarını Yüklemelisiniz?
+## Excel veri bağlantılarını yüklemek için Aspose.Cells for Java neden kullanılmalı?
 
-Excel veri bağlantılarını sunucuda Microsoft Excel gerektirmeden anında yükleyin. Aspose.Cells **50'den fazla giriş ve çıkış formatını** destekler, akış kullanarak **yüzlerce sayfalı çalışma kitaplarını** işler ve bağlantı detaylarını almak için **tek‑satır API** sağlar, böylece saatlerce süren manuel ayrıştırmayı verimli bir şekilde tasarruf ettirir.
+Aspose.Cells for Java, sunucuda Microsoft Excel'e ihtiyaç duymadan Excel veri bağlantılarını anında yüklemenizi sağlar. **50'den fazla giriş ve çıkış formatını** destekler, akış kullanarak **yüzlerce sayfalı çalışma kitaplarını** işleyebilir ve bağlantı detaylarını almak için **tek‑satır API** sunar; bu sayede manuel ayrıştırma için harcadığınız saatleri tasarruf eder ve bellek kullanımını düşük tutar.
 
-## Uygulama Kılavuzu
+## Uygulama Rehberi
 
-Uygulamayı özelliklere göre mantıksal bölümlere ayıralım.
+Uygulamayı özelliklere dayalı mantıksal bölümlere ayıralım.
 
-### Özellik: Çalışma Kitabını Okuma
+### Özellik: çalışma kitabını okuma
 
 #### Genel Bakış
-Bir Excel çalışma kitabını yüklemek ilk adımdır. Bu özellik, Aspose.Cells for Java kullanarak bir Excel dosyasını nasıl başlatıp yükleyeceğinizi gösterir.
+Excel çalışma kitabını yüklemek ilk adımdır. Bu özellik, Aspose.Cells for Java kullanarak bir Excel dosyasını nasıl başlatıp yükleyeceğinizi gösterir.
 
 #### Adımlar
 1. **Sınıfları İçe Aktarın** – gerekli sınıfların içe aktarıldığından emin olun.  
@@ -171,14 +187,14 @@ Bir Excel çalışma kitabını yüklemek ilk adımdır. Bu özellik, Aspose.Cel
    import com.aspose.cells.Workbook;
    ```  
 2. **Dosya Yolunu Belirtin** – Excel dosyanızın yolunu ayarlayın.  
-3. **Çalışma Kitabını Yükleyin** – giriş dosyası yolu ile yeni bir `Workbook` örneği oluşturun.
+3. **Çalışma Kitabını Yükleyin** – giriş dosyası yoluyla yeni bir `Workbook` örneği oluşturun.
 
-`Workbook` sınıfı, Aspose.Cells'ın bellekte tek bir Excel dosyasını temsil eden üst‑seviye nesnesidir. Oluşturulduktan sonra özelliklerini, çalışma sayfalarını ve veri bağlantılarını sorgulayabilirsiniz.
+`Workbook` sınıfı, Aspose.Cells'in bellekte tek bir Excel dosyasını temsil eden üst‑seviye nesnesidir. Oluşturulduktan sonra, özelliklerini, çalışma sayfalarını ve veri bağlantılarını sorgulayabilirsiniz.
 
-### Özellik: Veri Bağlantılarına Erişim
+### Özellik: veri bağlantılarına erişme
 
 #### Genel Bakış
-Veri bağlantılarına erişim, bir Excel dosyasında bağlanılan dış veri kaynaklarıyla çalışırken kritik öneme sahiptir.
+Veri bağlantılarına erişmek, bir Excel dosyasında bağlanılan dış veri kaynaklarıyla çalışırken kritiktir.
 
 #### Adımlar
 1. **Sınıfları İçe Aktarın** –  
@@ -186,64 +202,65 @@ Veri bağlantılarına erişim, bir Excel dosyasında bağlanılan dış veri ka
    import com.aspose.cells.ExternalConnection;
    ```  
 2. **Bağlantıları Alın** – tüm çalışma kitabı bağlantılarına erişmek için `getDataConnections()` metodunu kullanın.  
-   `DataConnection` çalışma kitabına bağlı dış bir veri kaynağını temsil eder.  
+   `getDataConnections()` çalışma kitabında tanımlı `DataConnection` nesnelerinin bir koleksiyonunu döndürür.  
+   `DataConnection`, çalışma kitabına bağlanan bir dış veri kaynağını temsil eder.  
 3. **Belirli Bir Bağlantıya Erişin** – istediğiniz bağlantıyı indeksle alabilir veya üzerlerinde döngü yapabilirsiniz.
 
-`DataConnection` koleksiyonu, ODBC, OLEDB ve web sorgu bağlantıları dahil olmak üzere çalışma kitabında tanımlanan tüm dış bağlantıları tutar.
+`DataConnection` koleksiyonu, ODBC, OLEDB ve web sorgu bağlantıları dahil, çalışma kitabında tanımlı tüm dış bağlantıları tutar.
 
-Örnek:  
 ```java
 ExternalConnection connection = workbook.getDataConnections().get(0);
 ```  
 
-### Özellik: Web Sorgu Bağlantısını İşleme
+### Özellik: web sorgu bağlantısını işleme
 
 #### Genel Bakış
-Bu özellik, web sorgu bağlantılarını tanımlamayı ve bunlarla çalışmayı açıklayarak URL gibi dış veri kaynaklarına erişim sağlar.
+Bu özellik, web sorgu bağlantılarını tanımlamayı ve bunlarla çalışmayı açıklar, böylece URL gibi dış veri kaynaklarına erişim sağlanır.
 
 #### Adımlar
 1. **Bağlantı Tipini Kontrol Edin** – bağlantının `WebQueryConnection` örneği olup olmadığını belirleyin.  
-   `WebQueryConnection`, bir web sorgusunun **URL'sini** saklayan `DataConnection` alt sınıfıdır.  
-2. **Dönüştür ve URL'yi Çıkar** – tip doğrulandıktan sonra bağlantıyı `WebQueryConnection` tipine dönüştürün ve `getUrl()` metodunu çağırarak bağlantıyı alın.
+   `WebQueryConnection`, bir web sorgusunun URL'sini saklayan `DataConnection` alt sınıfıdır.  
+2. **Tip Dönüştürme ve URL Çıkarma** – tip doğrulandıktan sonra bağlantıyı `WebQueryConnection` tipine dönüştürün ve bağlantıyı almak için `getUrl()` metodunu çağırın.  
+   `getUrl()` web sorgu bağlantısının URL dizesini döndürür.
 
-`WebQueryConnection` tipine dönüştürerek `getUrl()` metodunu çağırabilir ve **Excel'den URL çıkarma** işlemini sonraki işlemler için yapabilirsiniz.
+`WebQueryConnection` tipine dönüştürerek `getUrl()` metodunu çağırabilir ve **Excel'den URL'yi çıkarabilir** ve sonraki işlemler için kullanabilirsiniz.
 
-## Pratik Uygulamalar
+## Pratik uygulamalar
 
 Bu özellikler için bazı gerçek dünya kullanım örnekleri:
 
-1. **Finansal Raporları Otomatikleştirme** – Finansal elektronik tabloları yükleyin, web sorguları ile canlı piyasa akışlarına bağlanın ve raporları otomatik olarak güncelleyin.  
-2. **Veri Entegrasyonu** – Veri bağlantılarından URL'lere erişerek Excel verisini Java uygulamalarıyla sorunsuz bir şekilde entegre edin.  
-3. **Stok Yönetim Sistemleri** – Web sorgu bağlantılarını kullanarak bir veritabanı veya API'den gerçek zamanlı stok seviyelerini alın.
+1. **Finansal raporları otomatikleştirme** – Finansal elektronik tabloları yükleyin, web sorguları ile canlı piyasa akışlarına bağlanın ve raporları otomatik olarak güncelleyin.  
+2. **Veri entegrasyonu** – Veri bağlantılarından URL'lere erişerek Excel verilerini Java uygulamalarıyla sorunsuz bir şekilde entegre edin.  
+3. **Envanter yönetim sistemleri** – Web sorgu bağlantılarını kullanarak bir veritabanı veya API'den gerçek zamanlı envanter seviyelerini alın.
 
-## Performans Düşünceleri
+## Performans değerlendirmeleri
 
 Java'da Aspose.Cells ile çalışırken:
 
-- **Kaynak Kullanımını Optimize Edin** – işlem sonrası her zaman çalışma kitaplarını kapatarak kaynakları serbest bırakın:  
+- **Kaynak kullanımını optimize edin** – işlem sonrası her zaman çalışma kitaplarını kapatarak kaynakları serbest bırakın:  
   ```java
   workbook.dispose();
   ```  
-- **Belleği Verimli Yönet** – büyük dosyalar için bellek aşırı yüklenmesini önlemek amacıyla akış tekniklerini kullanın.  
-- **En İyi Uygulamalar** – performans iyileştirmelerinden ve hata düzeltmelerinden yararlanmak için kütüphane sürümünü düzenli olarak güncelleyin.
+- **Belleği verimli yönetin** – büyük dosyalar için bellek aşırı yüklenmesini önlemek amacıyla akış tekniklerini kullanın.  
+- **En iyi uygulamalar** – performans iyileştirmeleri ve hata düzeltmelerinden yararlanmak için kütüphane sürümünü düzenli olarak güncelleyin.
 
-## Yaygın Sorunlar ve Çözümler
+## Yaygın sorunlar ve çözümler
 
 | Sorun | Neden | Çözüm |
 |-------|-------|----------|
-| `getUrl()` çağrılırken `NullPointerException` | Bağlantı `WebQueryConnection` değil | Dönüştürmeden önce `instanceof` ile bağlantı tipini doğrulayın. |
-| Çalışma kitabı yüklenemiyor | Yanlış dosya yolu veya desteklenmeyen format | Yolun doğru olduğundan ve dosyanın desteklenen bir Excel formatı (XLSX, XLSM) olduğundan emin olun. |
-| Büyük dosyalarda yüksek bellek kullanımı | Tüm çalışma kitabı belleğe yükleniyor | Akış için `LoadOptions` ile `setMemorySetting` kullanın ve her zaman `dispose()` metodunu çağırın. |
+| `getUrl()` çağrılırken `NullPointerException` | Bağlantı `WebQueryConnection` değil | `instanceof` ile tip kontrolü yaparak dönüştürmeden önce doğrulayın. |
+| Çalışma kitabı yüklenemedi | Yanlış dosya yolu veya desteklenmeyen format | Yolun doğru olduğundan ve dosyanın desteklenen bir Excel formatında (XLSX, XLSM) olduğundan emin olun. |
+| Büyük dosyalarda yüksek bellek kullanımı | Tüm çalışma kitabının belleğe yüklenmesi | Akış için `LoadOptions` ile `setMemorySetting` kullanın ve her zaman `dispose()` metodunu çağırın. |
 
-## Sıkça Sorulan Sorular
+## Sıkça sorulan sorular
 
 **S: Aspose.Cells for Java ne için kullanılır?**  
-C: Microsoft Excel olmadan Excel dosyalarını programlı olarak yönetmek, okuma, yazma ve elektronik tablo verilerini manipüle etme gibi özellikler sunan bir kütüphanedir.
+C: Excel dosyalarını programlı olarak yönetmek için bir kütüphanedir, Microsoft Excel olmadan okuma, yazma ve elektronik tablo verilerini manipüle etme gibi özellikler sunar.
 
-**S: Aspose.Cells'ın ücretsiz denemesini nasıl alabilirim?**  
-C: Geçici bir lisans indirmek ve özelliklerini keşfetmeye başlamak için [ücretsiz deneme](https://releases.aspose.com/cells/java/) sayfasını ziyaret edin.
+**S: Aspose.Cells ücretsiz deneme sürümünü nasıl elde ederim?**  
+C: Özelliklerini keşfetmek için [Aspose.Cells for Java ücretsiz deneme indirme](https://releases.aspose.com/cells/java/) sayfasını ziyaret edin, geçici bir lisans indirin ve kullanmaya başlayın.
 
-**S: Aspose.Cells'ı diğer Java çerçeveleriyle kullanabilir miyim?**  
+**S: Aspose.Cells'i diğer Java çerçeveleriyle kullanabilir miyim?**  
 C: Evet, Maven, Gradle, Spring ve diğer Java yapı araçlarıyla sorunsuz bir şekilde entegre olur.
 
 **S: Excel'deki veri bağlantıları nedir?**  
@@ -254,38 +271,30 @@ C: Akış yöntemlerini kullanın, uygun bellek seçeneklerini ayarlayın ve iş
 
 ## Sonuç
 
-Artık Aspose.Cells for Java kullanarak **Excel'den URL çıkarma** ve veri bağlantılarına erişme konusunda uzmanlaştınız. Bu yetenek veri işleme görevlerini basitleştirir, otomasyonu artırır ve dış sistemlerle sorunsuz entegrasyonu sağlar. Daha fazlasını [Aspose belgelerinde](https://reference.aspose.com/cells/java/) keşfedin veya ek Aspose.Cells özellikleriyle deneyler yapın.
+Artık **Excel'den URL'yi çıkarma** ve Aspose.Cells for Java kullanarak veri bağlantılarına erişme konusunda uzmanlaştınız. Bu yetenek, veri işleme görevlerini basitleştirir, otomasyonu artırır ve dış sistemlerle sorunsuz entegrasyonu sağlar. Daha fazlasını [Aspose.Cells for Java API referansı](https://reference.aspose.com/cells/java/) adresinde keşfedebilir veya ek Aspose.Cells özellikleriyle deneyler yapabilirsiniz.
 
 Yeni becerilerinizi kullanmaya hazır mısınız? Bu teknikleri bugün projelerinizde uygulamaya başlayın!
 
 ## Kaynaklar
-- **Documentation**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
-- **Download**: [Get the Latest Release](https://releases.aspose.com/cells/java/)
-- **Purchase**: [Buy a License](https://purchase.aspose.com/buy)
-- **Free Trial**: [Start Your Free Trial](https://releases.aspose.com/cells/java/)
-- **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
-- **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
+- **Dokümantasyon**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
+- **İndirme**: [Aspose.Cells for Java latest release download](https://releases.aspose.com/cells/java/)
+- **Satın Alma**: [Aspose.Cells for Java license purchase](https://purchase.aspose.com/buy)
+- **Lisans satın alma sayfası**: [Aspose.Cells for Java license purchase page](https://purchase.aspose.com/buy)
+- **Ücretsiz deneme**: [Aspose.Cells for Java free trial](https://releases.aspose.com/cells/java/)
+- **Geçici lisans**: [Aspose.Cells for Java temporary license request](https://purchase.aspose.com/temporary-license/)
+- **Destek**: [Aspose.Cells Java community forum](https://forum.aspose.com/c/cells/9)
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Cells for Java 25.12  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-11  
+**Test Edilen Versiyon:** Aspose.Cells for Java 25.12  
+**Yazar:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
-## Related Tutorials
+## İlgili öğreticiler
 
 - [Aspose Cells Maven Dependency – Manage Excel Data Connections with Aspose.Cells in Java](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
 - [Excel Automation: Load Workbooks and Query Tables Using Aspose.Cells Java for Efficient Data Management](/cells/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/)
 - [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/java/import-export/aspose-cells-java-excel-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
    import com.aspose.cells.WebQueryConnection;
@@ -295,3 +304,10 @@ Yeni becerilerinizi kullanmaya hazır mısınız? Bu teknikleri bugün projeleri
        // Access the URL with webQuery.getUrl()
    }
    ```
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
