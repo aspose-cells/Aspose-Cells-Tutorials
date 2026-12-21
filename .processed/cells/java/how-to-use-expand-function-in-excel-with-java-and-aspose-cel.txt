@@ -1,0 +1,7 @@
+Title: How to use expand function in Excel with Java and Aspose.Cells
+Slug: how-to-use-expand-function-in-excel-with-java-and-aspose-cel
+Category: formulas-functions
+ProcessedDate: 2026-12-21T03:38:11.445789
+SourceRepo: AI Search API
+Keywords: use expand function in excel
+PRNumber: 224
