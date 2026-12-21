@@ -1,0 +1,7 @@
+Title: How to export Excel to HTML with Grid.js in Java
+Slug: how-to-export-excel-to-html-with-grid-js-in-java
+Category: excel-import-export
+ProcessedDate: 2026-12-21T03:38:14.410718
+SourceRepo: AI Search API
+Keywords: export excel to html
+PRNumber: 224
