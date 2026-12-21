@@ -17,7 +17,7 @@ lastmod: 2026-12-20
 og_description: Save excel file c# and instantly add alternating row colors. Learn
   to import a DataTable, style rows, and generate a styled workbook.
 og_image_alt: C# console app saving an Excel workbook with alternating row colors
-og_title: Generate Excel file with Aspose.Cells C# – alternating row colors
+og_title: Save Excel file with Aspose.Cells for C# – apply alternating row colors
 schemas:
 - author: Aspose
   dateModified: '2026-12-20'
@@ -29,7 +29,7 @@ tags:
 - C#
 - Excel automation
 - Aspose.Cells
-title: Generate Excel file with Aspose.Cells C# – alternating row colors
+title: Save Excel file with Aspose.Cells for C# – apply alternating row colors
 url: /net/excel-colors-and-background-settings/save-excel-file-c-with-alternating-row-colors/
 ---
 

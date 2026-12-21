@@ -59,7 +59,7 @@ tags:
 - C#
 - Aspose.Cells
 - Excel automation
-title: Create multiple sheets in Excel with C# using Aspose.Cells Smart Markers
+title: Generate XLSX workbook with multiple sheets in Excel using C# and Aspose.Cells Smart Markers
 url: /net/excel-worksheet-csharp-tutorials/how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/
 ---
 
