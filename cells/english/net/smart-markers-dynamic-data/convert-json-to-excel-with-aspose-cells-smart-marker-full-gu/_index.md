@@ -52,7 +52,7 @@ tags:
 - JSON
 - Excel automation
 - Text export
-title: Convert JSON to Excel with Aspose.Cells Smart Marker – full guide
+title: Convert JSON to Excel using Aspose.Cells Smart Marker API – full guide
 url: /net/smart-markers-dynamic-data/convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/
 ---
 
@@ -280,14 +280,14 @@ Next, consider exploring:
 Feel free to experiment with different JSON structures, add styling to the Excel sheet, or chain multiple Smart Markers together. Happy coding!
 
 
-## What Should You Learn Next?
+## What should you learn next?
 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Excel from JSON data using Aspose.Cells Smart Marker in .NET](/cells/english/net/smart-markers-dynamic-data/how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
-- [How to convert JSON to Excel and populate Excel from JSON using Aspose.Cells](/cells/english/java/excel-import-export/how-to-convert-json-to-excel-and-populate-excel-from-json-us/)
-- [How to export txt from Excel using Java and Aspose.Cells](/cells/english/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+- [Create Excel from JSON data using Aspose.Cells Smart Marker in .NET]({{< relref "/cells/english/net/smart-markers-dynamic-data/how-to-create-excel-from-json-data-with-aspose-cells-and-sma/" >}})
+- [How to convert JSON to Excel and populate Excel from JSON using Aspose.Cells]({{< relref "/cells/english/java/excel-import-export/how-to-convert-json-to-excel-and-populate-excel-from-json-us/" >}})
+- [How to export txt from Excel using Java and Aspose.Cells]({{< relref "/cells/english/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

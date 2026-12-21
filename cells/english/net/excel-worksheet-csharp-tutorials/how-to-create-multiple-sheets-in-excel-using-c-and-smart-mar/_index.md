@@ -59,7 +59,7 @@ tags:
 - C#
 - Aspose.Cells
 - Excel automation
-title: How to create multiple sheets in Excel using C# and Smart Markers
+title: Create multiple sheets in Excel with C# using Aspose.Cells Smart Markers
 url: /net/excel-worksheet-csharp-tutorials/how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/
 ---
 
@@ -67,7 +67,7 @@ url: /net/excel-worksheet-csharp-tutorials/how-to-create-multiple-sheets-in-exce
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to create multiple sheets in Excel using C# and Smart Markers
+# Create multiple sheets in Excel with C# using Aspose.Cells Smart Markers
 
 If you need to **create multiple sheets in Excel using C#**, this guide shows you how to do it with a master sheet, duplicate‑friendly sheet names, and a final **save workbook XLSX** step. You’ll see a complete, runnable example that uses the Aspose.Cells .NET API, explains why each configuration matters, and covers common edge cases.
 
@@ -221,17 +221,15 @@ Open the file in Excel to verify that each **OrderDetail** sheet displays the co
 |-------|----------------|-----------------|
 | Duplicate sheet names overwrite each other | Excel itself does not allow two sheets with the same name in a single workbook. | Use `IsSameNameAllowed = true` only when you intend to replace the previous sheet (e.g., you generate the workbook, process it elsewhere, then discard the old version). If you need all sheets to stay, let Aspose generate unique names or append an index manually. |
 | Large data sets cause memory pressure | The Smart Marker engine loads the entire workbook into memory before processing. | Process data in batches, or increase the process’s memory limit. Consider using `WorkbookDesigner` with streaming options for very large files. |
-| Smart Marker placeholders are misspelled | The engine cannot match a placeholder to a property, leaving the cell empty. | Verify that placeholder names exactly match the property
+| Smart Marker placeholders are misspelled | The engine cannot match a placeholder to a property, leaving the cell empty. | Verify that placeholder names exactly match the property |
 
+## What should you learn next?
 
-## What Should You Learn Next?
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-- [Master Excel Sheet Manipulation: Copy & Move Sheets Using Aspose.Cells .NET](/cells/english/net/worksheet-management/excel-manipulation-aspose-cells-dotnet/)
-- [Create duplicated detail sheets in Excel using C#](/cells/english/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/)
-- [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Master Excel Sheet Manipulation: Copy & Move Sheets Using Aspose.Cells .NET]({{< relref "/cells/english/net/worksheet-management/excel-manipulation-aspose-cells-dotnet/" >}})
+- [Create duplicated detail sheets in Excel using C#]({{< relref "/cells/english/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/" >}})
+- [Create Excel workbook programmatically using Smart Markers]({{< relref "/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

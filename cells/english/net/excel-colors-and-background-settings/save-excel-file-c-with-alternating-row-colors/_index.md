@@ -17,7 +17,7 @@ lastmod: 2026-12-20
 og_description: Save excel file c# and instantly add alternating row colors. Learn
   to import a DataTable, style rows, and generate a styled workbook.
 og_image_alt: C# console app saving an Excel workbook with alternating row colors
-og_title: Save excel file c# – quick guide to alternating row colors
+og_title: Generate Excel file with Aspose.Cells C# – alternating row colors
 schemas:
 - author: Aspose
   dateModified: '2026-12-20'
@@ -29,7 +29,7 @@ tags:
 - C#
 - Excel automation
 - Aspose.Cells
-title: Save excel file c# with alternating row colors
+title: Generate Excel file with Aspose.Cells C# – alternating row colors
 url: /net/excel-colors-and-background-settings/save-excel-file-c-with-alternating-row-colors/
 ---
 
@@ -182,12 +182,44 @@ class Program
         // Step 3: Build alternating row styles
         Style[] rowStyles = new Style[dataTable.Rows.Count];
         for (int i = 0; i < rowStyles.Length; i++)
+        {
+            rowStyles[i] = workbook.CreateStyle();
+            rowStyles[i].ForegroundColor = (i % 2 == 0) ? Color.LightYellow : Color.LightCyan;
+            rowStyles[i].Pattern = BackgroundType.Solid;
+        }
 
+        // Step 4: Import data with styles
+        Worksheet sheet = workbook.Worksheets[0];
+        sheet.Cells.ImportDataTable(dataTable, true, "A1", rowStyles);
 
-## What Should You Learn Next?
+        // Step 5: Save workbook
+        string outputPath = Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.Desktop),
+            "StyledReport.xlsx");
+        workbook.Save(outputPath);
+        Console.WriteLine($"Workbook saved to: {outputPath}");
+    }
 
+    static DataTable GetSampleData()
+    {
+        var table = new DataTable("Report");
+        table.Columns.Add("Id", typeof(int));
+        table.Columns.Add("Name", typeof(string));
+        table.Columns.Add("Score", typeof(double));
 
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
+        table.Rows.Add(1, "Alice", 85.5);
+        table.Rows.Add(2, "Bob", 92.0);
+        table.Rows.Add(3, "Charlie", 78.3);
+        table.Rows.Add(4, "Diana", 88.8);
+        table.Rows.Add(5, "Ethan", 91.2);
+        return table;
+    }
+}
+```
+
+## What should you learn next?
+
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Apply Alternating Row Colors in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
