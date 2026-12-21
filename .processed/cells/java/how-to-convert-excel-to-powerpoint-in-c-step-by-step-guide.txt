@@ -1,0 +1,7 @@
+Title: How to convert Excel to PowerPoint in C# – step‑by‑step guide
+Slug: how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide
+Category: integration-interoperability
+ProcessedDate: 2026-12-21T03:38:08.357909
+SourceRepo: AI Search API
+Keywords: convert excel to powerpoint, convert spreadsheet to presentation, load excel file in c#, how to export excel as ppt
+PRNumber: 224
