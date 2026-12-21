@@ -184,9 +184,9 @@ You now know **how to embed fonts** when you **export Excel to PDF** using C#. B
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Embed Fonts When Converting Excel to PDF – Complete Guide]([{{< relref "cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui.md" >}}])
-- [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide]([{{< relref "cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step.md" >}}])
-- [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF]([{{< relref "cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook.md" >}}])
+- [How to Embed Fonts When Converting Excel to PDF – Complete Guide]([[How to Embed Fonts When Converting Excel to PDF – Complete Guide]({{< relref "cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui.md" >}})])
+- [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide]([[How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide]({{< relref "cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step.md" >}})])
+- [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF]([[How to Export PDF from Excel – Complete Guide to Save Workbook as PDF]({{< relref "cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook.md" >}})])
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
