@@ -37,7 +37,7 @@ url: /net/excel-colors-and-background-settings/save-excel-file-c-with-alternatin
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Save excel file c# with alternating row colors
+# Save Excel file with Aspose.Cells for C# – Apply alternating row colors
 
 If you need to **save excel file c#** and make the rows easier to read, this guide shows you how to import a `DataTable`, apply alternating background colors, and write the workbook to disk. You’ll see a complete, runnable example that uses only Aspose.Cells and core .NET APIs.
 
@@ -221,9 +221,9 @@ class Program
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Apply Alternating Row Colors in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/)
-- [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [How to add alternating column colors in Excel using C#](/cells/english/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/)
+- [Apply Alternating Row Colors in Excel with C# – Complete Guide]({{< relref "apply-alternating-row-colors-in-excel-with-c-complete-guide/_index.md" >}})
+- [Add background color excel – Alternating Row Styles in C#]({{< relref "add-background-color-excel-alternating-row-styles-in-c/_index.md" >}})
+- [How to add alternating column colors in Excel using C#]({{< relref "how-to-add-alternating-column-colors-in-excel-using-c/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

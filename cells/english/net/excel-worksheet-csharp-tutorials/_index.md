@@ -1,6 +1,6 @@
 ---
-title: Learn to Create and Manage Excel Worksheets with Aspose.Cells in C#
-linktitle: Excel Worksheet
+title: Worksheet Management Tutorials in C#
+linktitle: Worksheet Management
 weight: 12
 url: /net/excel-worksheet-csharp-tutorials/
 description: Aspose.Cells C# tutorials offer step-by-step instructions for manipulating Excel spreadsheets with ease and efficiency.
@@ -51,9 +51,9 @@ Accessing specific worksheets by name or index can sometimes feel like searching
 | [Delete Excel Worksheet By Index C# Tutorial]({{< relref "delete-excel-worksheet-by-index-csharp-tutorial/_index.md" >}}) | Learn how to delete an Excel worksheet by index in C# using Aspose.Cells. Follow this easy step-by-step tutorial to simplify your workbook management. |  
 | [Delete Excel Worksheet By Name C# Tutorial]({{< relref "delete-excel-worksheet-by-name-csharp-tutorial/_index.md" >}}) | Learn how to delete Excel worksheets by name using C#. This beginner-friendly tutorial guides you step-by-step with Aspose.Cells for .NET. |  
 | [Get Excel Worksheet By Name C# Tutorial]({{< relref "get-excel-worksheet-by-name-csharp-tutorial/_index.md" >}}) | Access Excel worksheets by name in C# with step-by-step guidance, using Aspose.Cells for .NET for better code efficiency. |  
-| [Create New Worksheet in C# – Complete Guide to Dynamic Array Formulas]({{< relref "create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/_index.md" >}}) | Learn how to create a new worksheet and use dynamic array formulas in C# with Aspose.Cells, step-by-step guide. |
+| [Create New Worksheet in C# – Complete Guide to Dynamic Array Formulas]({{< relref "create-new-worksheet-in-c-complete-guide-to-dynamic-array-formulas/_index.md" >}}) | Learn how to create a new worksheet and use dynamic array formulas in C# with Aspose.Cells, step-by-step guide. |
 | [Create worksheets from list – C# Excel template guide]({{< relref "create-worksheets-from-list-c-excel-template-guide/_index.md" >}}) | Learn how to create multiple worksheets from a list using an Excel template in C# with Aspose.Cells. |
-| [How to create multiple sheets in Excel using C# and Smart Markers]({{< relref "how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/_index.md" >}}) | Create multiple Excel sheets in C# using Smart Markers with Aspose.Cells, step-by-step guide. |  
+| [How to create multiple sheets in Excel using C# and Smart Markers]({{< relref "how-to-create-multiple-sheets-in-excel-using-c-and-smart-markers/_index.md" >}}) | Create multiple Excel sheets in C# using Smart Markers with Aspose.Cells, step-by-step guide. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

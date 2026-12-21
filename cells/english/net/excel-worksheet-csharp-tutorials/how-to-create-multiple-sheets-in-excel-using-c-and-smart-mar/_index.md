@@ -59,7 +59,7 @@ tags:
 - C#
 - Aspose.Cells
 - Excel automation
-title: Generate XLSX workbook with multiple sheets in Excel using C# and Aspose.Cells Smart Markers
+title: Generate Excel workbook with multiple sheets using C# and Smart Markers
 url: /net/excel-worksheet-csharp-tutorials/how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/
 ---
 
@@ -227,9 +227,9 @@ Open the file in Excel to verify that each **OrderDetail** sheet displays the co
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Master Excel Sheet Manipulation: Copy & Move Sheets Using Aspose.Cells .NET]({{< relref "/cells/english/net/worksheet-management/excel-manipulation-aspose-cells-dotnet/" >}})
-- [Create duplicated detail sheets in Excel using C#]({{< relref "/cells/english/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/" >}})
-- [Create Excel workbook programmatically using Smart Markers]({{< relref "/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/" >}})
+- [Master Excel Sheet Manipulation: Copy & Move Sheets Using Aspose.Cells .NET]({{< relref "cells/english/net/worksheet-management/excel-manipulation-aspose-cells-dotnet/_index.md" >}})
+- [Create duplicated detail sheets in Excel using C#]({{< relref "cells/english/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/_index.md" >}})
+- [Create Excel workbook programmatically using Smart Markers]({{< relref "cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

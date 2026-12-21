@@ -1,7 +1,7 @@
 ---
-title: How to Set Excel Colors and Background Settings with Aspose.Cells for .NET
-linktitle: How to Set Excel Colors and Background Settings with Aspose.Cells for .NET
-second_title: Aspose.Cells .NET Excel Processing API
+title: How to Apply Colors and Background Settings in Excel
+linktitle: How to Apply Colors and Background Settings in Excel
+second_title: Excel Processing API
 description: Discover essential Aspose.Cells for .NET tutorials on Excel colors and background settings to optimize your data presentation and enhance visual appeal.
 weight: 26
 url: /net/excel-colors-and-background-settings/
@@ -13,7 +13,7 @@ url: /net/excel-colors-and-background-settings/
 
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to Set Excel Colors and Background Settings with Aspose.Cells for .NET
+# How to Apply Colors and Background Settings in Excel
 
 ## Introduction
 
