@@ -1,0 +1,7 @@
+Title: Save excel file c# with alternating row colors
+Slug: save-excel-file-c-with-alternating-row-colors
+Category: excel-colors-and-background-settings
+ProcessedDate: 2026-12-21T03:08:58.938403
+SourceRepo: AI Search API
+Keywords: save excel file c#, apply alternating row colors, import datatable to excel, generate excel with alternating colors, how to set row background color
+PRNumber: 223
