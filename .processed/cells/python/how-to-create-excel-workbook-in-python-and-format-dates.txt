@@ -1,0 +1,7 @@
+Title: How to create Excel workbook in Python and format dates
+Slug: how-to-create-excel-workbook-in-python-and-format-dates
+Category: formatting
+ProcessedDate: 2026-12-21T03:45:37.846994
+SourceRepo: AI Search API
+Keywords: create excel workbook python, color cells based on date, save workbook as xlsx, insert dates into excel cells, format cells with mm/dd/yyyy
+PRNumber: 225
