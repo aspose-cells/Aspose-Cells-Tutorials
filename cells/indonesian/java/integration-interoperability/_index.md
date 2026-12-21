@@ -26,6 +26,9 @@ Tutorial integrasi kami menunjukkan kepada Anda cara menggabungkan Aspose.Cells 
 
 ## Tutorial yang Tersedia
 
+### [How to convert Excel to PowerPoint in C# – step‑by‑step guide](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+
+
 ### [Mengintegrasikan VBA di Excel dengan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](./aspose-cells-java-integration-vba-excel/)
 Pelajari cara mengintegrasikan VBA ke Excel menggunakan Aspose.Cells untuk Java. Panduan langkah demi langkah ini mencakup penyiapan, penerapan kode, dan pemecahan masalah.
 

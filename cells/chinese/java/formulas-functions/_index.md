@@ -103,6 +103,8 @@ Aspose.Words Java 代码教程
 学习如何在 Java 中使用 Aspose 创建包含自定义函数的 Excel 工作簿，实现高级计算功能。
 ### [在 Aspose.Cells Java 中使用 expand 函数 – 步骤指南](./use-expand-function-in-aspose-cells-java-step-by-step-guide/)
 学习如何在 Aspose.Cells for Java 中使用 expand 函数进行动态范围扩展和公式计算。
+### [使用 Java 和 Aspose.Cells 在 Excel 中使用 expand 函数](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+学习如何在 Java 中使用 Aspose.Cells 将 expand 函数应用于 Excel，实现动态数组扩展和自动填充。
 
 ## 其他资源
 

@@ -107,6 +107,8 @@ Scopri come utilizzare la funzione EXPAND di Aspose.Cells per Java per gestire i
 
 ### [Aspose.Cells imposta formula con la funzione EXPAND – guida completa Java](./aspose-cells-set-formula-with-expand-function-complete-java/)
 
+### [Come utilizzare la funzione EXPAND in Excel con Java e Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+
 ## Risorse aggiuntive
 
 - [Documentazione di Aspose.Cells per Java](https://docs.aspose.com/cells/java/)

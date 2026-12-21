@@ -102,8 +102,12 @@
 
 ### [ใช้ฟังก์ชัน expand ใน Aspose.Cells Java – คู่มือทีละขั้นตอน](./use-expand-function-in-aspose-cells-java-step-by-step-guide/)
 เรียนรู้วิธีใช้ฟังก์ชัน expand ใน Aspose.Cells สำหรับ Java อย่างละเอียดด้วยขั้นตอนที่ชัดเจน
+
 ### [Aspose.Cells ตั้งสูตรด้วยฟังก์ชัน EXPAND – คู่มือ Java ฉบับสมบูรณ์](./aspose-cells-set-formula-with-expand-function-complete-java/)
 เรียนรู้วิธีใช้ฟังก์ชัน EXPAND ใน Aspose.Cells สำหรับ Java เพื่อกำหนดสูตรและขยายช่วงข้อมูลอย่างอัตโนมัติ
+
+### [วิธีใช้ฟังก์ชัน expand ใน Excel ด้วย Java และ Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+เรียนรู้วิธีใช้ฟังก์ชัน EXPAND ใน Aspose.Cells สำหรับ Java เพื่อขยายช่วงข้อมูลใน Excel อย่างอัตโนมัติ
 
 ## แหล่งข้อมูลเพิ่มเติม
 

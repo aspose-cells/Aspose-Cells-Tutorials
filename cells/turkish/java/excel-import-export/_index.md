@@ -117,6 +117,8 @@ Aspose.Cells for Java kullanarak Excel dosyalarını Word belgelerine nasıl dö
 ### [Excel Dosyasını HTML'ye Dönüştür – Yazı Tipi Gömme ile Tam Rehber](./convert-excel-file-to-html-complete-guide-with-font-embeddin/)
 ### [Excel'i HTML'ye Aktar – Dondurulmuş Panellerle Tam Kılavuz](./export-excel-to-html-complete-guide-with-frozen-panes/)
 Aspose.Cells for Java kullanarak Excel dosyalarını dondurulmuş panellerle HTML'ye nasıl dönüştüreceğinizi adım adım öğrenin.
+### [Java ile Grid.js kullanarak Excel'i HTML'ye Aktarma](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Java'da Grid.js ile Excel dosyalarını HTML'ye dışa aktarmayı adım adım öğrenin.
 ### [JSON'dan Excel Oluşturma – Tam Adım Adım Kılavuz](./create-excel-from-json-full-step-by-step-guide/)
 Aspose.Cells for Java kullanarak JSON verilerinden Excel dosyası oluşturmayı öğrenin. Kaynak kodlu adım adım rehber.
 ### [Java ile JSON Verileri Kullanarak Excel Çalışma Kitabı Oluşturma](./how-to-create-excel-workbook-in-java-with-json-data/)
@@ -141,7 +143,7 @@ Aspose.Cells for Java kullanarak Excel grafiğini görüntü olarak dışa aktar
 Aspose.Cells for Java kullanarak Excel dosyalarını SVG formatına nasıl aktaracağınızı adım adım öğrenin. Kaynak kodlu tam rehber.
 ### [Excel'i SVG'ye Aktarma – Adım Adım Java Rehberi](./how-to-export-excel-to-svg-step-by-step-java-guide/)
 Aspose.Cells for Java kullanarak Excel dosyalarını SVG formatına nasıl dışa aktaracağınızı adım adım öğrenin. Pratik örneklerle süreci basitleştün.
-### [Excel'i SVG'ye Aktarma – Adım Adım Java Rehberi](./how-to-export-excel-to-svg-using-aspose-cells-in-java/)
+### [Aspose.Cells ile Java'da Excel'i SVG'ye Dışa Aktarma](./how-to-export-excel-to-svg-using-aspose-cells-in-java/)
 Aspose.Cells for Java kullanarak Excel dosyasını SVG formatına dışa aktarmanın adımlarını öğrenin.
 ### [Java ile Excel'den SVG Oluşturma – Adım Adım Rehber](./how-to-create-svg-from-excel-with-java-step-by-step-guide/)
 Aspose.Cells for Java kullanarak Excel dosyasından SVG oluşturmayı adım adım öğrenin.
@@ -152,7 +154,7 @@ Aspose.Cells for Java kullanarak düz OPC formatında bir Excel çalışma kitab
 ### [Excel'ten SVG'ye Dönüştürürken Yazı Tiplerini Gömme](./how-to-embed-fonts-in-svg-from-excel-to-svg-conversion/)
 Aspose.Cells for Java kullanarak Excel dosyalarını SVG'ye dönüştürürken yazı tiplerini nasıl gömeceğinizi öğrenin.
 ### [Java ile CSV'ye Aktarma – Önemli Basamakları Ayarlama ve Aralığı CSV'ye Aktarma](./how-to-export-csv-with-java-set-significant-digits-export-ra/)
-Aspose.Cells for Java kullanarak CSV'ye önemli basamakları ayarlama ve belirli bir aralığı dışa aktarmayı öğrenin. Adım adım kılavuz.
+Aspose.Cells for Java kullanarak CSV'ye önemli basamakları ayarlama ve belirli bir aralığı dışa aktarma öğrenin. Adım adım kılavuz.
 ### [Tam Yazı Tipi Gömme ile Excel'den HTML'ye Dönüştürme](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
 Aspose.Cells for Java kullanarak Excel dosyalarını tam yazı tipi gömme ile HTML'ye dönüştürmeyi öğrenin. Adım adım örnek kod.
 ### [XLSX'i PPTX'e Dönüştür – Düzenlenebilir Şekilleri Dışa Aktarma Tam Kılavuzu](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
@@ -184,7 +186,7 @@ Aspose.Cells for Java kullanarak düz OPC formatında bir Excel çalışma kitab
 ### [Excel'ten SVG'ye Dönüştürürken Yazı Tiplerini Gömme](./how-to-embed-fonts-in-svg-from-excel-to-svg-conversion/)
 Aspose.Cells for Java kullanarak Excel dosyalarını SVG'ye dönüştürürken yazı tiplerini nasıl gömeceğinizi öğrenin.
 ### [Java ile CSV'ye Aktarma – Önemli Basamakları Ayarlama ve Aralığı CSV'ye Aktarma](./how-to-export-csv-with-java-set-significant-digits-export-ra/)
-Aspose.Cells for Java kullanarak CSV'ye önemli basamakları ayarlama ve belirli bir aralığı dışa aktarmayı öğrenin. Adım adım kılavuz.
+Aspose.Cells for Java kullanarak CSV'ye önemli basamakları ayarlama ve belirli bir aralığı dışa aktarma öğrenin. Adım adım kılavuz.
 ### [Tam Yazı Tipi Gömme ile Excel'den HTML'ye Dönüştürme](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
 Aspose.Cells for Java kullanarak Excel dosyalarını tam yazı tipi gömme ile HTML'ye dönüştürmeyi öğrenin. Adım adım örnek kod.
 ### [XLSX'i PPTX'e Dönüştür – Düzenlenebilir Şekilleri Dışa Aktarma Tam Kılavuzu](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
@@ -216,7 +218,7 @@ Aspose.Cells for Java kullanarak düz OPC formatında bir Excel çalışma kitab
 ### [Excel'ten SVG'ye Dönüştürürken Yazı Tiplerini Gömme](./how-to-embed-fonts-in-svg-from-excel-to-svg-conversion/)
 Aspose.Cells for Java kullanarak Excel dosyalarını SVG'ye dönüştürürken yazı tiplerini nasıl gömeceğinizi öğrenin.
 ### [Java ile CSV'ye Aktarma – Önemli Basamakları Ayarlama ve Aralığı CSV'ye Aktarma](./how-to-export-csv-with-java-set-significant-digits-export-ra/)
-Aspose.Cells for Java kullanarak CSV'ye önemli basamakları ayarlama ve belirli bir aralığı dışa aktarmayı öğrenin. Adım adım kılavuz.
+Aspose.Cells for Java kullanarak CSV'ye önemli basamakları ayarlama ve belirli bir aralığı dışa aktarma öğrenin. Adım adım kılavuz.
 ### [Tam Yazı Tipi Gömme ile Excel'den HTML'ye Dönüştürme](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
 Aspose.Cells for Java kullanarak Excel dosyalarını tam yazı tipi gömme ile HTML'ye dönüştürmeyi öğrenin. Adım adım örnek kod.
 ### [XLSX'i PPTX'e Dönüştür – Düzenlenebilir Şekilleri Dışa Aktarma Tam Kılavuzu](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)

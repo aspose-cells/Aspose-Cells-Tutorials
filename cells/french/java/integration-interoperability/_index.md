@@ -76,6 +76,10 @@ Apprenez à convertir des classeurs Excel en présentations PowerPoint en Java, 
 
 ### [Comment enregistrer Excel au format DOCX avec Aspose.Cells en C#](./how-to-save-excel-as-docx-with-aspose-cells-in-c/)
 Apprenez à convertir un classeur Excel en document Word (DOCX) à l'aide d'Aspose.Cells pour C#.
+
+### [Comment convertir Excel en PowerPoint en C# – guide étape par étape](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+Apprenez à convertir des classeurs Excel en présentations PowerPoint en C# avec un guide complet étape par étape.
+
 ### [Comment enregistrer Excel au format DOCX avec Aspose.Cells en Java](./save-excel-as-docx-with-aspose-cells-in-java/)
 Apprenez à convertir un classeur Excel en document Word (DOCX) à l'aide d'Aspose.Cells pour Java.
 ### [Comment copier une plage depuis Excel et l'exporter vers PowerPoint avec Java](./how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)

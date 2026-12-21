@@ -98,6 +98,9 @@
 ### [Χρησιμοποιήστε τη λειτουργία expand στο Aspose.Cells Java – οδηγός βήμα προς βήμα](./use-expand-function-in-aspose-cells-java-step-by-step-guide/)
 Μάθετε πώς να χρησιμοποιήσετε τη λειτουργία expand στο Aspose.Cells για Java για δυναμική επέκταση περιοχών κελιών.
 
+### [Πώς να χρησιμοποιήσετε τη λειτουργία expand στο Excel με Java και Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+Μάθετε πώς να εφαρμόζετε τη λειτουργία EXPAND σε φύλλα εργασίας Excel χρησιμοποιώντας το Aspose.Cells για Java.
+
 ### [Πώς να χρησιμοποιήσετε το wrapcols για να μετατρέψετε μια λίστα σε πολλαπλές στήλες σε Java](./how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 Μάθετε πώς να χρησιμοποιήσετε τη λειτουργία WRAPCOLS στο Aspose.Cells για Java ώστε να μετατρέψετε λίστες σε πολλαπλές στήλες.
 

@@ -14,7 +14,7 @@ url: "/java/integration-interoperability/"
 
 # Aspose.Cells Integration Tutorials for Java Applications
 
-Our integration tutorials show you how to combine Aspose.Cells with other systems to create comprehensive document processing solutions in Java. These step-by-step guides demonstrate integration with other Aspose products, third-party Java libraries, and external services. Each tutorial includes practical Java code examples for implementing cross-format workflows and data exchange between different document types, helping you build connected applications that leverage the full power of Aspose's document processing ecosystem.
+Our integration tutorials show you how to combine Aspose.Cells with other systems to create comprehensive document processing solutions in Java. These step-by-step guides demonstrate integration with other Aspose products, third‑party Java libraries, and external services. Each tutorial includes practical Java code examples for implementing cross‑format workflows and data exchange between different document types, helping you build connected applications that leverage the full power of Aspose's document processing ecosystem.
 
 ## What You'll Learn
 
@@ -104,6 +104,9 @@ Learn how to convert Excel workbooks to PowerPoint presentations using Aspose.Ce
 
 ### [How to enable GridJS in a Java Excel workflow and serve files for the web](./how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/)
 Learn how to integrate GridJS into a Java Excel workflow and serve the generated files via a web interface.
+
+### [How to convert Excel to PowerPoint in C# – step‑by‑step guide](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+Learn how to convert Excel workbooks to PowerPoint presentations using Aspose.Cells for C#, with step‑by‑step code examples.
 
 ## Additional Resources
 

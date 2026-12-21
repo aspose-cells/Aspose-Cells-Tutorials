@@ -76,22 +76,29 @@ Hướng dẫn chi tiết cách chuyển đổi dữ liệu JSON thành tệp Ex
 Tìm hiểu cách triển khai xác thực dữ liệu nhập Excel bằng Aspose.Cells for Java với hướng dẫn từng bước toàn diện này. Đảm bảo độ chính xác của dữ liệu và nâng cao trải nghiệm người dùng. 
 ### [Xuất Excel sang HTML Java](./export-excel-to-html-java/)
 Tìm hiểu cách xuất Excel sang HTML trong Java bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn từng bước này với mã nguồn để chuyển đổi liền mạch các tệp Excel của bạn sang HTML một cách dễ dàng.
-### [Cách xuất CSV với Java – Đặt chữ số có ý nghĩa và xuất phạm vi sang CSV](./how-to-export-csv-with-java-set-significant-digits-export-ra/)
-Hướng dẫn chi tiết cách xuất dữ liệu sang CSV trong Java, thiết lập chữ số có nghĩa và chỉ định phạm vi xuất.
-### [Cách tạo PDF từ Workbook – Hướng dẫn Java đầy đủ](./how-to-create-pdf-from-a-workbook-complete-java-guide/)
-Tìm hiểu cách tạo PDF từ Workbook bằng Aspose.Cells for Java. Hướng dẫn chi tiết với mã nguồn để chuyển đổi nhanh chóng và chính xác.
-### [Cách lưu workbook dưới dạng PDF với độ chính xác số trong Java](./how-to-save-workbook-as-pdf-with-numeric-precision-in-java/)
-Tìm hiểu cách lưu workbook dưới dạng PDF trong Java với độ chính xác số cao bằng Aspose.Cells. Hướng dẫn chi tiết với mã nguồn.
-### [Chuyển đổi XLSX sang PPTX – Hướng dẫn toàn diện xuất các hình dạng có thể chỉnh sửa](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
 
-### [Cách xuất Excel sang PPTX với các hình dạng có thể chỉnh sửa](./how-to-export-excel-to-pptx-with-editable-shapes/)
-Hướng dẫn chi tiết cách xuất tệp Excel sang PPTX với các hình dạng có thể chỉnh sửa bằng Aspose.Cells cho Java.
+### [Xuất Excel sang HTML với Grid.js trong Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Hướng dẫn chi tiết cách xuất dữ liệu Excel sang HTML sử dụng Grid.js trong Java bằng Aspose.Cells.
+
+### [Cách xuất Excel sang HTML – Hướng dẫn đầy đủ với các ô cố định](./export-excel-to-html-complete-guide-with-frozen-panes/)
+Tìm hiểu cách xuất tệp Excel sang HTML với các ô cố định bằng Aspose.Cells for Java. Hướng dẫn chi tiết kèm mã nguồn.
+
+### [Tạo Excel từ JSON – Hướng dẫn chi tiết từng bước](./create-excel-from-json-full-step-by-step-guide/)
+Tìm hiểu cách tạo tệp Excel từ dữ liệu JSON bằng Aspose.Cells for Java. Hướng dẫn chi tiết với mã nguồn để chuyển đổi nhanh chóng.
+### [Cách tạo workbook Excel trong Java với dữ liệu JSON](./how-to-create-excel-workbook-in-java-with-json-data/)
+Hướng dẫn chi tiết cách tạo workbook Excel từ dữ liệu JSON trong Java bằng Aspose.Cells, kèm ví dụ mã nguồn thực tế.
+### [Màu cột xen kẽ trong Excel – Nhập DataTable có định dạng](./alternating-column-colors-in-excel-import-datatable-with-for/)
+Tìm hiểu cách áp dụng màu cột xen kẽ khi nhập DataTable vào Excel bằng Aspose.Cells for Java, kèm định dạng chi tiết.
+### [Cách nhúng phông chữ vào SVG từ Excel – Hướng dẫn Java đầy đủ](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
+Tìm hiểu cách nhúng phông chữ vào tệp SVG từ Excel bằng Aspose.Cells for Java. Hướng dẫn chi tiết với mã nguồn để thực hiện dễ dàng.
+### [Nhúng phông chữ trong HTML – Chuyển Excel sang HTML & Lưu Workbook](./embed-fonts-in-html-convert-excel-to-html-save-workbook/)
+Tìm hiểu cách nhúng phông chữ khi chuyển đổi tệp Excel sang HTML và lưu workbook bằng Aspose.Cells for Java.
+
+### [Cách nhúng phông chữ khi lưu Excel dưới dạng HTML – hướng dẫn đầy đủ](./how-to-embed-fonts-when-saving-excel-as-html-complete-guide/)
+Hướng dẫn chi tiết cách nhúng phông chữ vào tệp HTML khi lưu workbook Excel bằng Aspose.Cells cho Java.
 
 ### [Chuyển đổi Excel sang PPTX: Hướng dẫn Java toàn diện](./convert-excel-to-pptx-complete-java-guide/)
 Tìm hiểu cách chuyển đổi tệp Excel sang PPTX trong Java bằng Aspose.Cells, kèm ví dụ mã nguồn chi tiết và hướng dẫn từng bước.
-
-### [Chuyển đổi xlsx sang pptx với Aspose.Cells – hướng dẫn Java toàn diện](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
-Hướng dẫn chi tiết cách chuyển đổi tệp xlsx sang pptx trong Java bằng Aspose.Cells, kèm ví dụ mã nguồn thực tế.
 
 ### [Xuất biểu đồ dưới dạng hình ảnh – Hướng dẫn toàn diện chuyển đổi Excel sang Word](./export-chart-as-image-complete-guide-to-convert-excel-to-wor/)
 Hướng dẫn chi tiết cách xuất biểu đồ Excel thành hình ảnh và chèn vào tài liệu Word bằng Aspose.Cells for Java.
@@ -128,6 +135,30 @@ Hướng dẫn chi tiết cách nhúng phông chữ vào tệp HTML khi lưu wor
 
 ### [Chuyển đổi Excel sang PPTX: Hướng dẫn Java toàn diện](./convert-excel-to-pptx-complete-java-guide/)
 Tìm hiểu cách chuyển đổi tệp Excel sang PPTX trong Java bằng Aspose.Cells, kèm ví dụ mã nguồn chi tiết và hướng dẫn từng bước.
+
+### [Xuất biểu đồ dưới dạng hình ảnh – Hướng dẫn toàn diện chuyển đổi Excel sang Word](./export-chart-as-image-complete-guide-to-convert-excel-to-wor/)
+Hướng dẫn chi tiết cách xuất biểu đồ Excel thành hình ảnh và chèn vào tài liệu Word bằng Aspose.Cells for Java.
+
+### [Cách xuất Excel sang SVG – Hướng dẫn Java từng bước](./how-to-export-excel-to-svg-step-by-step-java-guide/)
+Tìm hiểu cách xuất dữ liệu Excel sang định dạng SVG bằng Aspose.Cells for Java với hướng dẫn chi tiết và mã nguồn mẫu.
+
+### [Cách nhúng phông chữ khi chuyển đổi Excel sang HTML – Hướng dẫn toàn diện](./how-to-embed-fonts-when-converting-excel-to-html-complete-gu/)
+Tìm hiểu cách nhúng phông chữ vào tệp HTML khi chuyển đổi Excel bằng Aspose.Cells for Java, kèm ví dụ mã nguồn chi tiết.
+
+### [Tạo tệp FlatOPC từ workbook Excel – Hướng dẫn từng bước](./create-flatopc-file-from-excel-workbook-step-by-step-guide/)
+Tìm hiểu cách tạo tệp FlatOPC từ workbook Excel bằng Aspose.Cells for Java qua hướng dẫn chi tiết và mã nguồn mẫu.
+### [Xuất JSON sang Excel bằng Java – Hướng dẫn chi tiết từng bước](./export-json-to-excel-with-java-complete-step-by-step-guide/)
+Tìm hiểu cách chuyển đổi dữ liệu JSON sang tệp Excel bằng Aspose.Cells for Java. Hướng dẫn chi tiết với mã nguồn để thực hiện dễ dàng.
+### [Chuyển đổi xlsx sang PPTX – Hướng dẫn toàn diện xuất các hình dạng có thể chỉnh sửa](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
+
+### [Cách xuất Excel sang PPTX với các hình dạng có thể chỉnh sửa](./how-to-export-excel-to-pptx-with-editable-shapes/)
+Hướng dẫn chi tiết cách xuất tệp Excel sang PPTX với các hình dạng có thể chỉnh sửa bằng Aspose.Cells cho Java.
+
+### [Chuyển đổi Excel sang PPTX: Hướng dẫn Java toàn diện](./convert-excel-to-pptx-complete-java-guide/)
+Tìm hiểu cách chuyển đổi tệp Excel sang PPTX trong Java bằng Aspose.Cells, kèm ví dụ mã nguồn chi tiết và hướng dẫn từng bước.
+
+### [Chuyển đổi xlsx sang pptx với Aspose.Cells – hướng dẫn Java toàn diện](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tệp xlsx sang pptx trong Java bằng Aspose.Cells, kèm ví dụ mã nguồn thực tế.
 
 ### [Xuất biểu đồ dưới dạng hình ảnh – Hướng dẫn toàn diện chuyển đổi Excel sang Word](./export-chart-as-image-complete-guide-to-convert-excel-to-wor/)
 Hướng dẫn chi tiết cách xuất biểu đồ Excel thành hình ảnh và chèn vào tài liệu Word bằng Aspose.Cells for Java.

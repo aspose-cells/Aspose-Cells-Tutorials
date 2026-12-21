@@ -99,6 +99,9 @@ Erfahren Sie, wie Sie Diagramme aus Excel-Arbeitsblättern in DOCX-Dokumente exp
 ### [So aktivieren Sie GridJS in einem Java-Excel-Workflow und stellen Dateien für das Web bereit](./how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/)
 Erfahren Sie, wie Sie GridJS in einem Java-Excel-Workflow integrieren und die erzeugten Dateien über das Web bereitstellen.
 
+### [Wie man Excel in PowerPoint in C# konvertiert – Schritt‑für‑Schritt‑Anleitung](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+Erfahren Sie, wie Sie Excel-Dateien in PowerPoint-Präsentationen mit C# und Aspose.Cells konvertieren, inklusive Code‑Beispielen und Tipps.
+
 ## Weitere Ressourcen
 
 - [Aspose.Cells für Java-Dokumentation](https://docs.aspose.com/cells/java/)

@@ -108,6 +108,9 @@ Ismerje meg, hogyan alkalmazhatja az Expand függvényt az Aspose.Cells for Java
 ### [Aspose.Cells képlet beállítása EXPAND függvénnyel – teljes Java útmutató](./aspose-cells-set-formula-with-expand-function-complete-java/)
 Ismerje meg, hogyan állíthat be képleteket az EXPAND függvénnyel az Aspose.Cells for Java használatával.
 
+### [Hogyan használjuk az EXPAND függvényt Excelben Java-val és Aspose.Cells-szel](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+Ismerje meg, hogyan alkalmazhatja az EXPAND függvényt Excelben Java és Aspose.Cells segítségével a dinamikus adatbővítéshez.
+
 ## További források
 
 - [Aspose.Cells Java-dokumentációhoz](https://docs.aspose.com/cells/java/)

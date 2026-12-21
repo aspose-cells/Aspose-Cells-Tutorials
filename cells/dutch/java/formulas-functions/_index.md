@@ -96,7 +96,12 @@ Leer hoe u de cotangensfunctie in Excel gebruikt en implementeert met Aspose.Cel
 ### [Unieke waarden sorteren in Excel – Complete Java-gids voor het instellen van matrixformules](./sort-unique-values-excel-complete-java-guide-to-set-array-fo/)
 ### [Hoe Aspose te gebruiken in Java – maak Excel-werkmap met nieuwe functies](./how-to-use-aspose-in-java-create-excel-workbook-with-new-fun/)
 ### [Gebruik de expand-functie in Aspose.Cells Java – stapsgewijze handleiding](./use-expand-function-in-aspose-cells-java-step-by-step-guide/)
+Leer hoe u de EXPAND-functie in Aspose.Cells voor Java toepast om dynamische gegevensreeksen te beheren, inclusief codevoorbeelden en configuratie.
+
 ### [Aspose.Cells formule instellen met EXPAND-functie – volledige Java-gids](./aspose-cells-set-formula-with-expand-function-complete-java/)
+
+### [Hoe de expand-functie te gebruiken in Excel met Java en Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+Leer hoe u de EXPAND-functie in Excel kunt toepassen via Java met Aspose.Cells, inclusief voorbeeldcode en configuratie.
 
 ## Aanvullende bronnen
 

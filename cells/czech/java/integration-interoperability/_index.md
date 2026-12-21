@@ -104,6 +104,9 @@ Naučte se pomocí Aspose.Cells a Aspose.Slides v Javě exportovat tvary z Excel
 ### [Jak povolit GridJS v Java Excel workflow a poskytovat soubory pro web](./how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/)
 Naučte se, jak v Java workflow s Aspose.Cells integrovat GridJS a servírovat Excel soubory jako webové aplikace.
 
+### [Jak převést Excel do PowerPointu v C# – krok za krokem](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+Naučte se krok za krokem převádět soubory Excel do PowerPointu pomocí Aspose.Cells v C#.
+
 ## Další zdroje
 
 - [Dokumentace k Aspose.Cells pro Javu](https://docs.aspose.com/cells/java/)

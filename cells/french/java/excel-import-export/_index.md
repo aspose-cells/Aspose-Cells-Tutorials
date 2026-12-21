@@ -90,6 +90,10 @@ Découvrez comment implémenter la validation des données d'importation Excel a
 
 ### [Exporter Excel vers HTML Java](./export-excel-to-html-java/)
 Apprenez à exporter des fichiers Excel au format HTML en Java avec Aspose.Cells pour Java. Suivez ce guide étape par étape avec code source pour convertir facilement vos fichiers Excel au format HTML.
+
+### [Comment exporter Excel en HTML avec Grid.js en Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Apprenez à exporter des fichiers Excel au format HTML en utilisant Grid.js avec Java, guide étape par étape avec exemples de code.
+
 ### [Convertir XLSX en PPTX – Guide complet pour exporter des formes éditables](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
 Apprenez à convertir des fichiers XLSX en PPTX et à exporter des formes éditables avec Aspose.Cells et Aspose.Slides pour Java.
 ### [Comment exporter Excel vers PPTX avec des formes éditables](./how-to-export-excel-to-pptx-with-editable-shapes/)

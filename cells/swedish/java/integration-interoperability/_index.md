@@ -90,6 +90,7 @@ Lär dig hur du konverterar en Excel-fil till DOCX-format med Aspose.Cells i C#.
 Lär dig hur du konverterar en Excel-fil till DOCX-format med Aspose.Cells för Java.
 
 ### [Hur man kopierar ett område från Excel och exporterar det till PowerPoint med Java](./how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+
 ### [Konvertera Excel till PowerPoint med Aspose.Cells i Java](./convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 Lär dig hur du konverterar Excel-filer till PowerPoint-presentationer med Aspose.Cells för Java.
 
@@ -109,6 +110,8 @@ Lär dig hur du med Aspose.Cells för Java exporterar former från Excel till Po
 
 ### [Hur du aktiverar GridJS i ett Java Excel‑arbetsflöde och levererar filer för webben](./how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/)
 Lär dig hur du integrerar GridJS i ett Java‑Excel‑arbetsflöde och serverar filer via webben.
+
+### [Hur man konverterar Excel till PowerPoint i C# – steg‑för‑steg‑guide](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
 
 ## Ytterligare resurser
 

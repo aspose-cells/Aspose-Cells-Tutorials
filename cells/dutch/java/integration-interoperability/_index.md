@@ -74,6 +74,8 @@ Leer hoe u met Aspose.Cells voor Java een vorm uit een Excel‑werkblad exportee
 Leer hoe u Excel-bestanden naar PowerPoint‑presentaties converteert met Aspose.Cells voor Java in een volledige stap‑voor‑stap gids.
 ### [Hoe Excel als DOCX op te slaan met Aspose.Cells in C#](./how-to-save-excel-as-docx-with-aspose-cells-in-c/)
 Leer hoe u een Excel-werkmap opslaat als DOCX-bestand met Aspose.Cells in C#.
+### [Hoe Excel naar PowerPoint converteren in C# – stapsgewijze handleiding](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+Leer hoe u Excel‑bestanden omzet naar PowerPoint‑presentaties met Aspose.Cells voor C#, inclusief voorbeeldcode.
 ### [Hoe Excel als DOCX op te slaan met Aspose.Cells in Java](./save-excel-as-docx-with-aspose-cells-in-java/)
 Leer hoe u een Excel-werkmap opslaat als DOCX-bestand met Aspose.Cells voor Java.
 ### [Hoe bereik uit Excel kopiëren en exporteren naar PowerPoint met Java: een stapsgewijze handleiding](./how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
@@ -88,7 +90,7 @@ Leer hoe u de WRAPCOLS‑functie in Java gebruikt om matrices om te zetten met A
 ### [Hoe lettertypen inbedden bij het converteren van Excel naar PDF met Java](./how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 Leer hoe u lettertypen insluit bij het converteren van Excel naar PDF met Aspose.Cells voor Java.
 ### [Excel naar PPTX: volledige Java-gids voor het exporteren van bewerkbare vormen](./excel-to-pptx-complete-java-guide-to-export-editable-shapes/)
-Leer hoe u Excel-gegevens exporteert naar PPTX met bewerkbare vormen via Aspose.Cells voor Java. Deze gids bevat stap‑voor‑stap codevoorbeelden.
+Leer hoe u Excel‑gegevens exporteert naar PPTX met bewerkbare vormen via Aspose.Cells voor Java. Deze gids bevat stap‑voor‑stap codevoorbeelden.
 ### [Hoe een grafiek exporteren naar docx vanuit Excel met Aspose.Cells voor Java](./how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
 Leer hoe u een grafiek uit een Excel-werkmap exporteert naar een DOCX-document met Aspose.Cells voor Java.
 

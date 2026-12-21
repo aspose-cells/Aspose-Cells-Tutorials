@@ -89,6 +89,9 @@
 
 ### [将 Excel 导出为 HTML Java](./export-excel-to-html-java/)
 学习如何使用 Aspose.Cells for Java 将 Excel 文件导出为 HTML。按照本指南（包含源代码）一步步操作，轻松将 Excel 文件无缝转换为 HTML。
+### [使用 Grid.js 在 Java 中将 Excel 导出为 HTML](./how-to-export-excel-to-html-with-grid-js-in-java/)
+学习如何使用 Grid.js 在 Java 环境中将 Excel 文件导出为 HTML，包含完整代码示例。
+
 ### [将 XLSX 转换为 PPTX – 导出可编辑形状的完整指南](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
 学习如何使用 Aspose.Cells for Java 将 XLSX 文件转换为 PPTX，并导出可编辑形状，实现跨文档的图形保留。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
@@ -102,55 +105,31 @@
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
 学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 ### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
-### [使用 Aspose.Cells 将 Excel 导出为 PPTX 并保留可编辑形状](./how-to-export-excel-to-pptx-with-editable-shapes/)
-学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX，并保留可编辑的形状，便于后续编辑。
+学习使用 Aspose.Cells for Java 将 Excel 导出为 PPTX 并保留可编辑的形状，便于后续编辑。
 
 ### [使用 Aspose.Cells 将 xlsx 转换为 pptx – 完整 Java 指南](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
 学习使用 Aspose.Cells for Java 将 XLSX 文件完整转换为 PPTX，保留可编辑形状的完整步骤指南。
@@ -189,6 +168,60 @@
 学习如何使用 Aspose.Cells for Java 轻松将 Excel 文件导出为 PDF。我们的分步指南简化了整个流程。立即开始转换！
 ### [如何从工作簿创建 PDF – 完整 Java 指南](./how-to-create-pdf-from-a-workbook-complete-java-guide/)
 学习如何使用 Aspose.Cells for Java 将工作簿导出为 PDF。完整指南包含示例代码，帮助您轻松实现 PDF 转换。
+### [将 Excel 转换为 PDF – 使用 Aspose.Cells 的完整 Java 指南](./convert-excel-to-pdf-complete-java-guide-with-aspose-cells/)
+学习如何使用 Aspose.Cells for Java 将 Excel 文件完整转换为 PDF，提供详细代码示例和分步指南。
+
+### [使用 Java 将 Excel 转换为 PDF/A – 完整分步指南](./convert-excel-to-pdf-a-with-java-complete-step-by-step-guide/)
+学习如何使用 Aspose.Cells for Java 将 Excel 文件转换为 PDF/A 格式。提供完整代码示例和分步指南，帮助实现合规文档输出。
+
+### [将 Excel 导出为 XML Java](./export-excel-to-xml-java/)
+学习如何使用 Aspose.Cells for Java 将 Excel 导出为 XML。本指南包含源代码，可帮助您实现无缝数据转换。
+
+### [从 Excel 导入数据](./data-import-from-excel/)
+学习如何使用 Aspose.Cells for Java 从 Excel 导入数据。本指南包含无缝数据检索的源代码。
+
+### [如何在 Java 中将列表导入 Excel 并设置列样式](./how-to-import-list-to-excel-and-style-columns-in-java/)
+学习使用 Aspose.Cells for Java 将列表数据导入 Excel 并自定义列样式的完整步骤。
+
+### [将 Excel 导出为 JSON](./export-excel-to-json/)
+学习如何使用 Aspose.Cells for Java 将 Excel 数据导出为 JSON。请按照本指南（包含源代码）进行操作，实现无缝转换。
+
+### [使用 Java 将 JSON 导出为 Excel – 完整分步指南](./export-json-to-excel-with-java-complete-step-by-step-guide/)
+学习如何使用 Aspose.Cells for Java 将 JSON 数据导出为 Excel 文件。包含完整示例代码，帮助您实现无缝转换。
+
+### [使用 Aspose.Cells for Java 将 JSON 导出为 Excel](./export-json-to-excel-with-aspose-cells-in-java/)
+学习如何使用 Aspose.Cells for Java 将 JSON 数据转换并导出为 Excel 文件，提供完整示例代码。
+
+### [从 JSON 创建 Excel – 完整 Java 指南（使用 Aspose.Cells）](./create-excel-from-json-full-java-guide-with-aspose-cells/)
+学习如何使用 Aspose.Cells for Java 将 JSON 数据转换为 Excel 文件，提供完整示例代码，帮助您实现高效数据导出。
+
+### [使用 Aspose Cells 将 JSON 插入 Excel – 完整 Java 指南](./insert-json-into-excel-with-aspose-cells-full-java-guide/)
+学习如何使用 Aspose.Cells for Java 将 JSON 数据插入 Excel 文件。包含完整示例代码，帮助实现无缝转换。
+
+### [Excel 导入数据验证](./excel-import-data-validation/)
+通过本指南，学习如何使用 Aspose.Cells for Java 实现 Excel 导入数据验证。确保数据准确性并提升用户体验。
+
+### [使用 Java 将 Excel 导出为 TXT 并控制小数精度](./how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/)
+学习如何使用 Aspose.Cells 将 Excel 导出为 TXT 文件，并精确控制小数位数，实现高质量文本输出。
+
+### [使用 Java 将工作表精确导出为 CSV](./how-to-export-worksheet-to-csv-with-precision-in-java/)
+学习如何使用 Aspose.Cells for Java 将工作表导出为 CSV，并设置有效数字以确保精度。
+
+### [使用 Aspose.Cells for Java 将工作簿保存为 CSV – 步骤指南](./save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+学习使用 Aspose.Cells for Java 将工作簿保存为 CSV，提供完整的分步代码示例，帮助实现高效导出。
+
+### [将工作簿保存为 CSV – 完整 Java 指南（导出 Excel 为 CSV）](./save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
+学习使用 Aspose.Cells for Java 将工作簿保存为 CSV。完整 Java 指南，提供详细代码示例，帮助您轻松实现 CSV 导出。
+
+### [如何在 Java 中将工作簿保存为 CSV 并精确数值格式](./how-to-save-workbook-as-csv-with-precise-numeric-formatting/)
+学习使用 Aspose.Cells for Java 将工作簿保存为 CSV，并设置精确的数值格式，确保导出数据的准确性。
+
+### [将 Excel 导出为 PDF](./exporting-excel-to-pdf/)
+学习如何使用 Aspose.Cells for Java 轻松将 Excel 文件导出为 PDF。我们的分步指南简化了整个流程。立即开始转换！
+
+### [如何从工作簿创建 PDF – 完整 Java 指南](./how-to-create-pdf-from-a-workbook-complete-java-guide/)
+学习如何使用 Aspose.Cells for Java 将工作簿导出为 PDF。完整指南包含示例代码，帮助您轻松实现 PDF 转换。
+
 ### [将 Excel 转换为 PDF – 使用 Aspose.Cells 的完整 Java 指南](./convert-excel-to-pdf-complete-java-guide-with-aspose-cells/)
 学习如何使用 Aspose.Cells for Java 将 Excel 文件完整转换为 PDF，提供详细代码示例和分步指南。
 

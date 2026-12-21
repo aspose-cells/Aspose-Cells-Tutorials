@@ -70,6 +70,9 @@
 
 ### [Экспорт Excel в HTML Java](./export-excel-to-html-java/)
 Узнайте, как экспортировать Excel в HTML в Java с помощью Aspose.Cells для Java. Следуйте этому пошаговому руководству с исходным кодом, чтобы легко и без усилий преобразовать файлы Excel в HTML.
+### [Как экспортировать Excel в HTML с Grid.js на Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Узнайте, как экспортировать файлы Excel в HTML с использованием Grid.js в Java, следуя пошаговому руководству с примером кода.
+
 ### [Создание Excel из JSON – Полное руководство Java с Aspose.Cells](./create-excel-from-json-full-java-guide-with-aspose-cells/)
 Узнайте, как создать файл Excel из JSON с помощью Aspose.Cells для Java. Пошаговое руководство с примером кода.
 ### [Как создать рабочую книгу Excel в Java с данными JSON](./how-to-create-excel-workbook-in-java-with-json-data/)
@@ -202,11 +205,11 @@
 ### [Как экспортировать Excel в TXT с ограниченным количеством значимых цифр, используя Java](./how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 Узнайте, как экспортировать данные в TXT с ограничением значимых цифр, используя Aspose.Cells для Java.
 ### [Экспорт Excel в TXT с Java — Полное пошаговое руководство](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
-Узнайте, как экспортировать данные из Excel в формат TXT с помощью Aspose.Cells для Java. Пошаговое руководство с примерами кода.
+Узнайте, как экспортировать данные из Excel в формат TXT с помощью Aspose.Cells для Java. Пошаговое руководство с примером кода.
 ### [Как экспортировать Excel в TXT с помощью Aspose.Cells и контролировать точность десятичных знаков](./how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/)
 Узнайте, как экспортировать данные Excel в формат TXT, управляя точностью десятичных знаков с помощью Aspose.Cells.
 ### [Как экспортировать txt из Excel с помощью Java и Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
-Узнайте, как экспортировать данные из Excel в формат TXT, используя Java и Aspose.Cells.
+Узнайте, как экспортировать данные в TXT из Excel с помощью Java и Aspose.Cells.
 ### [Экспорт Excel в PowerPoint с Java](./how-to-export-excel-to-powerpoint-with-java/)
 Узнайте, как экспортировать данные Excel в презентацию PowerPoint с помощью Aspose.Cells for Java. Пошаговое руководство с примером кода.
 ### [Как экспортировать лист Excel в PowerPoint с помощью Aspose.Cells в Java](./how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)

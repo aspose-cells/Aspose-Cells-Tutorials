@@ -316,25 +316,13 @@ Lär dig hur du exporterar Excel-filer till SVG-format med Aspose.Cells för Jav
 Lär dig hur du exporterar Excel-filer till SVG med Aspose.Cells för Java. Steg‑för‑steg‑guide med kodexempel för vektorbaserad konvertering.
 ### [Exportera Excel till SVG – Steg‑för‑steg Java‑guide](./how-to-export-excel-to-svg-step-by-step-java-guide/)
 Lär dig hur du exporterar Excel-filer till SVG-format med Aspose.Cells för Java i en detaljerad steg‑för‑steg‑guide.
-### [Exportera Excel till SVG – Komplett Java‑guide](./how-to-export-excel-to-svg-complete-java-guide/)
-Lär dig hur du exporterar Excel-filer till SVG med Aspose.Cells för Java. Steg‑för‑steg‑guide med kodexempel för vektorbaserad konvertering.
-### [Exportera Excel till SVG – Steg‑för‑steg Java‑guide](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Lär dig hur du exporterar Excel-filer till SVG-format med Aspose.Cells för Java i en detaljerad steg‑för‑steg‑guide.
-
-### [Exportera Excel till TXT med begränsade signifikanta siffror i Java](./how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-Lär dig hur du exporterar Excel till TXT med begränsade signifikanta siffror i Java.
-### [Exportera Excel till TXT med Java – Komplett steg‑för‑steg‑guide](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
-Lär dig hur du exporterar Excel-data till TXT-format med Java i en detaljerad steg‑för‑steg‑guide.
-### [Hur du exporterar txt från Excel med Java och Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
-Lär dig hur du exporterar txt-filer från Excel med Java och Aspose.Cells i en steg‑för‑steg‑guide.
-### [Exportera Excel till SVG – Komplett Java‑guide](./how-to-export-excel-to-svg-complete-java-guide/)
-Lär dig hur du exporterar Excel-filer till SVG med Aspose.Cells för Java. Steg‑för‑steg‑guide med kodexempel för vektorbaserad konvertering.
-
-### [Hur man exporterar Excel till SVG med Aspose.Cells i Java](./how-to-export-excel-to-svg-using-aspose-cells-in-java/)
-Lär dig hur du exporterar Excel-filer till SVG med Aspose.Cells i Java.
 
 ### [Exportera Excel till HTML – Komplett guide med frysta rutor](./export-excel-to-html-complete-guide-with-frozen-panes/)
 Lär dig hur du exporterar Excel till HTML med frysta rutor för bättre läsbarhet i Aspose.Cells för Java. Steg‑för‑steg‑guide med kodexempel.
+
+### [Exportera Excel till HTML med Grid.js i Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Lär dig hur du använder Grid.js för att exportera Excel-filer till HTML i Java med steg‑för‑steg‑kodexempel.
+
 ### [Skapa Excel från JSON – Fullständig steg‑för‑steg‑guide](./create-excel-from-json-full-step-by-step-guide/)
 Lär dig hur du skapar en Excel-fil från JSON med Aspose.Cells för Java i en komplett steg‑för‑steg‑guide.
 ### [Alternerande kolumnfärger i Excel – Importera DataTable med formatering](./alternating-column-colors-in-excel-import-datatable-with-for/)

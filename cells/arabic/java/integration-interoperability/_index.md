@@ -104,6 +104,8 @@
 
 ### [كيفية تمكين GridJS في سير عمل Excel باستخدام Java وتقديم الملفات للويب](./how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/)
 
+### [كيفية تحويل Excel إلى PowerPoint في C# – دليل خطوة بخطوة](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+
 ## موارد إضافية
 
 - [توثيق Aspose.Cells لـ Java](https://docs.aspose.com/cells/java/)

@@ -73,6 +73,8 @@
 ### [แปลง Excel ไปเป็น PowerPoint – คู่มือเต็มสำหรับ Java](./convert-excel-to-powerpoint-complete-java-guide/)
 เรียนรู้วิธีแปลงไฟล์ Excel ไปเป็นงานนำเสนอ PowerPoint อย่างเต็มรูปแบบด้วย Aspose.Cells สำหรับ Java
 
+### [วิธีแปลง Excel เป็น PowerPoint ใน C# – คู่มือขั้นตอนต่อขั้นตอน](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+
 ### [วิธีส่งออกแผนภูมิจาก Excel ไปยัง Word – คู่มือ Java](./how-to-export-charts-from-excel-to-word-java-guide/)
 เรียนรู้วิธีแปลงและส่งออกแผนภูมิจากไฟล์ Excel ไปยังเอกสาร Word ด้วย Aspose.Cells สำหรับ Java อย่างละเอียด
 

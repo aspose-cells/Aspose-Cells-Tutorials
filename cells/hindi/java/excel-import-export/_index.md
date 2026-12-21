@@ -58,7 +58,7 @@ Aspose.Cells for Java का उपयोग करके Excel को PowerPoin
 इस विस्तृत चरण‑दर‑स्तर मार्गदर्शिका के साथ Java के लिए Aspose.Cells का उपयोग करके Excel आयात डेटा सत्यापन को लागू करना सीखें। डेटा सटीकता सुनिश्चित करें और उपयोगकर्ता अनुभव को बेहतर बनाएँ। 
 ### [एक्सेल को HTML जावा में निर्यात करें](./export-excel-to-html-java/)
 जावा के लिए Aspose.Cells का उपयोग करके जावा में Excel को HTML में निर्यात करना सीखें। अपनी Excel फ़ाइलों को आसानी से HTML में बदलने के लिए स्रोत कोड के साथ इस चरण‑दर‑स्तर मार्गदर्शिका का पालन करें।
-### [Excel को HTML में सहेजते समय फ़ॉन्ट एम्बेड कैसे करें – पूर्ण गाइड](./how-to-embed-fonts-when-saving-excel-as-html-complete-guide/)
+### [HTML में फ़ॉन्ट एम्बेड करने के साथ Excel को HTML में सहेजते समय फ़ॉन्ट एम्बेड कैसे करें – पूर्ण गाइड](./how-to-embed-fonts-when-saving-excel-as-html-complete-guide/)
 जावा के लिए Aspose.Cells का उपयोग करके Excel को HTML में सहेजते समय फ़ॉन्ट एम्बेड करने की पूर्ण गाइड।
 
 ### [Aspose.Cells के साथ जावा में Excel शीट को PowerPoint में निर्यात कैसे करें](./how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
@@ -145,7 +145,7 @@ Aspose.Cells for Java का उपयोग करके Excel सेल्स 
 Aspose.Cells for Java का उपयोग करके Excel वर्कशीट्स को TSV फ़ॉर्मेट में निर्यात करना सीखें। चरण‑दर‑स्टप गाइड।
 
 ### [Excel से SVG में फ़ॉन्ट एम्बेड करना – पूर्ण जावा गाइड](./how-to-embed-fonts-in-svg-from-excel-to-svg-complete-java-guide/)
-Aspose.Cells for Java का उपयोग करके Excel से SVG फ़ाइल में फ़ॉन्ट एम्बेड करने की पूरी प्रक्रिया सीखें।
+Aspose.Cells for Java का उपयोग करके Excel से SVG फ़ॉर्मेट में फ़ॉन्ट एम्बेड करने की पूरी प्रक्रिया सीखें।
 
 ### [HTML में फ़ॉन्ट एम्बेड करें – Excel को HTML में बदलें और वर्कबुक सहेजें](./embed-fonts-in-html-convert-excel-to-html-save-workbook/)
 
@@ -302,6 +302,8 @@ Aspose.Cells for Java का उपयोग करके JSON डेटा क�
 ### [जावा के साथ Excel को TXT में निर्यात – पूर्ण चरण‑दर‑स्टेप गाइड](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
 
 ### [जावा और Aspose.Cells का उपयोग करके Excel से txt निर्यात कैसे करें](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+
+### [जावा में Grid.js के साथ Excel को HTML में निर्यात कैसे करें](./how-to-export-excel-to-html-with-grid-js-in-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

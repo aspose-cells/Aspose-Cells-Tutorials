@@ -96,6 +96,8 @@ Naučte se, jak pomocí Excelu vypočítat kotangens a využít tuto funkci v r�
 Naučte se, jak pomocí Aspose.Cells v Javě vytvořit nový sešit Excel a přidat vlastní funkce.
 ### [Použití funkce Expand v Aspose.Cells pro Javu – průvodce krok za krokem](./use-expand-function-in-aspose-cells-java-step-by-step-guide/)
 Naučte se, jak použít funkci Expand v Aspose.Cells pro Javu k dynamickému rozšíření oblastí buněk.
+### [Jak použít funkci EXPAND v Excelu s Javou a Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+Naučte se, jak pomocí Aspose.Cells v Javě použít funkci EXPAND pro dynamické rozšíření dat v Excelu.
 ### [Jak použít wrapcols k převodu seznamu do více sloupců v Javě](./how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 
 ### [Aspose.Cells – nastavení vzorce s funkcí EXPAND – kompletní průvodce v Javě](./aspose-cells-set-formula-with-expand-function-complete-java/)

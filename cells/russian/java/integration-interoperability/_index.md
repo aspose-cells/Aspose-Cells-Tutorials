@@ -26,6 +26,9 @@
 
 ## Доступные обучающие материалы
 
+### [How to convert Excel to PowerPoint in C# – step‑by‑step guide](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+
+
 ### [Интеграция VBA в Excel с Aspose.Cells для Java: пошаговое руководство](./aspose-cells-java-integration-vba-excel/)
 Узнайте, как интегрировать VBA в Excel с помощью Aspose.Cells для Java. Это пошаговое руководство охватывает настройку, реализацию кода и устранение неполадок.
 

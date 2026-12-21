@@ -83,6 +83,8 @@ Aprenda a gerar arquivos Excel a partir de JSON usando Aspose Cells em Java, com
 Aprenda a implementar a validação de dados de importação do Excel usando o Aspose.Cells para Java com este guia passo a passo completo. Garanta a precisão dos dados e aprimore a experiência do usuário. 
 ### [Exportar Excel para HTML Java](./export-excel-to-html-java/)
 Aprenda a exportar Excel para HTML em Java usando o Aspose.Cells para Java. Siga este guia passo a passo com o código‑fonte para converter seus arquivos do Excel para HTML sem complicações.
+### [Como exportar Excel para HTML com Grid.js em Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Aprenda a exportar planilhas Excel para HTML usando Grid.js em Java, com exemplos de código passo a passo.
 ### [Como criar PDF a partir de uma pasta de trabalho – Guia Java completo](./how-to-create-pdf-from-a-workbook-complete-java-guide/)
 Aprenda a gerar PDFs a partir de pastas de trabalho Excel usando Aspose.Cells para Java com este guia passo a passo completo.
 ### [Converter XLSX para PPTX – Guia Completo para Exportar Formas Editáveis](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)

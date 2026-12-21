@@ -59,6 +59,8 @@ Aspose.Cells for Java を使用して Excel の数式を自動化および伝播
 ### [Aspose.Cells Java で EXPAND 関数を使用して数式を設定する – 完全ガイド](./aspose-cells-set-formula-with-expand-function-complete-java/)
 Aspose.Cells for Java を使用して、EXPAND 関数で数式を設定し、動的にデータを展開する方法を学びます。
 
+### [Java と Aspose.Cells を使用して Excel の EXPAND 関数を使用する方法](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+
 ### [Aspose.Cells Java のカスタム計算: SUM 機能の強化](./custom-calculation-engine-aspose-cells-java-enhanced-sum/)
 Aspose.Words Javaのコードチュートリアル
 

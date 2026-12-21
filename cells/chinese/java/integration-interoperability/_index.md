@@ -73,6 +73,9 @@
 学习如何使用 Aspose.Cells for Java 将 Excel 工作簿逐步转换为 PowerPoint 演示文稿，提供完整代码示例和最佳实践。
 
 ### [使用 Aspose.Cells 在 C# 中将 Excel 保存为 DOCX 的方法](./how-to-save-excel-as-docx-with-aspose-cells-in-c/)
+### [如何在 C# 中将 Excel 转换为 PowerPoint – 步骤指南](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+学习如何使用 Aspose.Cells for C# 将 Excel 工作簿逐步转换为 PowerPoint 演示文稿，提供完整代码示例和最佳实践。
+
 ### [使用 Aspose.Cells for Java 将 Excel 保存为 DOCX 的方法](./save-excel-as-docx-with-aspose-cells-in-java/)
 学习如何使用 Aspose.Cells for Java 将 Excel 工作簿保存为 DOCX 文档，提供完整代码示例和最佳实践。
 

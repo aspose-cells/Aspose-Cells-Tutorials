@@ -171,6 +171,9 @@ Tanuld meg, hogyan mentheted el a munkafüzetet CSV-be pontos numerikus formáz�
 
 ### [Hogyan exportáljunk txt-t Excelből Java és Aspose.Cells használatával](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 
+### [Hogyan exportáljunk Excel-t HTML-be Grid.js-sel Java-ban](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Ismerd meg, hogyan konvertálj Excel fájlokat HTML-be Grid.js használatával Java-ban.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

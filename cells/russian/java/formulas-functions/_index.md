@@ -101,6 +101,9 @@
 ### [Aspose.Cells: установка формулы с функцией EXPAND – полное руководство Java](./aspose-cells-set-formula-with-expand-function-complete-java/)
 Узнайте, как использовать функцию EXPAND в формулах Aspose.Cells для Java, чтобы динамически расширять диапазоны данных.
 
+### [Как использовать функцию EXPAND в Excel с Java и Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+Узнайте, как использовать функцию EXPAND в формулах Excel с помощью Aspose.Cells для Java, чтобы динамически расширять диапазоны данных.
+
 ## Дополнительные ресурсы
 
 - [Документация по Aspose.Cells для Java](https://docs.aspose.com/cells/java/)

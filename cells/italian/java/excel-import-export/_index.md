@@ -189,6 +189,9 @@ Scopri come convertire file xlsx in presentazioni PowerPoint usando Aspose.Slide
 ### [Converti xlsx in pptx con Aspose.Cells – guida completa Java](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
 Scopri come convertire file xlsx in presentazioni PowerPoint utilizzando Aspose.Cells per Java. Guida passo passo con esempi di codice.
 
+### [Come esportare Excel in HTML con Grid.js in Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Scopri come esportare file Excel in HTML utilizzando Grid.js con Java, passo passo con esempi di codice.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
