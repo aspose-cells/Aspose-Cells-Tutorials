@@ -110,11 +110,9 @@ Apprenez à remplacer des variables JSON à l'aide de SmartMarker dans Aspose.Ce
 ### [Créer un modèle Excel avec des marqueurs intelligents en C# – Guide complet](./create-excel-template-with-smart-markers-in-c-complete-guide/)
 ### [Créer un classeur à partir d'un fichier XLSX avec Aspose.Cells SmartMarkerProcessor](./create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/)
 Apprenez à générer un classeur Excel à partir d'un fichier XLSX en utilisant SmartMarkerProcessor d'Aspose.Cells.
-### [Convertir JSON en Excel avec C# – Guide étape par étape](./convert-json-to-excel-with-c-step-by-step-guide/)
-### [Créer un classeur Excel programmatique avec les Smart Markers](./create-excel-workbook-programmatically-using-smart-markers/)
-Apprenez à créer un classeur Excel en utilisant les Smart Markers via du code C#.
-### [Configurer SmartMarkerOptions ArrayAsSingle en C# pour les tableaux JSON](./configure-smartmarkeroptions-arrayassingle-in-c-for-json-arr/)
-Apprenez à convertir des fichiers JSON en Excel en C# avec un guide détaillé, étape par étape, pour créer des rapports dynamiques.
+### [Convertir JSON en Excel avec Aspose.Cells Smart Marker – guide complet](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+Apprenez à convertir des fichiers JSON en classeur Excel en utilisant les Smart Markers d'Aspose.Cells, guide complet étape par étape.
+### [Convertir JSON en Excel avec Aspose.Cells et Smart Marker](./convert-json-to-excel-with-aspose-cells-smart-marker/)
 ### [Convertir JSON en XLSX en C# avec SmartMarker](./convert-json-to-xlsx-in-c-using-smartmarker/)
 Convertissez des données JSON en fichiers XLSX en C# avec SmartMarker grâce à un guide complet et simple.
 ### [Comment générer un rapport Excel en fusionnant un modèle Excel avec des Smart Markers](./how-to-generate-excel-report-by-merging-an-excel-template-wi/)

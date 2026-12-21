@@ -223,8 +223,10 @@ Aspose.Cells Smart Markers также поддерживает анонимны�
 Узнайте, как с помощью Smart Markers генерировать динамический отчет Excel, создавая книгу программно.
 
 ### [Расширение листов с помощью смарт‑маркеров в C# для шаблонов Excel](./expand-worksheet-smart-markers-in-c-for-excel-templates/)
-
 Узнайте, как расширять листы Excel с помощью смарт‑маркеров в C# при работе с шаблонами.
+
+### [Конвертировать JSON в Excel с помощью Aspose.Cells Smart Marker – полное руководство](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+Полное руководство по преобразованию JSON в Excel с использованием Aspose.Cells Smart Marker.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

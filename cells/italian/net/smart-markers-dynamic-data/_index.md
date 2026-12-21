@@ -106,6 +106,8 @@ Converti dati JSON in file XLSX con SmartMarker in C#. Guida passo‑passo per g
 ### [Come creare Excel da dati JSON con Aspose.Cells e Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
 Scopri come generare file Excel da dati JSON utilizzando Aspose.Cells e Smart Marker in .NET.
 ### [Come collegare i fogli in Excel con SmartMarker – Guida passo‑passo](./how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
+### [Converti JSON in Excel con Aspose.Cells Smart Marker – guida completa](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+Scopri come trasformare dati JSON in file Excel usando Aspose.Cells Smart Marker con una guida dettagliata passo passo.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

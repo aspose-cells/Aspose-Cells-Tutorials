@@ -40,6 +40,7 @@ Přístup ke konkrétním pracovním listům podle názvu nebo indexu se někdy 
 | [Získat excelový list podle názvu v C# tutoriálu](./get-excel-worksheet-by-name-csharp-tutorial/) | Přístup k pracovním listům Excelu podle názvu v jazyce C# s podrobnými pokyny a využitím Aspose.Cells pro .NET pro lepší efektivitu kódu. |  
 | [Vytvořit nový list v C# – Kompletní průvodce dynamickými polemi](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Naučte se, jak pomocí Aspose.Cells v C# vytvořit nový list a využít dynamické pole formule pro pokročilé výpočty. |  
 | [Vytvořit listy ze seznamu – C# průvodce šablonou Excel](./create-worksheets-from-list-c-excel-template-guide/) | Naučte se, jak pomocí Aspose.Cells vytvořit více listů v Excelu z datového seznamu v C#. |  
+| [Jak vytvořit více listů v Excelu pomocí C# a Smart Markers tutoriál](./how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/) | Naučte se pomocí Aspose.Cells v C# generovat více listů v Excelu pomocí Smart Markers. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

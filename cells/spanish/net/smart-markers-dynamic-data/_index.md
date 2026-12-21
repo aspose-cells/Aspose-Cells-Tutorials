@@ -122,10 +122,10 @@ Aprenda a cargar una plantilla de Excel en C# y generar múltiples hojas rápida
 ### [Marcador de rango para procesar datos anidados en C# – Guía completa](./range-smart-marker-to-process-nested-data-in-c-full-guide/)
 Aprenda a usar marcadores de rango para procesar datos anidados en C# con Aspose.Cells, paso a paso.
 
-### [Convertir JSON a Excel con C# – Guía paso a paso](./convert-json-to-excel-with-c-step-by-step-guide/)
+### [Convertir JSON a Excel con Aspose.Cells Smart Marker – guía completa](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+Aprenda a convertir archivos JSON a Excel usando Smart Marker de Aspose.Cells paso a paso.
 
-### [Convertir JSON a XLSX en C# usando SmartMarker](./convert-json-to-xlsx-in-c-using-smartmarker/)
-Aprenda a convertir archivos JSON a XLSX en C# utilizando SmartMarker de Aspose.Cells, paso a paso.
+### [Convertir JSON a Excel con C# – Guía paso a paso](./convert-json-to-excel-in-c-step-by-step-guide/)
 
 ### [Crear Excel desde JSON con SmartMarker en C#](./create-excel-from-json-with-smartmarker-in-c/)
 Aprenda a generar archivos Excel a partir de datos JSON usando SmartMarker en C# con Aspose.Cells.

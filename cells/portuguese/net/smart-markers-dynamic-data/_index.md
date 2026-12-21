@@ -128,7 +128,7 @@ Aprenda a habilitar a opção de intervalo aninhado nos Marcadores Inteligentes 
 ### [Como vincular planilhas no Excel com SmartMarker – Guia passo a passo](./how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
 Aprenda a conectar planilhas no Excel usando SmartMarker, criando relatórios interligados de forma simples e eficiente.
 ### [Converter JSON para Excel com C# – Guia passo a passo](./convert-json-to-excel-with-c-step-by-step-guide/)
-Aprenda a converter arquivos JSON em planilhas Excel usando C# com o Aspose.Cells, passo a passo.
+Aprenda a converter arquivos JSON em planilhas Excel usando C# com Aspose.Cells, passo a passo.
 ### [Converter JSON para XLSX em C# usando SmartMarker](./convert-json-to-xlsx-in-c-using-smartmarker/)
 Aprenda a converter arquivos JSON para XLSX usando SmartMarker em C#, passo a passo.
 ### [Criar Pasta de Trabalho a partir de XLSX com Aspose.Cells SmartMarkerProcessor](./create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/)
@@ -136,33 +136,11 @@ Aprenda a gerar uma nova pasta de trabalho a partir de um arquivo XLSX usando o 
 ### [Expandir marcadores inteligentes de planilha em C# para modelos Excel](./expand-worksheet-smart-markers-in-c-for-excel-templates/)
 Aprenda a expandir marcadores inteligentes em planilhas usando C# para gerar relatórios a partir de modelos Excel.
 ### [Criar Excel a partir de JSON com Marcador Inteligente Aspose.Cells](./create-excel-from-json-with-aspose-cells-smart-marker/)
-Aprenda a gerar arquivos Excel a partir de dados JSON usando Marcadores Inteligentes do Aspose.Cells em .NET.
+Descubra o poder do Aspose.Cells com este tutorial passo a passo sobre como usar a propriedade HTML em marcadores inteligentes para aplicativos .NET.
 ### [Criar Excel a partir de JSON com SmartMarker em C#](./create-excel-from-json-with-smartmarker-in-c/)
 Aprenda a gerar arquivos Excel a partir de JSON usando SmartMarker em C#, passo a passo.
-
-### [Nomear automaticamente planilhas do Excel – Forma fácil de gerar planilhas](./auto-name-excel-sheets-easy-way-to-generate-sheets/)
-Aprenda a nomear automaticamente as planilhas do Excel ao gerar relatórios, simplificando a organização e economizando tempo.
-### [Como criar hierarquia com SmartMarker – Guia passo a passo](./how-to-create-hierarchy-with-smartmarker-step-by-step-guide/)
-Aprenda a criar hierarquias de dados usando SmartMarker no Aspose.Cells, passo a passo, para gerar relatórios estruturados no Excel.
-### [Como criar uma pasta de trabalho com Marcadores Inteligentes – Guia Aspose.Cells](./how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-Aprenda a criar uma pasta de trabalho do Excel usando Marcadores Inteligentes no Aspose.Cells, passo a passo.
-### [Criar coleção de marcadores inteligentes – Guia completo em C#](./create-smart-marker-collection-complete-c-guide/)
-Aprenda a criar e gerenciar coleções de marcadores inteligentes no Aspose.Cells usando C#, passo a passo.
-### [Criar coleção de marcadores inteligentes em C# – Guia completo](./create-smart-marker-collection-in-c-complete-guide/)
-Aprenda a criar e gerenciar coleções de marcadores inteligentes no Aspose.Cells usando C#, passo a passo.
-### [Repetir dados no Excel – Preencher modelo com SmartMarker](./repeat-data-in-excel-populate-template-with-smartmarker/)
-### [Como repetir planilha no Excel com SmartMarkerProcessor](./how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/)
-### [Exportar Dados para Excel: Preencher um Modelo a partir de um Array em C#](./export-data-to-excel-populate-a-template-from-an-array-in-c/)
-### [Exportar Dados para Excel – Guia Completo para Preencher Modelo Excel com Marcadores Inteligentes](./export-data-to-excel-complete-guide-to-populate-excel-templa/)
-### [Aspose Cells Marcadores Inteligentes: Gerar Excel a partir de Modelo em C#](./aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-### [Carregar modelo Excel em C# – Gerar várias planilhas rapidamente](./load-excel-template-in-c-generate-multiple-sheets-quickly/)
-### [Marcador de intervalo para processar dados aninhados em C# – Guia completo](./range-smart-marker-to-process-nested-data-in-c-full-guide/)
-### [Importar JSON para Excel em C# – guia passo a passo](./import-json-to-excel-in-c-step-by-step-guide/)
-### [Criar Pasta de Trabalho Mestre‑Detalhe com Marcador Inteligente Aspose.Cells](./create-master-detail-workbook-with-aspose-cells-smart-marker/)
-### [Guia mestre‑detalhe Excel – preencher modelos com Marcadores Inteligentes](./master-detail-excel-guide-populate-templates-with-smart-mark/)
-### [Como Repetir Planilhas – Guia Completo para Automação do Excel](./how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-### [Analisar JSON Aninhado C# – Criar Payload JSON C#](./parse-nested-json-c-create-json-payload-c/)
-
+### [Converter JSON para Excel com Aspose.Cells Smart Marker – guia completo](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+Aprenda passo a passo como converter arquivos JSON em planilhas Excel usando Smart Marker do Aspose.Cells.
 ### [Como criar Excel a partir de dados JSON com Aspose.Cells e Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
 Aprenda a gerar arquivos Excel a partir de dados JSON usando Aspose.Cells e Smart Marker em .NET.
 

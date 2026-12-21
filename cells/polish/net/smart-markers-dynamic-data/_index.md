@@ -54,16 +54,16 @@ Zarządzanie pustymi wartościami w zestawach danych może być uciążliwe, ale
 ### [Jak utworzyć plik Excel z danych JSON przy użyciu Aspose.Cells i Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
 
 ### [Jak ocenić formułę za pomocą inteligentnych znaczników – Kompletny przewodnik](./how-to-evaluate-formula-with-smart-markers-complete-guide/)
-Dowiedz się, jak ocenić formuły w Excelu przy użyciu inteligentnych znaczników w Aspose.Cells, aby automatycznie obsługiwać warunki i wyniki.
 
 ## Implementacja tablicy zmiennych z inteligentnymi znacznikami
 Czy często masz do czynienia z różnymi ilościami danych? Funkcja tablicy zmiennych w Smart Markers pozwala na elastyczne zarządzanie listami danych. Oznacza to, że możesz generować raporty, które dostosowują się do różnych rozmiarów zestawów danych bez konieczności ponownego projektowania szablonów za każdym razem. Ucząc się, jak wdrażać tablice zmiennych, możesz usprawnić procesy raportowania i ulepszyć prezentację danych. Ten samouczek przedstawia kroki, które pomogą Ci rozpocząć pracę z tablicami zmiennych w raportach. [Przeczytaj więcej](./variable-array-smart-markers/)
 
 ### [Utwórz plik Excel z JSON przy użyciu Aspose.Cells Smart Marker](./create-excel-from-json-with-aspose-cells-smart-marker/)
 Dowiedz się, jak generować plik Excel z danych JSON przy pomocy Smart Markers w Aspose.Cells.
+### [Konwertowanie JSON do Excela przy użyciu Aspose.Cells Smart Marker – pełny przewodnik](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+Pełny przewodnik, jak konwertować pliki JSON do Excela przy użyciu Aspose.Cells Smart Marker.
 
-## Inteligentne znaczniki w Aspose.Cells dla samouczków dotyczących dynamicznych danych
-### [Dodawanie niestandardowych etykiet za pomocą inteligentnych znaczników w Aspose.Cells](./add-custom-labels-smart-markers/)
+### [Inteligentne znaczniki w Aspose.Cells dla samouczków dotyczących dynamicznych danych](./add-custom-labels-smart-markers/)
 Odblokuj moc Aspose.Cells dla .NET, aby dodawać niestandardowe etykiety i inteligentne znaczniki do dokumentów Excel. Postępuj zgodnie z tym samouczkiem krok po kroku i twórz dynamiczne, atrakcyjne wizualnie raporty.
 ### [Automatyczne wypełnianie danych w arkuszach w Aspose.Cells](./auto-populate-data-smart-markers/)
 Dowiedz się, jak automatycznie wypełniać dane w wielu arkuszach kalkulacyjnych w programie Excel, korzystając z biblioteki Aspose.Cells for .NET. Poznaj proces krok po kroku, aby usprawnić zadania związane z zarządzaniem danymi.
@@ -130,6 +130,7 @@ Dowiedz się, jak konwertować pliki JSON do formatu Excel przy użyciu C# i bib
 Dowiedz się, jak przy użyciu SmartMarker łączyć arkusze w Excelu, tworząc spójne raporty. Przewodnik krok po kroku dla .NET.
 
 ### [Utwórz skoroszyt Excel programowo przy użyciu inteligentnych znaczników](./create-excel-workbook-programmatically-using-smart-markers/)
+
 ### [Konfiguracja opcji SmartMarkerOptions ArrayAsSingle w C# dla tablic JSON](./configure-smartmarkeroptions-arrayassingle-in-c-for-json-arr/)
 
 ### [Jak utworzyć skoroszyt przy użyciu inteligentnych znaczników – przewodnik Aspose.Cells](./how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
@@ -168,7 +169,7 @@ Dowiedz się, jak w C# programowo tworzyć skoroszyt Excel przy użyciu Aspose.C
 Dowiedz się, jak generować wiele arkuszy w Excelu przy użyciu SmartMarker w C#, krok po kroku, aby tworzyć dynamiczne raporty.
 ### [Aspose Cells Smart Markers: Generowanie Excela z modelu w C#](./aspose-cells-smart-markers-generate-excel-from-model-in-c/)
 Poznaj, jak przy użyciu Smart Markers w Aspose.Cells generować pliki Excel bezpośrednio z modelu w C#.
-### [Eksport danych do Excela – Kompletny przewodnik po wypełnianiu szablonu Excela za pomocą inteligentnych znaczników](./export-data-to-excel-complete-guide-to-populate-excel-templa/)
+### [Eksport danych do Excela – Pełny przewodnik po wypełnianiu szablonu Excela za pomocą inteligentnych znaczników](./export-data-to-excel-complete-guide-to-populate-excel-templa/)
 
 ### [Jak utworzyć dane inteligentnych znaczników i wypełnić szablon Excela](./how-to-create-smart-marker-data-and-fill-excel-template-data/)
 Dowiedz się, jak tworzyć dane dla inteligentnych znaczników i wypełniać szablon Excela przy użyciu Aspose.Cells w .NET.

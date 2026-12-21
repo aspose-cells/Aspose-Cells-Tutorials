@@ -44,6 +44,8 @@ Aprenda a aplicar cores alternadas nas colunas de uma planilha Excel usando Aspo
 Aprenda a aplicar cores alternadas nas linhas das planilhas C# usando Aspose.Cells para .NET e melhorar a legibilidade dos seus dados.
 ### [Aplicar cores alternadas nas linhas do Excel com C# – Guia completo](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Aprenda a aplicar cores alternadas nas linhas de planilhas Excel usando C# e Aspose.Cells, melhorando a legibilidade e visual dos dados.
+### [Salvar arquivo Excel em C# com cores de linhas alternadas](./save-excel-file-c-with-alternating-row-colors/)
+Aprenda a salvar um arquivo Excel em C# aplicando cores de linhas alternadas usando Aspose.Cells.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

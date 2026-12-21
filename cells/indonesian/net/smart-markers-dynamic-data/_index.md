@@ -166,7 +166,7 @@ Az általános listák rugalmassága lehetővé teszi a fejlesztők számára, h
 
 ### [Aspose Cells Smart Markers: Membuat Excel dari Model dengan C#](./aspose-cells-smart-markers-generate-excel-from-model-in-c/)
 
-### [Mengonversi JSON ke XLSX di C# menggunakan SmartMarker](./convert-json-to-xlsx-in-c-using-smartmarker/)
+### [Mengonversi JSON ke Excel dengan SmartMarker](./convert-json-to-excel-with-smartmarker/)
 
 ### [Cara membuat data smart marker dan mengisi data templat Excel](./how-to-create-smart-marker-data-and-fill-excel-template-data/)
 
@@ -195,6 +195,8 @@ Az általános listák rugalmassága lehetővé teszi a fejlesztők számára, h
 ### [Cara mengulang lembar kerja di Excel dengan SmartMarkerProcessor](./how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/)
 
 ### [Cara membuat Excel dari data JSON dengan Aspose.Cells dan Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
+
+### [Mengonversi JSON ke Excel dengan Aspose.Cells Smart Marker – panduan lengkap](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

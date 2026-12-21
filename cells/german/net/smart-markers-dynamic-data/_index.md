@@ -113,6 +113,9 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET JSON‑Daten in Excel‑Tabelle
 ### [JSON in XLSX mit C# und SmartMarker konvertieren](./convert-json-to-xlsx-in-c-using-smartmarker/)
 Erfahren Sie, wie Sie JSON‑Daten mithilfe von SmartMarker in C# in Excel‑XLSX‑Dateien konvertieren.
 
+### [JSON in Excel konvertieren mit Aspose.Cells Smart Marker – vollständige Anleitung](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+Erfahren Sie, wie Sie JSON‑Daten mit Aspose.Cells Smart Marker vollständig in Excel‑Dateien konvertieren.
+
 ### [Excel‑Arbeitsmappe erstellen C# – Vollständige Anleitung zum Einfügen von Arrays in Zellen](./create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 Erfahren Sie, wie Sie in C# Excel‑Arbeitsmappen erstellen und Arrays effizient in Zellen einfügen.
 
@@ -186,9 +189,6 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET Daten aus mehreren Quellen zusa
 
 ### [Wie man ein Arbeitsbuch mit Smart Markers – Ausgabe Hoch/Niedrig erstellt](./how-to-create-workbook-with-smart-markers-output-high-low/)
 Erfahren Sie, wie Sie mit Smart Markers ein Excel‑Arbeitsbuch erstellen, das je nach High‑Low‑Ausgabe dynamisch Werte anzeigt.
-
-### [Exportieren von Daten nach Excel – Vollständige Anleitung zum Befüllen einer Excel‑Vorlage mit Smart Markern](./export-data-to-excel-complete-guide-to-populate-excel-templa/)
-Erfahren Sie, wie Sie mit Aspose.Cells für .NET Daten aus mehreren Quellen zusammenführen und mithilfe von Smart Markern dynamische Excel‑Berichte erstellen.
 
 ### [Exportieren von Daten nach Excel – Vollständige Anleitung zum Befüllen einer Excel‑Vorlage mit Smart Markern](./export-data-to-excel-complete-guide-to-populate-excel-templa/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Daten aus mehreren Quellen zusammenführen und mithilfe von Smart Markern dynamische Excel‑Berichte erstellen.

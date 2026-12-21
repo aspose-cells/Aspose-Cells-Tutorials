@@ -40,6 +40,7 @@ Accedere a fogli di lavoro specifici per nome o indice a volte può sembrare com
 | [Ottieni il foglio di lavoro Excel in base al nome - Tutorial C#](./get-excel-worksheet-by-name-csharp-tutorial/) | Accedi ai fogli di lavoro di Excel in base al nome in C# con una guida dettagliata, utilizzando Aspose.Cells per .NET per una migliore efficienza del codice. |  
 | [Creare un nuovo foglio di lavoro in C# – Guida completa alle formule di array dinamici - Tutorial C#](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Scopri come creare un nuovo foglio di lavoro in C# e utilizzare le formule di array dinamici con Aspose.Cells per .NET. |  
 | [Crea fogli di lavoro da un elenco – Guida al modello Excel C#](./create-worksheets-from-list-c-excel-template-guide/) | Scopri come generare più fogli di lavoro in Excel a partire da una lista usando Aspose.Cells per .NET in C#. |  
+| [Come creare più fogli in Excel usando C# e Smart Markers - Tutorial C#](./how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/) | Scopri come generare più fogli di lavoro in Excel con C# e Smart Markers usando Aspose.Cells per .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

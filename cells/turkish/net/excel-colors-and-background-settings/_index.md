@@ -43,7 +43,9 @@ Aspose.Cells for .NET ile C# çalışma sayfalarında satırları otomatik olara
 ### [C# ile Excel'de Alternatif Satır Renkleri Uygulama – Tam Kılavuz](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Aspose.Cells for .NET kullanarak C# ile Excel dosyalarında satırları otomatik olarak farklı renklerle biçimlendirerek okunabilirliği artırın.
 ### [C# ile Excel'de Alternatif Sütun Renkleri Ekleme](./how-to-add-alternating-column-colors-in-excel-using-c/)
-Aspose.Cells for .NET kullanarak C# ile Excel'de alternatif sütun renkleri ekleyerek tablo görünümünü iyileştirin.
+Aspose.Cells for .NET kullanarak C# ile Excel'de alternatif sütun renkleri ekerek tablo görünümünü iyileştirin.
+### [C# ile Alternatif Satır Renkleriyle Excel Dosyasını Kaydet](./save-excel-file-c-with-alternating-row-colors/)
+Aspose.Cells for .NET kullanarak C# ile Excel dosyasına alternatif satır renkleri ekleyip kaydetmeyi öğrenin.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

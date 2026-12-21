@@ -44,6 +44,8 @@ Hướng dẫn chi tiết cách áp dụng màu nền xen kẽ cho các cột tr
 Tìm hiểu cách áp dụng màu nền xen kẽ cho các hàng trong bảng tính C# bằng Aspose.Cells cho .NET, cải thiện khả năng đọc và thẩm mỹ.
 ### [Áp dụng màu nền xen kẽ cho các hàng trong Excel bằng C# – Hướng dẫn đầy đủ](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Hướng dẫn chi tiết cách tạo màu nền xen kẽ cho các hàng trong Excel bằng C# để cải thiện khả năng đọc và thẩm mỹ của bảng tính.
+### [Lưu tệp Excel bằng C# với màu nền xen kẽ cho các hàng](./save-excel-file-c-with-alternating-row-colors/)
+Hướng dẫn chi tiết cách lưu tệp Excel trong C# đồng thời áp dụng màu nền xen kẽ cho các hàng bằng Aspose.Cells.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

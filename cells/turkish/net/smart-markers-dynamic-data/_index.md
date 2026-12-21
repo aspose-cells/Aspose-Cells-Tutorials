@@ -41,6 +41,9 @@ Profesyonel görünümlü raporlar oluşturmak genellikle belirli bir stil içer
 ## Akıllı İşaretleyicilerle Anonim Türleri Kullanın
 Aspose.Cells Akıllı İşaretleyicileri ayrıca anonim türleri destekleyerek önceden tanımlanmış yapılar olmadan esnek veri girişi sağlar. Bu özellik, veri yapılarının değişebileceği senaryolar veya yapılandırılmamış verilerle uğraşırken mükemmeldir ve geliştiricilerin değişen gereksinimlere uyum sağlamasını kolaylaştırır. [Devamını oku](./use-anonymous-types-smart-markers/)
 
+### [Convert JSON to Excel with Aspose.Cells Smart Marker – full guide](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+
+
 ### [How to create excel report list with Aspose.Cells smart markers](./how-to-create-excel-report-list-with-aspose-cells-smart-mark/)
 
 ### [Aspose.Cells ve Smart Marker ile JSON verilerinden Excel Oluşturma](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)

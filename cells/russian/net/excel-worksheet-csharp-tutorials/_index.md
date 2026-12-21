@@ -40,6 +40,7 @@
 | [Получить лист Excel по имени C# Tutorial](./get-excel-worksheet-by-name-csharp-tutorial/) | Получайте доступ к рабочим листам Excel по имени в C# с пошаговыми инструкциями, используя Aspose.Cells для .NET для повышения эффективности кода. |  
 | [Создание нового листа в C# – Полное руководство по динамическим массивным формулам](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Узнайте, как создать новый лист в Excel с помощью C# и применять динамические массивные формулы в Aspose.Cells. |  
 | [Создание листов из списка – Руководство по шаблону Excel на C#](./create-worksheets-from-list-c-excel-template-guide/) | Узнайте, как создавать листы Excel из списка данных с помощью шаблонов в C# и Aspose.Cells. |  
+| [Как создать несколько листов в Excel с помощью C# и Smart Markers](./how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/) | Узнайте, как с помощью C# и Smart Markers в Aspose.Cells создавать несколько листов Excel автоматически. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

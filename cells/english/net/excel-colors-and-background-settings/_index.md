@@ -44,6 +44,8 @@ Learn how to add alternating column colors in Excel using Aspose.Cells for .NET 
 Learn how to apply alternating row colors in Excel worksheets using C# and Aspose.Cells for .NET to improve readability and visual appeal.
 ### [Apply Alternating Row Colors in Excel with C# – Complete Guide](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Learn how to apply alternating row colors in Excel using C# and Aspose.Cells for .NET to improve readability and visual appeal.
+### [Save excel file c# with alternating row colors](./save-excel-file-c-with-alternating-row-colors/)
+Learn how to save an Excel file with alternating row colors using Aspose.Cells for .NET and C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

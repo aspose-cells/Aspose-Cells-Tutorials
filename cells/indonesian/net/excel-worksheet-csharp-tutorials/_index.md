@@ -40,6 +40,7 @@ Mengakses lembar kerja tertentu berdasarkan nama atau indeks terkadang terasa se
 | [Tutorial Mendapatkan Lembar Kerja Excel Berdasarkan Nama C#](./get-excel-worksheet-by-name-csharp-tutorial/) | Akses lembar kerja Excel berdasarkan nama di C# dengan panduan langkah demi langkah, menggunakan Aspose.Cells untuk .NET untuk efisiensi kode yang lebih baik. |  
 | [Buat Lembar Kerja Baru di C# – Panduan Lengkap untuk Rumus Array Dinamis](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Pelajari cara membuat lembar kerja baru di Excel dengan C# dan mengimplementasikan rumus array dinamis menggunakan Aspose.Cells. |  
 | [Buat lembar kerja dari daftar – Panduan templat Excel C#](./create-worksheets-from-list-c-excel-template-guide/) | Pelajari cara membuat beberapa lembar kerja secara otomatis dari daftar data menggunakan templat Excel di C# dengan Aspose.Cells. |  
+| [Cara membuat beberapa lembar di Excel menggunakan C# dan Smart Markers](./how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/) | Pelajari cara membuat banyak lembar kerja di Excel secara otomatis dengan C# dan Smart Markers menggunakan Aspose.Cells. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -66,6 +66,9 @@
 
 ### [تحويل JSON إلى Excel باستخدام C# – دليل خطوة بخطوة](./convert-json-to-excel-with-c-step-by-step-guide/)
 
+### [تحويل JSON إلى Excel باستخدام Aspose.Cells Smart Marker – دليل كامل](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+دليل شامل يوضح كيفية تحويل ملفات JSON إلى تقارير Excel باستخدام Aspose.Cells Smart Marker.
+
 ### [كيفية إنشاء Excel من بيانات JSON باستخدام Aspose.Cells و Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
 
 ### [كيفية ربط الأوراق في Excel باستخدام SmartMarker – دليل خطوة بخطوة](./how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)

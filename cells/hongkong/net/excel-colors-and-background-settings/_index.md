@@ -44,6 +44,8 @@
 本完整指南說明如何使用 Aspose.Cells for .NET 以 C# 為 Excel 工作表設定交錯列背景色，提升可讀性。
 ### [如何在 Excel 中使用 C# 添加交替欄位顏色](./how-to-add-alternating-column-colors-in-excel-using-c/)
 學習如何使用 Aspose.Cells for .NET 在 Excel 中以 C# 設定交替欄位的背景顏色，提升報表可讀性與視覺效果。
+### [在 C# 中保存交替列顏色的 Excel 檔案](./save-excel-file-c-with-alternating-row-colors/)
+說明如何使用 Aspose.Cells for .NET 在 C# 中保存帶交替列顏色的 Excel 檔案。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

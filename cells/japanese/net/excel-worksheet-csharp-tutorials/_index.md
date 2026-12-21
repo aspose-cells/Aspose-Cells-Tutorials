@@ -40,6 +40,7 @@ Aspose.Cells for .NET で Excel スキルをレベルアップする準備はで
 | [Excel ワークシートを名前で取得する C# チュートリアル](./get-excel-worksheet-by-name-csharp-tutorial/) コード効率を高めるために Aspose.Cells for .NET を使用して、ステップバイステップのガイドに従って C# で名前で Excel ワークシートにアクセスします。 |  
 | [C# で新しいワークシートを作成する – 動的配列数式の完全ガイド](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) Aspose.Cells for .NET を使用して、C# で動的配列数式を活用しながら新しいワークシートを作成する方法をステップバイステップで解説します。 |  
 | [リストからワークシートを作成 – C# Excel テンプレート ガイド](./create-worksheets-from-list-c-excel-template-guide/) リストのデータを基に複数のワークシートを自動生成し、テンプレートに適用する手順をステップバイステップで解説します。 |  
+| [C# と Smart Markers を使用した Excel の複数シート作成方法](./how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/) Aspose.Cells for .NET の Smart Markers 機能を活用し、C# で Excel に複数シートを自動的に生成する手順を解説します。 |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

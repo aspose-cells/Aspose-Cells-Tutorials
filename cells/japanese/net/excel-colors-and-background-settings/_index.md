@@ -2,7 +2,7 @@
 "description": "データのプレゼンテーションを最適化し、視覚的な魅力を高めるために、Excel の色と背景の設定に関する重要な Aspose.Cells for .NET チュートリアルをご覧ください。"
 "linktitle": "Excelの色と背景の設定"
 "second_title": "Aspose.Cells .NET Excel 処理 API"
-"title": "Excelの色と背景の設定"
+"title": "Excelの色と背景設定"
 "url": "/ja/net/excel-colors-and-background-settings/"
 "weight": 26
 ---
@@ -47,6 +47,9 @@ Aspose.Cells for .NET を使用して、C# で交互に行の色を設定し、�
 Aspose.Cells for .NET を使用して、C# で交互行に背景色を設定し、スプレッドシートの可読性と視覚的魅力を向上させる方法を学びます。
 ### [C# で Excel の交互行の色を適用する – 完全ガイド](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 C# を使用して Excel の行に交互の背景色を適用し、データの可読性と視覚的な魅力を向上させる完全ガイドです。
+
+### [C#で交互行の色付きExcelファイルを保存する – 完全ガイド](./save-excel-file-c-with-alternating-row-colors/)
+Aspose.Cells for .NET を使用して、C#で交互行の色が設定されたExcelファイルを保存し、データの視覚的魅力と可読性を向上させる方法を解説します。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

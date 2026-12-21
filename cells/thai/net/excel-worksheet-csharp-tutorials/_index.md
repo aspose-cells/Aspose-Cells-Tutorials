@@ -40,6 +40,7 @@
 | [รับแผ่นงาน Excel ตามชื่อบทช่วยสอน C#](./get-excel-worksheet-by-name-csharp-tutorial/) | เข้าถึงเวิร์กชีต Excel ตามชื่อใน C# พร้อมคำแนะนำทีละขั้นตอนโดยใช้ Aspose.Cells สำหรับ .NET เพื่อประสิทธิภาพโค้ดที่ดีขึ้น  
 | [สร้างแผ่นงานใหม่ใน C# – คู่มือฉบับสมบูรณ์สำหรับสูตรอาร์เรย์แบบไดนามิก](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | เรียนรู้วิธีสร้างแผ่นงานใหม่ใน Excel ด้วย C# พร้อมสูตรอาร์เรย์แบบไดนามิกโดยใช้ Aspose.Cells สำหรับ .NET  
 | [สร้างแผ่นงานจากรายการ – คำแนะนำเทมเพลต Excel C#](./create-worksheets-from-list-c-excel-template-guide/) | เรียนรู้วิธีสร้างแผ่นงานหลายแผ่นจากรายการข้อมูลโดยใช้เทมเพลต Excel ใน C# ด้วย Aspose.Cells  
+| [วิธีสร้างหลายแผ่นงานใน Excel ด้วย C# และ Smart Markers](./how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/) | เรียนรู้วิธีสร้างหลายแผ่นงานใน Excel ด้วย Smart Markers ผ่าน C# อย่างละเอียด  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

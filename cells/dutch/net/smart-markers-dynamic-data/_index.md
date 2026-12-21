@@ -73,10 +73,6 @@ Leer hoe u met Smart Markers een Excel-sjabloon samenvoegt om dynamische rapport
 Leer hoe u met Smart Markers een Excel-sjabloon samenvoegt om dynamische rapporten te maken.
 ### [Hoe een Excel-rapport te genereren door een Excel-sjabloon te combineren met Smart Markers](./how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 Leer hoe u met Smart Markers een Excel-sjabloon samenvoegt om dynamische rapporten te maken.
-### [Hoe een Excel-rapport te genereren door een Excel-sjabloon te combineren met Smart Markers](./how-to-generate-excel-report-by-merging-an-excel-template-wi/)
-Leer hoe u met Smart Markers een Excel-sjabloon samenvoegt om dynamische rapporten te maken.
-### [Hoe een Excel-rapport te genereren door een Excel-sjabloon te combineren met Smart Markers](./how-to-generate-excel-report-by-merging-an-excel-template-wi/)
-Leer hoe u met Smart Markers een Excel-sjabloon samenvoegt om dynamische rapporten te maken.
 ### [Gegevens automatisch invoegen in bladen in Aspose.Cells](./auto-populate-data-smart-markers/)
 Ontdek hoe u automatisch gegevens in meerdere werkbladen in Excel kunt invullen met behulp van de Aspose.Cells voor .NET-bibliotheek. Leer het stapsgewijze proces om uw gegevensbeheertaken te stroomlijnen.
 ### [Excel-sjabloon vullen – Gegevens invullen via SmartMarker](./populate-excel-template-fill-excel-data-via-smartmarker/)
@@ -134,6 +130,8 @@ Leer hoe u met Aspose.Cells gegevens uit meerdere bronnen samenvoegt in Excel vi
 Leer stap voor stap hoe u een Excel-sjabloon maakt met Smart Markers in C# voor dynamische rapportgeneratie.
 ### [JSON naar Excel converteren met C# – Stapsgewijze handleiding](./convert-json-to-excel-with-c-step-by-step-guide/)
 Leer hoe u JSON-gegevens eenvoudig omzet naar Excel-bestanden met C# en Aspose.Cells in deze stap‑voor‑stap tutorial.
+### [JSON naar Excel converteren met Aspose.Cells Smart Marker – volledige gids](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+Leer stap voor stap hoe u JSON-gegevens omzet naar een Excel-bestand met Aspose.Cells Smart Marker in .NET.
 ### [Excel maken vanuit JSON met Aspose.Cells Smart Marker](./create-excel-from-json-with-smart-marker/)
 Leer hoe u met Aspose.Cells Smart Markers Excel-bestanden genereert uit JSON-gegevens in een paar eenvoudige stappen.
 ### [Excel maken vanuit JSON met SmartMarker in C#](./create-excel-from-json-with-smartmarker-in-c/)

@@ -44,6 +44,8 @@ Tanuld meg, hogyan alkalmazhatsz váltakozó oszlop színeket Excel táblázatai
 Tanuld meg, hogyan alkalmazhatsz váltakozó sor színeket C#-ban az Aspose.Cells for .NET segítségével, hogy a táblázataid áttekinthetőbbek legyenek.
 ### [Váltakozó sorok színének alkalmazása Excelben C#-val – Teljes útmutató](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Tanulja meg, hogyan alkalmazhat váltakozó sor színeket Excel táblázatokban C# és Aspose.Cells segítségével, a teljes lépésről‑lépésre útmutatóban.
+### [Excel fájl mentése C#-ban váltakozó sorok színeivel](./save-excel-file-c-with-alternating-row-colors/)
+Tanuld meg, hogyan menthetsz Excel fájlt C#‑ban úgy, hogy a sorok váltakozó színekkel legyenek formázva az Aspose.Cells segítségével.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

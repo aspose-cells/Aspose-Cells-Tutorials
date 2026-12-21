@@ -40,6 +40,7 @@ Dostęp do konkretnych arkuszy roboczych według nazwy lub indeksu może czasami
 | [Pobierz arkusz kalkulacyjny Excel według nazwy Samouczek C#](./get-excel-worksheet-by-name-csharp-tutorial/) | Uzyskaj dostęp do arkuszy kalkulacyjnych programu Excel według nazwy w języku C#, korzystając z instrukcji krok po kroku i korzystając z pakietu Aspose.Cells dla platformy .NET w celu zwiększenia wydajności kodu. |  
 | [Utwórz nowy arkusz w C# – Kompletny przewodnik po formułach dynamicznych tablic](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Dowiedz się, jak dynamicznie tworzyć nowe arkusze i stosować formuły tablicowe w Excelu przy użyciu Aspose.Cells w C#. |  
 | [Utwórz arkusze kalkulacyjne z listy – przewodnik po szablonie Excel C#](./create-worksheets-from-list-c-excel-template-guide/) | Dowiedz się, jak dynamicznie tworzyć wiele arkuszy kalkulacyjnych z listy danych przy użyciu szablonu Excel w C# z Aspose.Cells. |  
+| [Jak utworzyć wiele arkuszy w Excelu przy użyciu C# i Smart Markers](./how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/) | Dowiedz się, jak przy pomocy Smart Markers w Aspose.Cells w C# automatycznie tworzyć wiele arkuszy w pliku Excel. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

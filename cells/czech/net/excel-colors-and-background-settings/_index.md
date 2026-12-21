@@ -44,6 +44,8 @@ Naučte se, jak pomocí Aspose.Cells pro .NET nastavit střídavé barvy sloupc�
 Naučte se, jak pomocí Aspose.Cells pro .NET nastavit střídavé barvy řádků v Excelových listech a zlepšit čitelnost tabulek.
 ### [Aplikace střídavých barev řádků v Excelu pomocí C# – Kompletní průvodce](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Naučte se, jak pomocí Aspose.Cells pro .NET aplikovat střídavé barvy řádků v Excelu a zvýšit čitelnost a vizuální přitažlivost tabulek.
+### [Uložení souboru Excel v C# se střídavými barvami řádků](./save-excel-file-c-with-alternating-row-colors/)
+Naučte se, jak pomocí Aspose.Cells pro .NET uložit soubor Excel s aplikovanými střídavými barvami řádků v C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

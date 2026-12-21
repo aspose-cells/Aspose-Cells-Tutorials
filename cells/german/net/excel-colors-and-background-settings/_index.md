@@ -44,6 +44,8 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET abwechselnde Spaltenfarben in E
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET abwechselnde Zeilenfarben in C#-Arbeitsblättern automatisch anwenden, um die Lesbarkeit zu erhöhen.
 ### [Alternierende Zeilenfarben in Excel mit C# – Komplettanleitung](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET und C# abwechselnde Zeilenfarben automatisch zuweisen, um Tabellen übersichtlicher zu gestalten.
+### [Excel-Datei mit C# speichern und abwechselnde Zeilenfarben hinzufügen](./save-excel-file-c-with-alternating-row-colors/)
+Erfahren Sie, wie Sie mit Aspose.Cells für .NET Excel-Dateien speichern und dabei abwechselnde Zeilenfarben automatisch anwenden.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

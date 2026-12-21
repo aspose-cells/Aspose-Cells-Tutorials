@@ -188,6 +188,100 @@ C# में नेस्टेड JSON को पार्स करके JSON
 
 ### [C# में Excel टेम्प्लेट्स के लिए वर्कशीट स्मार्ट मार्कर का विस्तार करें](./expand-worksheet-smart-markers-in-c-for-excel-templates/)
 
+### [C# में SmartMarker के साथ JSON को Excel में बदलें](./convert-json-to-excel-with-smartmarker-in-c/)
+
+### [Aspose.Cells में स्मार्ट मार्कर के साथ JSON डेटा से Excel बनाएं](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
+
+### [C# में SmartMarker का उपयोग करके JSON को XLSX में बदलें](./convert-json-to-xlsx-in-c-using-smartmarker/)
+
+### [Aspose.Cells SmartMarkerProcessor के साथ XLSX से वर्कबुक बनाएं](./create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/)
+
+### [C# में स्मार्ट मार्कर्स के साथ एक्सेल टेम्प्लेट बनाएं – पूर्ण गाइड](./create-excel-template-with-smart-markers-in-c-complete-guide/)
+
+### [स्मार्ट मार्कर के साथ डेटा को Excel में निर्यात – पूर्ण C# गाइड](./export-data-to-excel-with-smart-marker-full-c-guide/)
+
+### [Excel टेम्पलेट भरें – SmartMarker द्वारा डेटा भरें](./populate-excel-template-fill-excel-data-via-smartmarker/)
+
+### [Aspose.Cells में डायनामिक शीट नामकरण के लिए मार्कर का उपयोग कैसे करें](./how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/)
+
+### [डायनामिक एक्सेल टेबल बनाएं – स्मार्ट मार्कर गाइड](./create-dynamic-excel-table-smart-marker-guide/)
+
+### [Aspose.Cells स्मार्ट मार्कर के साथ शर्तीय सेल मान बनाएं](./create-conditional-cell-value-with-aspose-cells-smart-marker/)
+
+### [SmartMarker के साथ JSON में वेरिएबल्स को बदलना – पूर्ण गाइड](./how-to-substitute-variables-in-json-with-smartmarker-complet/)
+
+### [Aspose.Cells में स्मार्ट मार्कर के साथ गतिशील वर्कशीट बनाएं](./create-dynamic-worksheets-with-smart-markers-in-aspose-cells/)
+
+### [स्मार्ट मार्कर्स का उपयोग करके प्रोग्रामेटिक रूप से Excel वर्कबुक बनाएं](./create-excel-workbook-programmatically-using-smart-markers/)
+
+### [स्मार्ट मार्कर्स के साथ टेम्प्लेट लिखने का चरण‑दर‑चरण गाइड](./how-to-write-template-with-smart-markers-step-by-step-guide/)
+
+### [C# में एक्सेल रिपोर्ट कैसे जनरेट करें – स्मार्टमार्कर का पूर्ण गाइड](./how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+
+### [C# में JSON एरे के लिए SmartMarkerOptions ArrayAsSingle कॉन्फ़िगर करें](./configure-smartmarkeroptions-arrayassingle-in-c-for-json-arr/)
+
+### [टेम्पलेट लोड करें और स्मार्टमार्कर के साथ एक्सेल रिपोर्ट बनाएं](./how-to-load-template-and-create-excel-report-with-smartmarke/)
+
+### [डेटा को एक्सेल में निर्यात करें: एरे से टेम्पलेट भरें C# में](./export-data-to-excel-populate-a-template-from-an-array-in-c/)
+C# में एरे डेटा का उपयोग करके टेम्पलेट को भरें और एक्सेल फ़ाइल निर्यात करने का चरण-दर-शरण मार्गदर्शन।
+
+### [Excel निर्यात कैसे करें – C# डेवलपर्स के लिए पूर्ण गाइड](./how-to-export-excel-complete-guide-for-c-developers/)
+
+### [Excel में डेटा दोहराएँ – स्मार्टमार्कर के साथ टेम्प्लेट भरें](./repeat-data-in-excel-populate-template-with-smartmarker/)
+
+### [SmartMarker के साथ पदानुक्रम बनाएं – चरण‑दर‑चरण गाइड](./how-to-create-hierarchy-with-smartmarker-step-by-step-guide/)
+
+### [स्मार्ट मार्कर संग्रह बनाएं – पूर्ण C# गाइड](./create-smart-marker-collection-complete-c-guide/)
+
+### [ऑटो नाम एक्सेल शीट्स – शीट्स बनाने का आसान तरीका](./auto-name-excel-sheets-easy-way-to-generate-sheets/)
+
+### [Aspose.Cells में स्मार्ट मार्कर्स के साथ वर्कबुक बनाना – गाइड](./how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+
+### [C# में स्मार्ट मार्कर संग्रह बनाएं – पूर्ण गाइड](./create-smart-marker-collection-in-c-complete-guide/)
+
+### [शीट्स को स्वचालित रूप से नाम दें – C# में कई शीट्स उत्पन्न करें](./how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+
+### [C# में JSON को Excel में आयात – चरण‑दर‑चरण गाइड](./import-json-to-excel-in-c-step-by-step-guide/)
+
+### [मास्टर डेटा ऑब्जेक्ट बनाएं – डिटेल शीट जेनरेट करने के लिए चरण-दर-चरण गाइड](./create-master-data-object-step-by-step-guide-to-generate-det/)
+
+### [इनवॉइस जेनरेशन को स्वचालित करें – डायनामिक वर्कशीट नामकरण और दोहराव C# में](./automate-invoice-generation-dynamic-worksheet-naming-repeati/)
+
+### [C# में डिस्काउंट टेम्पलेट बनाएं – चरण‑दर‑चरण गाइड](./create-discount-template-in-c-step-by-step-guide/)
+
+### [नेस्टेड JSON को पार्स करें C# – JSON पेलोड बनाएं C#](./parse-nested-json-c-create-json-payload-c/)
+
+### [स्मार्ट मार्कर के साथ वर्कबुक बनाना – आउटपुट हाई लो](./how-to-create-workbook-with-smart-markers-output-high-low/)
+
+### [C# में मास्टर‑डिटेल रिपोर्ट बनाएं – स्मार्टमार्कर के साथ Excel टेम्प्लेट भरें](./create-master-detail-report-in-c-populate-excel-template-wit/)
+
+### [Aspose.Cells स्मार्ट मार्कर के साथ एक्सेल रिपोर्ट सूची कैसे बनाएं](./how-to-create-excel-report-list-with-aspose-cells-smart-mark/)
+
+
+### [डेटा को एक्सेल में निर्यात करें – स्मार्ट मार्कर्स के साथ एक्सेल टेम्प्लेट को पॉप्युलेट करने की पूर्ण गाइड](./export-data-to-excel-complete-guide-to-populate-excel-templa/)
+
+### [स्मार्ट मार्कर के साथ कई शीट्स उत्पन्न करें – पूर्ण C# गाइड](./generate-multiple-sheets-with-smartmarker-complete-c-guide/)
+
+### [Aspose Cells स्मार्ट मार्कर – C# में मॉडल से एक्सेल जेनरेट करें](./aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+
+### [Smart Markers के साथ Excel टेम्प्लेट को मर्ज करके Excel रिपोर्ट कैसे बनाएं](./how-to-generate-excel-report-by-merging-an-excel-template-wi/)
+
+### [C# में Excel टेम्प्लेट लोड करें – कई शीट्स जल्दी बनाएं](./load-excel-template-in-c-generate-multiple-sheets-quickly/)
+
+### [C# में नेस्टेड डेटा प्रोसेस करने के लिए रेंज स्मार्ट मार्कर – पूर्ण गाइड](./range-smart-marker-to-process-nested-data-in-c-full-guide/)
+
+### [Aspose.Cells स्मार्ट मार्कर के साथ मास्टर‑डिटेल वर्कबुक बनाएं](./create-master-detail-workbook-with-aspose-cells-smart-marker/)
+
+### [मास्टर‑डिटेल एक्सेल गाइड – स्मार्ट मार्कर्स के साथ टेम्पलेट्स भरें](./master-detail-excel-guide-populate-templates-with-smart-mark/)
+
+### [वर्कशीट्स को दोहराने का तरीका – एक्सेल ऑटोमेशन के लिए पूर्ण गाइड](./how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+
+### [SmartMarkerProcessor के साथ Excel में वर्कशीट दोहराने का तरीका](./how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/)
+
+### [C# में Excel टेम्प्लेट्स के लिए वर्कशीट स्मार्ट मार्कर का विस्तार करें](./expand-worksheet-smart-markers-in-c-for-excel-templates/)
+
+### [Aspose.Cells स्मार्ट मार्कर के साथ JSON को Excel में बदलें – पूर्ण गाइड](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

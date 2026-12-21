@@ -44,6 +44,8 @@ Scopri come applicare colori alternati alle colonne di un foglio Excel usando As
 Scopri come applicare colori alternati alle righe dei fogli di lavoro C# con Aspose.Cells per .NET, migliorando la leggibilità dei dati.
 ### [Applicare colori alternati alle righe in Excel con C# – Guida completa](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Scopri come applicare colori alternati alle righe di un foglio Excel usando Aspose.Cells per .NET e C# per migliorare la leggibilità.
+### [Salvare file Excel con C# e colori alternati alle righe](./save-excel-file-c-with-alternating-row-colors/)
+Scopri come salvare un file Excel applicando colori alternati alle righe usando Aspose.Cells per .NET in C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

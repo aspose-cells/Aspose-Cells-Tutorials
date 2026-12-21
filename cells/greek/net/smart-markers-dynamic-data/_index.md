@@ -56,6 +56,9 @@
 Η ευελιξία των Γενικών Λιστών επιτρέπει στους προγραμματιστές να χειρίζονται δεδομένα με δομημένο τρόπο χωρίς να χάνουν την απόδοση. Σε αυτό το σεμινάριο, θα μάθετε πώς να αξιοποιείτε τις Γενικές Λίστες με τους Έξυπνους Δείκτες για να δημιουργείτε ισχυρές, δυναμικές αναφορές Excel. Αυτή η προσέγγιση διασφαλίζει ότι μπορείτε εύκολα να χειρίζεστε συλλογές δεδομένων διατηρώντας παράλληλα ισχυρή ασφάλεια και απόδοση τύπων στις εφαρμογές σας. Παρακολουθήστε για να δείτε πώς αυτό μπορεί να ωφελήσει τη δημιουργία αναφορών σας. [Διαβάστε περισσότερα](./generic-list-smart-markers/)
 
 ## Έξυπνοι δείκτες στο Aspose.Cells για σεμινάρια δυναμικών δεδομένων
+### [Convert JSON to Excel with Aspose.Cells Smart Marker – full guide](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
+
+
 ### [How to create excel workbook with smart markers for a dynamic excel report](./how-to-create-excel-workbook-with-smart-markers-for-a-dynami/)
 
 

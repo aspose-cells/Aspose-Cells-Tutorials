@@ -106,6 +106,7 @@ Aspose.Cells 智能标记器还支持匿名类型，无需预定义结构即可�
 本分步指南教您如何使用智能标记创建和编写 Excel 模板，以实现动态报表生成。
 ### [使用 SmartMarker 在 JSON 中替换变量 – 完整指南](./how-to-substitute-variables-in-json-with-smartmarker-complet/)
 学习如何使用 Aspose.Cells SmartMarker 在 JSON 中替换变量，实现动态数据填充并生成 Excel 报表的完整步骤。
+### [使用 Aspose.Cells Smart Marker 将 JSON 转换为 Excel – 完整指南](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
 ### [如何加载模板并使用 SmartMarker 创建 Excel 报告](./how-to-load-template-and-create-excel-report-with-smartmarke/)
 学习使用 Aspose.Cells for .NET 加载模板并通过 SmartMarker 生成动态 Excel 报表的完整步骤。
 ### [在 Aspose.Cells SmartMarker 中启用嵌套范围选项](./enable-nested-range-option-in-aspose-cells-smartmarker/)
@@ -188,6 +189,9 @@ Aspose.Cells 智能标记器还支持匿名类型，无需预定义结构即可�
 ### [使用 SmartMarkerProcessor 在 Excel 中重复工作表](./how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/)
 学习使用 SmartMarkerProcessor 在 Excel 中重复工作表，实现高效的报表自动化。
 
+### [如何使用 Aspose.Cells 和 Smart Marker 从 JSON 数据创建 Excel](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
+学习使用 Aspose.Cells 的 Smart Marker 将 JSON 数据转换为 Excel 文件，实现自动化报表生成。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
@@ -247,6 +251,7 @@ Aspose.Cells 智能标记器还支持匿名类型，无需预定义结构即可�
 本分步指南教您如何使用智能标记创建和编写 Excel 模板，以实现动态报表生成。
 ### [使用 SmartMarker 在 JSON 中替换变量 – 完整指南](./how-to-substitute-variables-in-json-with-smartmarker-complet/)
 学习如何使用 Aspose.Cells SmartMarker 在 JSON 中替换变量，实现动态数据填充并生成 Excel 报表的完整步骤。
+### [使用 Aspose.Cells Smart Marker 将 JSON 转换为 Excel – 完整指南](./convert-json-to-excel-with-aspose-cells-smart-marker-full-gu/)
 ### [如何加载模板并使用 SmartMarker 创建 Excel 报告](./how-to-load-template-and-create-excel-report-with-smartmarke/)
 学习使用 Aspose.Cells for .NET 加载模板并通过 SmartMarker 生成动态 Excel 报表的完整步骤。
 ### [在 Aspose.Cells SmartMarker 中启用嵌套范围选项](./enable-nested-range-option-in-aspose-cells-smartmarker/)

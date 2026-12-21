@@ -40,6 +40,7 @@ A név vagy tárgymutató szerinti egyes munkalapok elérése néha olyan érzé
 | [Excel munkalap beszerzése név szerint C# oktatóanyag](./get-excel-worksheet-by-name-csharp-tutorial/) | Lépésről lépésre haladó útmutatással név szerint is elérheted az Excel-munkafüzeteket C#-ban, az Aspose.Cells for .NET használatával a jobb kódhatékonyság érdekében. |  
 | [Új munkalap létrehozása C#-ban – Teljes útmutató a dinamikus tömbképletekhez](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Ismerd meg, hogyan hozhatsz létre új munkalapot C#-ban, és alkalmazz dinamikus tömbképleteket az Aspose.Cells segítségével. |  
 | [Munkalapok létrehozása listából – C# Excel sablon útmutató](./create-worksheets-from-list-c-excel-template-guide/) | Ismerje meg, hogyan hozhat létre több munkalapot egy listából C#-ban az Aspose.Cells segítségével, sablonok felhasználásával. |  
+| [Több munkalap létrehozása Excelben C# és Smart Markers segítségével](./how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/) | Ismerd meg, hogyan hozhatsz létre több munkalapot Excelben C#-ban a Smart Markers használatával. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -44,6 +44,8 @@
 เรียนรู้วิธีกำหนดสีแถวสลับใน Worksheet ด้วย Aspose.Cells สำหรับ .NET เพื่อเพิ่มความชัดเจนและความสวยงามให้กับสเปรดชีตของคุณ
 ### [การใช้สีแถวสลับใน Excel ด้วย C# – คู่มือฉบับสมบูรณ์](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 เรียนรู้วิธีการใช้สีแถวสลับใน Excel ด้วย Aspose.Cells สำหรับ .NET เพื่อทำให้ตารางดูเป็นระเบียบและอ่านง่าย
+### [บันทึกไฟล์ Excel ด้วย C# พร้อมสีแถวสลับ](./save-excel-file-c-with-alternating-row-colors/)
+เรียนรู้วิธีบันทึกไฟล์ Excel ด้วย C# พร้อมกำหนดสีแถวสลับเพื่อเพิ่มความอ่านง่ายของข้อมูล
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

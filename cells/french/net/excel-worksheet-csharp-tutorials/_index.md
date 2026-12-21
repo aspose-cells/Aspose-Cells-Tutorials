@@ -40,6 +40,7 @@ Accéder à des feuilles de calcul spécifiques par leur nom ou leur index peut 
 | [Tutoriel C# pour obtenir une feuille de calcul Excel par nom](./get-excel-worksheet-by-name-csharp-tutorial/) | Accédez aux feuilles de calcul Excel par nom en C# avec des instructions étape par étape, en utilisant Aspose.Cells pour .NET pour une meilleure efficacité du code. |  
 | [Tutoriel C# : Créer une nouvelle feuille de calcul en C# – Guide complet des formules de tableau dynamique](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Apprenez à créer une nouvelle feuille de calcul en C# avec des formules de tableau dynamique, étape par étape avec Aspose.Cells. |  
 | [Créer des feuilles de calcul à partir d'une liste – Guide de modèle Excel C#](./create-worksheets-from-list-c-excel-template-guide/) | Apprenez à générer plusieurs feuilles de calcul à partir d'une liste en utilisant un modèle Excel avec Aspose.Cells pour .NET en C#. |  
+| [Comment créer plusieurs feuilles dans Excel en C# avec Smart Markers](./how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/) | Apprenez à générer plusieurs feuilles Excel en C# à l'aide des Smart Markers d'Aspose.Cells. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

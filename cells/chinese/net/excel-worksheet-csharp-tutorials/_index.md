@@ -40,6 +40,7 @@
 | [通过名称获取 Excel 工作表 C# 教程](./get-excel-worksheet-by-name-csharp-tutorial/) 使用 Aspose.Cells for .NET 在 C# 中通过名称访问 Excel 工作表，并按照分步指导提高代码效率。|  
 | [C# 中创建新工作表 – 动态数组公式完整指南](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) 学习如何使用 Aspose.Cells for .NET 在 C# 中创建新工作表，并实现动态数组公式的完整步骤指南。|  
 | [从列表创建工作表 – C# Excel 模板指南](./create-worksheets-from-list-c-excel-template-guide/) 学习如何使用 Aspose.Cells for .NET 在 C# 中根据列表批量创建工作表，适用于 Excel 模板。|  
+| [使用 C# 和 Smart Markers 在 Excel 中创建多个工作表](./how-to-create-multiple-sheets-in-excel-using-c-and-smart-mar/) 学习如何使用 Aspose.Cells for .NET 的 Smart Markers 功能在 C# 中一次性创建多个工作表。|  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
