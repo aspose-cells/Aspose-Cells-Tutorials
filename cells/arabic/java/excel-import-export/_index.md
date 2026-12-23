@@ -63,7 +63,13 @@
 تعرّف على كيفية تنفيذ عملية التحقق من صحة بيانات استيراد Excel باستخدام Aspose.Cells لـ Java من خلال هذا الدليل الشامل خطوة بخطوة. حسّن دقة البيانات وحسّن تجربة المستخدم. 
 ### [تصدير Excel إلى HTML Java](./export-excel-to-html-java/)
 تعرّف على كيفية تصدير ملفات Excel إلى HTML في Java باستخدام Aspose.Cells لـ Java. اتبع هذا الدليل خطوة بخطوة مع الكود المصدري لتحويل ملفات Excel إلى HTML بسهولة ويسر.
-### [تحويل XLSX إلى PPTX – دليل كامل لتصدير الأشكال القابلة للتعديل](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
+### [تحويل Excel إلى HTML – دليل شامل مع تضمين الخطوط](./convert-excel-file-to-html-complete-guide-with-font-embeddin/)
+اكتشف طريقة تحويل ملفات Excel إلى HTML مع تضمين كامل للخطوط باستخدام Aspose.Cells لجافا خطوة بخطوة.
+### [تصدير Excel إلى HTML – دليل كامل مع تجميد الألواح](./export-excel-to-html-complete-guide-with-frozen-panes/)
+تعلم كيفية تصدير ملفات Excel إلى HTML مع تجميد الألواح لضمان بقاء رؤوس الأعمدة ثابتة أثناء التمرير.
+### [كيفية تصدير إكسل إلى HTML باستخدام Grid.js في جافا](./how-to-export-excel-to-html-with-grid-js-in-java/)
+تعرف على كيفية تصدير ملفات إكسل إلى HTML باستخدام Grid.js في جافا خطوة بخطوة مع أمثلة الكود.
+### [تحويل Excel إلى PPTX – دليل كامل لتصدير الأشكال القابلة للتعديل](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
 اكتشف طريقة تحويل ملفات XLSX إلى PPTX وتصدير الأشكال القابلة للتعديل خطوة بخطوة باستخدام Aspose.Cells لجافا.
 ### [كيفية تصدير إكسل إلى PPTX مع أشكال قابلة للتعديل](./how-to-export-excel-to-pptx-with-editable-shapes/)
 تعلم كيفية تصدير ملفات Excel إلى PPTX مع الحفاظ على الأشكال القابلة للتعديل باستخدام Aspose.Cells لجافا.

@@ -140,12 +140,8 @@ Naučte se, jak při exportu Excelu do SVG vložit písma přímo do SVG souboru
 ### [Jak exportovat Excel do TXT pomocí Javy – Kompletní průvodce krok za krokem](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
 ### [Jak exportovat Excel do TXT s Aspose.Cells a řídit desetinnou přesnost](./how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/)
 ### [Jak exportovat txt z Excelu pomocí Javy a Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
-
-### [Jak exportovat Excel do TXT s omezeným počtem významných číslic v Javě](./how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-### [Jak exportovat Excel jako text s tabulátorem odděleným výstupem](./how-to-export-excel-as-text-with-tab-delimited-output/)
-### [Jak exportovat Excel do TXT pomocí Javy – Kompletní průvodce krok za krokem](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
-### [Jak exportovat Excel do TXT s Aspose.Cells a řídit desetinnou přesnost](./how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/)
-### [Jak exportovat txt z Excelu pomocí Javy a Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
+### [Jak exportovat Excel do HTML s Grid.js v Javě](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Naučte se exportovat soubory Excel do HTML pomocí knihovny Grid.js v Javě s podrobným ukázkovým kódem.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

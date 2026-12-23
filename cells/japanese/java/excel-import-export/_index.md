@@ -72,6 +72,10 @@ Aspose.Cells for Java を使用して、JSON データから Excel ファイル�
 
 ### [ExcelをHTML Javaにエクスポート](./export-excel-to-html-java/)
 Aspose.Cells for Javaを使用して、JavaでExcelファイルをHTMLにエクスポートする方法を学びましょう。ソースコード付きのこのステップバイステップガイドに従って、Excelファイルをシームレスかつ簡単にHTMLに変換しましょう。
+
+### [JavaでGrid.jsを使用してExcelをHTMLにエクスポートする方法](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Aspose.Cells for JavaとGrid.jsを組み合わせて、ExcelデータをHTMLテーブルに変換する手順を解説します。
+
 ### [JSON ファイルの読み込み（Java） – JSON を Excel に変換する完全ガイド](./load-json-file-java-full-guide-to-convert-json-to-excel/)
 Aspose.Cells for Java を使用して、JSON データを Excel に変換する手順をステップバイステップで解説します。
 
@@ -121,6 +125,7 @@ Aspose.Cells for Java を使用して、JSON データから Excel ファイル�
 
 ### [ExcelをHTML Javaにエクスポート](./export-excel-to-html-java/)
 Aspose.Cells for Javaを使用して、JavaでExcelファイルをHTMLにエクスポートする方法を学びましょう。ソースコード付きのこのステップバイステップガイドに従って、Excelファイルをシームレスかつ簡単にHTMLに変換しましょう。
+
 ### [JSON ファイルの読み込み（Java） – JSON を Excel に変換する完全ガイド](./load-json-file-java-full-guide-to-convert-json-to-excel/)
 Aspose.Cells for Java を使用して、JSON データを Excel に変換する手順をステップバイステップで解説します。
 
@@ -170,6 +175,7 @@ Aspose.Cells for Java を使用して、JSON データから Excel ファイル�
 
 ### [ExcelをHTML Javaにエクスポート](./export-excel-to-html-java/)
 Aspose.Cells for Javaを使用して、JavaでExcelファイルをHTMLにエクスポートする方法を学びましょう。ソースコード付きのこのステップバイステップガイドに従って、Excelファイルをシームレスかつ簡単にHTMLに変換しましょう。
+
 ### [JSON ファイルの読み込み（Java） – JSON を Excel に変換する完全ガイド](./load-json-file-java-full-guide-to-convert-json-to-excel/)
 Aspose.Cells for Java を使用して、JSON データを Excel に変換する手順をステップバイステップで解説します。
 

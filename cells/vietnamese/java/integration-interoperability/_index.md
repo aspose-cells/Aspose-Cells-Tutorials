@@ -75,6 +75,8 @@ Hướng dẫn chi tiết từng bước để chuyển đổi tệp Excel sang 
 
 ### [Cách lưu Excel dưới dạng DOCX với Aspose.Cells trong C#](./how-to-save-excel-as-docx-with-aspose-cells-in-c/)
 Hướng dẫn chi tiết cách chuyển đổi tệp Excel sang định dạng DOCX bằng Aspose.Cells trong C#.
+### [Cách chuyển đổi Excel sang PowerPoint trong C# – hướng dẫn từng bước](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+Hướng dẫn chi tiết từng bước để chuyển đổi tệp Excel sang bản trình chiếu PowerPoint bằng Aspose.Cells trong C#.
 ### [Cách lưu Excel dưới dạng DOCX với Aspose.Cells trong Java](./save-excel-as-docx-with-aspose-cells-in-java/)
 Hướng dẫn chi tiết cách chuyển đổi tệp Excel sang định dạng DOCX bằng Aspose.Cells cho Java.
 ### [Cách sao chép vùng dữ liệu từ Excel và xuất ra PowerPoint bằng Java](./how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)

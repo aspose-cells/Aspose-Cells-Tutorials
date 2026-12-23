@@ -80,28 +80,38 @@ Ein Code-Tutorial für Aspose.Words Java
 ### [Excel-Automatisierung in Java: Arbeitsmappen laden und gemeinsame Formeln anwenden mit Aspose.Cells](./excel-automation-aspose-cells-java-load-formulas/)
 Erfahren Sie, wie Sie Excel-Aufgaben mit Aspose.Cells für Java automatisieren. Diese Anleitung beschreibt das effiziente Laden von Arbeitsmappen und Anwenden gemeinsamer Formeln.
 
-### [So implementieren Sie FormulaText in Aspose.Cells für Java: Eine Schritt-für-Schritt-Anleitung](./implementing-formula-text-aspose-cells-java-guide/)
-Erfahren Sie, wie Sie mit Aspose.Cells und Java Formeltext aus Excel-Zellen extrahieren. Diese Anleitung behandelt Einrichtung, Implementierung und praktische Anwendungen.
+### [So implementieren Sie FormulaText in Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](./implementing-formula-text-aspose-cells-java-guide/)
+Erfahren Sie, wie Sie mit Aspose.Cells und Java Formeltext aus Excel‑Zellen extrahieren. Diese Anleitung behandelt Einrichtung, Implementierung und praktische Anwendungen.
 
 ### [Wie man Reduce in Excel mit Java verwendet – Lambda-Formel-Leitfaden](./how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-Erfahren Sie, wie Sie die Reduce-Funktion in Excel mithilfe von Java und Lambda-Ausdrücken implementieren und anwenden.
+Erfahren Sie, wie Sie die Reduce‑Funktion in Excel mithilfe von Java und Lambda‑Ausdrücken implementieren und anwenden.
+
 ### [Wie man SEQUENCE in einer Java‑Excel‑Arbeitsmappe verwendet – Schritt‑für‑Schritt‑Anleitung](./how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
 Erfahren Sie, wie Sie die SEQUENCE‑Funktion in Aspose.Cells für Java einsetzen, um dynamische Werte in Excel‑Arbeitsmappen zu erzeugen.
+
 ### [Wie man WRAPCOLS in Java verwendet – Vollständiges Excel WRAPCOLS-Beispiel](./how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-Erfahren Sie, wie Sie die WRAPCOLS-Funktion in Aspose.Cells für Java einsetzen, um Zelleninhalte automatisch zu umbrechen und Excel-Tabellen zu formatieren.
+Erfahren Sie, wie Sie die WRAPCOLS‑Funktion in Aspose.Cells für Java einsetzen, um Zelleninhalte automatisch zu umbrechen und Excel‑Tabellen zu formatieren.
+
 ### [Wie man wrapcols verwendet, um eine Liste in mehrere Spalten zu konvertieren (Java)](./how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 Erfahren Sie, wie Sie mit wrapcols in Aspose.Cells für Java eine Liste in mehrere Spalten umwandeln.
+
 ### [Wie Sie den Kotangens in Excel berechnen – Komplettanleitung](./how-to-calculate-cotangent-in-excel-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für Java den Kotangens in Excel berechnen und nutzen.
+
 ### [Sortieren eindeutiger Werte in Excel – Vollständiger Java-Leitfaden zum Festlegen von Array-Formeln](./sort-unique-values-excel-complete-java-guide-to-set-array-fo/)
 Erfahren Sie, wie Sie in Excel eindeutige Werte sortieren und mithilfe von Array-Formeln in Java implementieren.
+
 ### [Wie man Aspose in Java verwendet – Excel-Arbeitsmappe mit neuen Funktionen erstellen](./how-to-use-aspose-in-java-create-excel-workbook-with-new-fun/)
 Erfahren Sie, wie Sie mit Aspose.Cells für Java eine neue Excel-Arbeitsmappe erstellen und benutzerdefinierte Funktionen hinzufügen.
+
 ### [Verwenden Sie die Expand-Funktion in Aspose.Cells Java – Schritt‑für‑Schritt‑Anleitung](./use-expand-function-in-aspose-cells-java-step-by-step-guide/)
-Erfahren Sie, wie Sie die Expand-Funktion in Aspose.Cells für Java einsetzen, um Daten dynamisch zu erweitern und Berechnungen zu optimieren.
+Erfahren Sie, wie Sie die Expand‑Funktion in Aspose.Cells für Java einsetzen, um Daten dynamisch zu erweitern und Berechnungen zu optimieren.
 
 ### [Aspose.Cells Formel mit EXPAND-Funktion festlegen – vollständiger Java-Leitfaden](./aspose-cells-set-formula-with-expand-function-complete-java/)
-Erfahren Sie, wie Sie in Aspose.Cells für Java die EXPAND-Funktion verwenden, um Formeln dynamisch zu erweitern und Daten effizient zu verarbeiten.
+Erfahren Sie, wie Sie in Aspose.Cells für Java die EXPAND‑Funktion verwenden, um Formeln dynamisch zu erweitern und Daten effizient zu verarbeiten.
+
+### [Wie man die EXPAND-Funktion in Excel mit Java und Aspose.Cells verwendet](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+Erfahren Sie, wie Sie die EXPAND‑Funktion in Excel mithilfe von Java und Aspose.Cells einsetzen, um Daten dynamisch zu erweitern.
 
 ## Weitere Ressourcen
 

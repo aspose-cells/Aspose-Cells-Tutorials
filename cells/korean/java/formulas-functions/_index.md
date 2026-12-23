@@ -107,6 +107,15 @@ Aspose.Cells for Java에서 expand 함수를 활용하여 데이터 확장을 �
 ### [Aspose.Cells에서 EXPAND 함수로 수식 설정 – 완전 Java 가이드](./aspose-cells-set-formula-with-expand-function-complete-java/)
 Aspose.Cells for Java를 사용하여 EXPAND 함수를 활용해 동적 범위 수식을 설정하고 적용하는 방법을 단계별로 안내합니다.
 
+### [Java와 Aspose.Cells를 사용하여 Excel에서 expand 함수 사용하기](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+Excel에서 expand 함수를 Java와 Aspose.Cells로 활용하는 방법을 단계별로 안내합니다.
+
+### [Aspose.Cells Java에서 expand 함수 사용 – 단계별 가이드](./use-expand-function-in-aspose-cells-java-step-by-step-guide/)
+Aspose.Cells for Java에서 expand 함수를 활용하여 데이터 확장을 수행하고, 구현 방법을 단계별로 안내합니다.
+
+### [Aspose.Cells에서 EXPAND 함수로 수식 설정 – 완전 Java 가이드](./aspose-cells-set-formula-with-expand-function-complete-java/)
+Aspose.Cells for Java를 사용하여 EXPAND 함수를 활용해 동적 범위 수식을 설정하고 적용하는 방법을 단계별로 안내합니다.
+
 ## 추가 자료
 
 - [Java용 Aspose.Cells 문서](https://docs.aspose.com/cells/java/)

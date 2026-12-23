@@ -105,6 +105,9 @@ Learn how to create an Excel workbook with new functions using Aspose.Cells for 
 
 ### [Aspose.Cells set formula with EXPAND function – complete Java guide](./aspose-cells-set-formula-with-expand-function-complete-java/)
 
+### [How to use expand function in Excel with Java and Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+Learn how to use the EXPAND function in Excel with Java using Aspose.Cells, including syntax, parameters, and practical examples.
+
 ## Additional Resources
 
 - [Aspose.Cells for Java Documentation](https://docs.aspose.com/cells/java/)

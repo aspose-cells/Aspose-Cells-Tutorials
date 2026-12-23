@@ -63,7 +63,7 @@
 Μάθετε πώς να δημιουργήσετε παρουσιάσεις PowerPoint από αρχεία Excel χρησιμοποιώντας το Aspose.Cells για Java, βήμα προς βήμα.
 
 ### [Μετατροπή Excel σε PowerPoint – Πλήρης Οδηγός Java](./convert-excel-to-powerpoint-complete-java-guide/)
-Μάθετε πώς να μετατρέψετε αρχεία Excel σε παρουσιάσεις PowerPoint με Aspose.Cells για Java, βήμα προς βήμα.
+Μάθετε πώς να μετατρέψετε αρχεία Excel σε παρουσιάσεις PowerPoint με Aspose.Cells για Java, βήμα-βήμα.
 
 ### [Πώς να Εξάγετε Διαγράμματα από το Excel στο PowerPoint – Πλήρης Οδηγός Java](./how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
 Μάθετε πώς να εξάγετε διαγράμματα Excel σε παρουσιάσεις PowerPoint χρησιμοποιώντας Aspose.Cells για Java, βήμα-βήμα με παραδείγματα κώδικα.
@@ -75,6 +75,9 @@
 Μάθετε πώς να μετατρέπετε αρχεία Excel σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Cells για Java, με πλήρη παραδείγματα κώδικα.
 ### [Πώς να αποθηκεύσετε το Excel ως DOCX με Aspose.Cells σε C#](./how-to-save-excel-as-docx-with-aspose-cells-in-c/)
 Μάθετε πώς να μετατρέψετε ένα αρχείο Excel σε μορφή DOCX χρησιμοποιώντας το Aspose.Cells σε C#.
+### [Πώς να μετατρέψετε το Excel σε PowerPoint σε C# – οδηγός βήμα‑βήμα](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+Μάθετε πώς να μετατρέψετε αρχεία Excel σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Cells σε C#, βήμα‑βήμα.
+
 ### [Πώς να αντιγράψετε περιοχή από το Excel και να την εξάγετε στο PowerPoint χρησιμοποιώντας Java](./how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 ### [Μετατροπή Excel σε PowerPoint με Aspose.Cells για Java](./convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 Μάθετε πώς να μετατρέπετε αρχεία Excel σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Cells για Java.
@@ -87,12 +90,8 @@
 ### [Πώς να εξάγετε διάγραμμα σε docx από το Excel χρησιμοποιώντας το Aspose.Cells για Java](./how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
 
 ### [Πώς να μετατρέψετε το Excel σε PowerPoint με Aspose.Cells για Java](./how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
-
 ### [Μετατροπή Excel σε PowerPoint με Java – οδηγός βήμα‑βήμα](./convert-excel-to-powerpoint-in-java-step-by-step-guide/)
-Μάθετε πώς να μετατρέψετε αρχεία Excel σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Cells για Java, βήμα‑βήμα.
-
 ### [Πώς να ενεργοποιήσετε το GridJS σε ροή εργασίας Excel Java και να σερβίρετε αρχεία για το web](./how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/)
-Μάθετε πώς να ενσωματώσετε το GridJS σε μια ροή εργασίας Excel με Java και να σερβίρετε τα αρχεία στο web.
 
 ## Πρόσθετοι Πόροι
 

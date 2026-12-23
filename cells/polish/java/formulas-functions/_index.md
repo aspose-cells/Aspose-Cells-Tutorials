@@ -104,6 +104,9 @@ Dowiedz się, jak używać Aspose w Javie do tworzenia skoroszytu Excel z nowymi
 ### [Aspose.Cells ustaw formułę z funkcją EXPAND – kompletny przewodnik Java](./aspose-cells-set-formula-with-expand-function-complete-java/)
 Dowiedz się, jak używać funkcji EXPAND w Aspose.Cells dla Java, aby dynamicznie rozszerzać zakresy w formułach.
 
+### [Jak używać funkcji EXPAND w Excelu w Javie i Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+Dowiedz się, jak zastosować funkcję EXPAND w Excelu przy użyciu Aspose.Cells w Javie, aby dynamicznie rozszerzać zakresy danych.
+
 ## Dodatkowe zasoby
 
 - [Dokumentacja Aspose.Cells dla Java](https://docs.aspose.com/cells/java/)

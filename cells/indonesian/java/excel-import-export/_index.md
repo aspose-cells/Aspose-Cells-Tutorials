@@ -83,6 +83,16 @@ Pelajari cara menerapkan validasi data impor Excel menggunakan Aspose.Cells untu
 
 ### [Ekspor Excel ke HTML Java](./export-excel-to-html-java/)
 Pelajari cara mengekspor Excel ke HTML di Java menggunakan Aspose.Cells untuk Java. Ikuti panduan langkah demi langkah ini dengan kode sumber untuk mengonversi file Excel Anda ke HTML dengan mudah.
+
+### [Ekspor Excel ke HTML dengan Grid.js di Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Pelajari cara mengekspor Excel ke HTML dengan Grid.js di Java menggunakan Aspose.Cells. Panduan langkah demi langkah dengan contoh kode.
+
+### [Ekspor Excel ke HTML – Panduan Lengkap dengan Pane Beku](./export-excel-to-html-complete-guide-with-frozen-panes/)
+Pelajari cara mengekspor file Excel ke HTML dengan panduan lengkap termasuk cara membekukan pane untuk tampilan yang lebih baik.
+
+### [Ekspor Excel ke HTML dalam Java – panduan lengkap langkah demi langkah](./export-excel-to-html-in-java-complete-step-by-step-guide/)
+Pelajari cara mengekspor file Excel ke HTML dalam Java dengan panduan lengkap langkah demi langkah.
+
 ### [Cara Membuat PDF dari Workbook – Panduan Java Lengkap](./how-to-create-pdf-from-a-workbook-complete-java-guide/)
 Pelajari cara mengonversi workbook Excel menjadi file PDF menggunakan Aspose.Cells untuk Java dengan contoh kode lengkap.
 ### [Cara menyimpan workbook sebagai PDF dengan presisi numerik di Java](./how-to-save-workbook-as-pdf-with-numeric-precision-in-java/)

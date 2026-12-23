@@ -107,12 +107,10 @@ Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.
 Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
 ### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
 Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Pełny przewodnik w Javie](./how-to-export-excel-to-svg-complete-java-guide/)
-Dowiedz się, jak bezproblemowo wyeksportować dane z Excela do formatu SVG w Javie, korzystając z Aspose.Cells. Przewodnik krok po kroku z kodem źródłowym.
-### [Jak wyeksportować Excel do SVG – Przewodnik krok po kroku w Javie](./how-to-export-excel-to-svg-step-by-step-java-guide/)
-Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.Cells for Java. Przewodnik krok po kroku z kodem źródłowym.
 ### [Jak wyeksportować Excel do SVG przy użyciu Aspose.Cells w Javie](./how-to-export-excel-to-svg-using-aspose-cells-in-java/)
 Dowiedz się, jak wyeksportować dane z Excela do SVG w Javie przy użyciu Aspose.Cells. Przewodnik krok po kroku z kodem.
+### [Jak wyeksportować Excel do HTML przy użyciu Grid.js w Javie](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Dowiedz się, jak wyeksportować plik Excel do HTML przy użyciu biblioteki Grid.js w Javie.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

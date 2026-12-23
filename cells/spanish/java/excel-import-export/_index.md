@@ -85,6 +85,9 @@ Aprenda a implementar la validación de datos de importación de Excel con Aspos
 
 ### [Exportar Excel a HTML Java](./export-excel-to-html-java/)
 Aprenda a exportar Excel a HTML en Java con Aspose.Cells para Java. Siga esta guía paso a paso con el código fuente para convertir sus archivos de Excel a HTML sin problemas.
+### [Cómo exportar Excel a HTML con Grid.js en Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Aprenda a exportar Excel a HTML usando Grid.js en Java con Aspose.Cells. Guía paso a paso con ejemplos de código.
+
 ### [Incrustar fuentes HTML – Excel a HTML con incrustación completa de fuentes](./embed-fonts-html-excel-to-html-with-full-font-embedding/)
 Aprenda a convertir Excel a HTML con todas las fuentes incrustadas usando Aspose.Cells para Java. Guía paso a paso con ejemplos de código.
 ### [Cómo incrustar fuentes en HTML desde Excel – Guía completa](./how-to-embed-fonts-in-html-from-excel-full-guide/)

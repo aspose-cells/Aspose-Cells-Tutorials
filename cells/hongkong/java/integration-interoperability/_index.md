@@ -87,6 +87,9 @@
 ### [使用 Aspose.Cells for C# 將 Excel 另存為 DOCX](./how-to-save-excel-as-docx-with-aspose-cells-in-c/)
 了解如何使用 Aspose.Cells for C# 將 Excel 檔案另存為 DOCX 文件。
 
+### [如何在 C# 中將 Excel 轉換為 PowerPoint：逐步指南](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+說明如何使用 C# 將 Excel 檔案逐步轉換為 PowerPoint 簡報，提供完整程式碼範例與操作說明。
+
 ### [使用 Aspose.Cells for Java 將 Excel 另存為 DOCX](./save-excel-as-docx-with-aspose-cells-in-java/)
 了解如何使用 Aspose.Cells for Java 將 Excel 檔案另存為 DOCX 文件，包含程式碼範例與步驟說明。
 

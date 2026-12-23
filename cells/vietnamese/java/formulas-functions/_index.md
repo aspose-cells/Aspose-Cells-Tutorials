@@ -26,6 +26,9 @@ Làm chủ khả năng tính toán của Excel với hướng dẫn công thức
 
 ## Hướng dẫn có sẵn
 
+### [How to use expand function in Excel with Java and Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+
+
 ### [Làm chủ công thức mảng Excel với Aspose.Cells Java: Tối ưu hóa tính toán và định dạng](./aspose-cells-java-array-formulas-custom-calculations/)
 Học cách thiết lập công thức mảng, áp dụng kiểu số, tùy chỉnh phép tính và lưu sổ làm việc hiệu quả bằng Aspose.Cells cho Java.
 

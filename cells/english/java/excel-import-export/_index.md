@@ -80,11 +80,12 @@ Learn how to implement Excel import data validation using Aspose.Cells for Java 
 ### [How to import list to Excel and style columns in Java](./how-to-import-list-to-excel-and-style-columns-in-java/)
 Learn how to import a list into Excel and apply column styling using Aspose.Cells for Java in this step-by-step guide.
 ### [Export Excel to HTML Java](./export-excel-to-html-java/)
-Learn how to export Excel to HTML in Java using Aspose.Cells for Java. Follow this step-by-step guide with source code to seamlessly convert your Excel files to HTML effortlessly.
+Learn how to export Excel to HTML in Java with Aspose.Cells for Java. Step-by-step guide with source code to seamlessly convert your Excel files to HTML effortlessly.
+### [How to export Excel to HTML with Grid.js in Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
 ### [Convert XLSX to PPTX – Complete Guide to Export Editable Shapes](./convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/)
 Learn how to convert XLSX files to PPTX and export editable shapes using Aspose.Cells for Java. Step‑by‑step guide with source code.
 ### [How to export Excel to PPTX with editable shapes](./how-to-export-excel-to-pptx-with-editable-shapes/)
-Learn how to export Excel to PPTX with editable shapes using Aspose.Cells for Java. Step‑by‑step guide with source code.
+Learn how to export Excel worksheets to PPTX with editable shapes using Aspose.Cells for Java. Step‑by‑step guide with source code.
 ### [Convert JSON to XLSX with Aspose.Cells Java – Full Guide](./convert-json-to-xlsx-with-aspose-cells-java-full-guide/)
 Learn how to convert JSON data to XLSX using Aspose.Cells for Java. Follow this comprehensive step-by-step guide with source code.
 ### [Embed Fonts HTML – Excel to HTML with Full Font Embedding](./embed-fonts-html-excel-to-html-with-full-font-embedding/)

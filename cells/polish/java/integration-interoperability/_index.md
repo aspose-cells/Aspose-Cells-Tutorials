@@ -77,6 +77,8 @@ Naucz się konwertować pliki Excel na prezentacje PowerPoint przy użyciu Aspos
 Dowiedz się, jak wyeksportować wykresy z Excela do PowerPoint przy użyciu Aspose.Cells for Java, krok po kroku.
 ### [Jak zapisać Excel jako DOCX przy użyciu Aspose.Cells w C#](./how-to-save-excel-as-docx-with-aspose-cells-in-c/)
 Dowiedz się, jak przy użyciu Aspose.Cells for .NET zapisać plik Excel jako dokument DOCX w języku C#.
+### [Jak przekonwertować Excel do PowerPoint w C# – przewodnik krok po kroku](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+Dowiedz się, jak w C# przy użyciu Aspose.Cells przekonwertować pliki Excel do prezentacji PowerPoint krok po kroku.
 ### [Zapisz Excel jako DOCX przy użyciu Aspose.Cells w Javie](./save-excel-as-docx-with-aspose-cells-in-java/)
 Dowiedz się, jak przy użyciu Aspose.Cells for Java zapisać plik Excel jako dokument DOCX w języku Java.
 ### [Konwertuj Excel na PowerPoint przy użyciu Aspose.Cells w Javie](./convert-excel-to-powerpoint-with-aspose-cells-in-java/)

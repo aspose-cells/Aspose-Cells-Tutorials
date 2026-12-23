@@ -62,6 +62,9 @@ Aprenda a automatizar e propagar fórmulas no Excel usando o Aspose.Cells para J
 ### [Use a função expand no Aspose.Cells Java – guia passo a passo](./use-expand-function-in-aspose-cells-java-step-by-step-guide/)
 Aprenda a aplicar a função EXPAND do Aspose.Cells para Java, facilitando a expansão de arrays e dinamizando cálculos em planilhas.
 
+### [Como usar a função EXPAND no Excel com Java e Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+Aprenda a aplicar a função EXPAND no Excel usando Aspose.Cells para Java, facilitando a expansão de arrays e dinamizando cálculos.
+
 ### [Cálculo personalizado no Aspose.Cells Java: Aprimore a funcionalidade SUM](./custom-calculation-engine-aspose-cells-java-enhanced-sum/)
 Um tutorial de código para Aspose.Words Java
 

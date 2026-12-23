@@ -92,6 +92,9 @@ Scopri come esportare i grafici da Excel a PowerPoint usando Aspose.Cells per Ja
 ### [Come salvare Excel come DOCX con Aspose.Cells in C#](./how-to-save-excel-as-docx-with-aspose-cells-in-c/)
 Scopri come convertire i file Excel in DOCX utilizzando Aspose.Cells per C#.
 
+### [Come convertire Excel in PowerPoint in C# – guida passo‑passo](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+Scopri come trasformare file Excel in presentazioni PowerPoint usando Aspose.Cells per C#, con esempi di codice passo passo.
+
 ### [Salva Excel come DOCX con Aspose.Cells in Java](./save-excel-as-docx-with-aspose-cells-in-java/)
 Scopri come convertire i file Excel in DOCX utilizzando Aspose.Cells per Java.
 

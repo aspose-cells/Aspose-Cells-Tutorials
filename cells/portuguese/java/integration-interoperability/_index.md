@@ -61,11 +61,13 @@ Aprenda a exportar gráficos de planilhas Excel para documentos Word usando Aspo
 
 ### [Como usar WRAPCOLS em Java – Guia completo para fórmulas de matriz do Excel](./how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 Aprenda a aplicar a função WRAPCOLS em Java com Aspose.Cells para criar e manipular fórmulas de matriz no Excel.
+
 ### [Criar PowerPoint a partir do Excel – Guia Completo em Java](./create-powerpoint-from-excel-full-java-guide/)
 Aprenda a gerar apresentações PowerPoint a partir de arquivos Excel usando Aspose.Slides e Aspose.Cells em Java, com exemplos completos de código.
 
 ### [Converter Excel para PowerPoint – Guia Completo em Java](./convert-excel-to-powerpoint-complete-java-guide/)
 Aprenda a converter arquivos Excel em apresentações PowerPoint usando Aspose.Slides e Aspose.Cells para Java, com exemplos de código completos.
+
 ### [Como Exportar Gráficos do Excel para PowerPoint – Guia Completo em Java](./how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
 Aprenda a exportar gráficos do Excel para apresentações PowerPoint usando Aspose.Cells para Java, com exemplos de código completos.
 
@@ -86,8 +88,10 @@ Aprenda a converter arquivos Excel em documentos DOCX usando Aspose.Cells para J
 
 ### [Como copiar intervalo do Excel e exportá-lo para PowerPoint usando Java](./how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 Aprenda a copiar um intervalo de planilha Excel e exportá-lo para uma apresentação PowerPoint usando Aspose.Cells e Aspose.Slides para Java.
+
 ### [Converter Excel para PowerPoint com Aspose.Cells em Java](./convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 Aprenda a converter arquivos Excel em apresentações PowerPoint usando Aspose.Cells para Java.
+
 ### [Como salvar PPTX a partir do Excel – Guia completo para exportar planilha do Excel para PowerPoint](./how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 Aprenda a exportar planilhas do Excel para arquivos PPTX usando Aspose.Cells para Java, passo a passo.
 
@@ -96,13 +100,18 @@ Aprenda a usar o método WRAPCOLS em Java com Aspose.Cells para converter matriz
 
 ### [Como incorporar fontes ao converter Excel para PDF com Java](./how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 Aprenda a incorporar fontes nas conversões de arquivos Excel para PDF usando Aspose.Cells para Java, garantindo que o PDF mantenha a formatação correta.
+
 ### [Excel para PPTX: Guia completo em Java para exportar formas editáveis](./excel-to-pptx-complete-java-guide-to-export-editable-shapes/)
 Aprenda a converter planilhas do Excel em apresentações PPTX, exportando formas editáveis usando Aspose.Cells para Java.
+
 ### [Como exportar gráfico para DOCX a partir do Excel usando Aspose.Cells para Java](./how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
 Aprenda a exportar gráficos do Excel para documentos Word (DOCX) usando Aspose.Cells para Java.
 
 ### [Converter Excel para PowerPoint em Java – guia passo a passo](./convert-excel-to-powerpoint-in-java-step-by-step-guide/)
 Aprenda a converter planilhas Excel em apresentações PowerPoint usando Aspose.Cells para Java, com instruções detalhadas passo a passo.
+
+### [Como converter Excel para PowerPoint em C# – guia passo a passo](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+Aprenda a converter arquivos Excel em apresentações PowerPoint usando Aspose.Cells para C#, com exemplos de código completos.
 
 ### [Como habilitar o GridJS em um fluxo de trabalho Excel com Java e servir arquivos para a web](./how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/)
 Aprenda a integrar o GridJS em aplicações Java que manipulam Excel e a disponibilizar os arquivos resultantes na web.

@@ -84,6 +84,10 @@
 
 ### [將 Excel 匯出為 HTML Java](./export-excel-to-html-java/)
 了解如何使用 Aspose.Cells for Java 將 Excel 匯出為 Java 中的 HTML。按照帶有原始程式碼的逐步指南，您可以毫不費力地將 Excel 文件無縫轉換為 HTML。
+
+### [如何在 Java 中使用 Grid.js 將 Excel 匯出為 HTML](./how-to-export-excel-to-html-with-grid-js-in-java/)
+說明如何使用 Grid.js 在 Java 環境下將 Excel 匯出為 HTML，提供完整步驟與程式碼示例。
+
 ### [如何使用 Java 匯出 CSV – 設定有效位數與匯出範圍至 CSV](./how-to-export-csv-with-java-set-significant-digits-export-ra/)
 了解如何使用 Aspose.Cells for Java 設定有效位數並選取匯出範圍，將資料匯出為 CSV 檔案。
 ### [如何在 Java 中將工作表匯出為 CSV 並保持精度](./how-to-export-worksheet-to-csv-with-precision-in-java/)
@@ -145,6 +149,10 @@
 
 ### [將 Excel 匯出為 HTML Java](./export-excel-to-html-java/)
 了解如何使用 Aspose.Cells for Java 將 Excel 匯出為 Java 中的 HTML。按照帶有原始程式碼的逐步指南，您可以毫不費力地將 Excel 文件無縫轉換為 HTML。
+
+### [如何在 Java 中使用 Grid.js 將 Excel 匯出為 HTML](./how-to-export-excel-to-html-with-grid-js-in-java/)
+說明如何使用 Grid.js 在 Java 環境下將 Excel 匯出為 HTML，提供完整步驟與程式碼示例。
+
 ### [如何使用 Java 匯出 CSV – 設定有效位數與匯出範圍至 CSV](./how-to-export-csv-with-java-set-significant-digits-export-ra/)
 了解如何使用 Aspose.Cells for Java 設定有效位數並選取匯出範圍，將資料匯出為 CSV 檔案。
 ### [如何在 Java 中將工作表匯出為 CSV 並保持精度](./how-to-export-worksheet-to-csv-with-precision-in-java/)

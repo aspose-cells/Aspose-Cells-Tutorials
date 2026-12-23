@@ -102,7 +102,8 @@ Apprenez à trier les valeurs uniques dans Excel en définissant des formules ma
 ### [Utiliser la fonction expand dans Aspose.Cells Java : guide étape par étape](./use-expand-function-in-aspose-cells-java-step-by-step-guide/)
 
 ### [Aspose.Cells : définir une formule avec la fonction EXPAND – guide complet Java](./aspose-cells-set-formula-with-expand-function-complete-java/)
-Apprenez à utiliser la fonction EXPAND dans Aspose.Cells pour Java afin de définir dynamiquement des formules et gérer des plages de données extensibles.
+
+### [Comment utiliser la fonction EXPAND dans Excel avec Java et Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
 
 ## Ressources supplémentaires
 

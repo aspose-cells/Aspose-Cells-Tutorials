@@ -77,6 +77,8 @@ Excel डेटा को PowerPoint प्रस्तुति में ब�
 
 ### [C# में Aspose.Cells के साथ Excel को DOCX के रूप में सहेजना कैसे करें](./how-to-save-excel-as-docx-with-aspose-cells-in-c/)
 
+### [C# में Excel को PowerPoint में बदलें – चरण‑दर‑चरण गाइड](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+
 ### [जावा में Aspose.Cells के साथ Excel को DOCX के रूप में सहेजें](./save-excel-as-docx-with-aspose-cells-in-java/)
 Aspose.Cells for Java का उपयोग करके Excel फ़ाइल को DOCX फ़ॉर्मेट में सहेजने की चरण‑दर‑स्टेप प्रक्रिया।
 

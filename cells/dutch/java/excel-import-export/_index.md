@@ -170,6 +170,9 @@ Leer hoe u een werkmap opslaat als CSV met nauwkeurige numerieke opmaak met Aspo
 ### [Hoe txt exporteren vanuit Excel met Java en Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 Leer hoe u met Aspose.Cells voor Java Excel-gegevens naar een txt-bestand exporteert in een paar stappen.
 
+### [Hoe Excel naar HTML exporteren met Grid.js in Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
+Leer hoe u Excel-gegevens exporteert naar HTML met Grid.js in Java.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

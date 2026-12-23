@@ -83,10 +83,22 @@ Java と Aspose.Cells を使用して、Excel ファイルを PowerPoint プレ�
 ### [Aspose.Cells を使用して C# で Excel を DOCX に保存する方法](./how-to-save-excel-as-docx-with-aspose-cells-in-c/)
 Aspose.Cells for C# を使用して、Excel ファイルを DOCX 形式に変換して保存する方法を学びます。
 
+### [C# で Excel を PowerPoint に変換する方法 – ステップバイステップ ガイド](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
+C# と Aspose.Cells を使用して、Excel ファイルを PowerPoint プレゼンテーションに変換する手順を解説します。
+
 ### [Java で Aspose.Cells を使用して Excel を DOCX に保存する方法](./save-excel-as-docx-with-aspose-cells-in-java/)
 Aspose.Cells for Java を使用して、Excel ファイルを DOCX 形式に変換して保存する方法を学びます。
 
-### [Aspose.Cells を使用して Java で Excel を PowerPoint に変換する](./convert-excel-to-powerpoint-with-aspose-cells-in-java/)
+### [Aspose.Cells を使用した Java で Excel の自動化をマスターする: 完全ガイド](./master-excel-operations-aspose-cells-java/)
+Aspose.Cells for Java を使用して、ワークブックの読み込み、グローバリゼーション オプションの設定、小計の追加、数式の計算、列の自動調整などの Excel タスクを自動化する方法を学習します。
+
+### [Aspose.Cells を使用して C# で Excel を DOCX に保存する方法](./how-to-save-excel-as-docx-with-aspose-cells-in-c/)
+Aspose.Cells for C# を使用して、Excel ファイルを DOCX 形式に変換して保存する方法を学びます。
+
+### [Java で Aspose.Cells を使用して Excel を DOCX に保存する方法](./save-excel-as-docx-with-aspose-cells-in-java/)
+Aspose.Cells for Java を使用して、Excel ファイルを DOCX 形式に変換して保存する方法を学びます。
+
+### [Aspose.Cells を使用して C# で Excel を PowerPoint に変換する](./convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 Aspose.Cells for Java を利用し、Excel ファイルを PowerPoint プレゼンテーションに変換する手順とコード例を解説します。
 
 ### [Excel から PPTX を保存する方法 – Excel シートを PowerPoint にエクスポートする完全ガイド](./how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

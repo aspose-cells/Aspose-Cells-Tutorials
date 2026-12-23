@@ -100,6 +100,9 @@ Pelajari cara mengekstrak teks rumus dari sel Excel menggunakan Aspose.Cells den
 ### [Aspose.Cells menetapkan rumus dengan fungsi EXPAND – panduan lengkap Java](./aspose-cells-set-formula-with-expand-function-complete-java/)
 Pelajari cara menggunakan fungsi EXPAND dalam Aspose.Cells untuk Java untuk memperluas rentang data secara dinamis.
 
+### [Cara menggunakan fungsi expand di Excel dengan Java dan Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+Pelajari cara menggunakan fungsi EXPAND di Excel dengan Java dan Aspose.Cells untuk memperluas rentang data secara dinamis.
+
 ## Sumber Daya Tambahan
 
 - [Dokumentasi Aspose.Cells untuk Java](https://docs.aspose.com/cells/java/)
