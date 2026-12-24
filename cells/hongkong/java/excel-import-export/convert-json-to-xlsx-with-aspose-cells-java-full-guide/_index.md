@@ -31,21 +31,6 @@ schemas:
       single table, automatically generating column headers.'
     text: '**ArrayAsSingle** – instructs the engine to treat the whole array as a
       single table, automatically generating column headers.'
-  - name: ' ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-      - [Efficiently Import JSON to Excel Using Aspose.Cells for Java: A Comprehensive
-      Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-      - [Import JSON Data into Excel Using Aspose.Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}}'
-    text: '{{< /blocks/products/pf/tutorial-page-section >}}'
   type: HowTo
 - questions:
   - answer: Absolutely. Change `SaveFormat.XLSX` to `SaveFormat.CSV` in the `save`
@@ -55,10 +40,8 @@ schemas:
       and feed it to `setDataSource`. The Smart‑Marker engine doesn’t care where the
       string originates.
     question: Can I load JSON from a URL?
-  - answer: 'Replace spaces with underscores or use a custom mapping. Smart‑Markers
-      expect valid identifier characters for column names. ## Conclusion We’ve just
-      walked through a complete **convert json to xlsx** workflow using Aspose.Cells
-      for Java. Starting from a raw JSON string, we: 1. {{< /blocks/products/p'
+  - answer: Replace spaces with underscores or use a custom mapping. Smart‑Markers
+      expect valid identifier characters for column names.
     question: What if my JSON keys contain spaces?
   type: FAQPage
 tags:

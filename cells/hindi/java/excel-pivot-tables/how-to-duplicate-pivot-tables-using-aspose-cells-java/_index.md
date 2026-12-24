@@ -61,10 +61,8 @@ schemas:
   - answer: Not directly with `copyRows`. Instead, copy the range to a `Range` object
       and then use `range.copy(anotherWorksheet.getCells())`.
     question: Can I copy rows to a different worksheet?
-  - answer: 'The method overwrites existing rows starting at the destination index.
-      Clear the target rows first if you need to preserve them. ## Conclusion You
-      now know **how to duplicate pivot** tables in an Excel workbook by using Aspose.Cells
-      Java’s `copyRows` method {{< /blocks/products/pf/tutorial-page-sect'
+  - answer: The method overwrites existing rows starting at the destination index.
+      Clear the target rows first if you need to preserve them.
     question: What if the destination row already contains data?
   type: FAQPage
 tags:

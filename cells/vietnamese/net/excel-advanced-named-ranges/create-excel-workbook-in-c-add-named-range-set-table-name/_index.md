@@ -53,24 +53,6 @@ schemas:
   - answer: Absolutely. You can pass a formula string instead of a static address,
       such as `"=OFFSET(Sheet1!$A$1,0,0,COUNT(Sheet1!$A:$A),2)"`.
     question: Does Aspose.Cells support dynamic named ranges (like OFFSET formulas)?
-  - answer: 'Just set `table.Name = " ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-      - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for
-      Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-      - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells
-      for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
-    question: What if I need to rename an existing table?
   type: FAQPage
 tags:
 - C#
