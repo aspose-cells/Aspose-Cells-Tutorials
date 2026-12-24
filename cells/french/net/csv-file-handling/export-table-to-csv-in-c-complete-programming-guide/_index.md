@@ -182,7 +182,7 @@ Console.WriteLine($"CSV file created at: {outputPath}");
 ```
 
 > **Sortie attendue (`customSalesReport.csv`) :**  
-```
+> ```
 > Product,Price  
 > Laptop,$999.99  
 > Mouse,$25.50  
